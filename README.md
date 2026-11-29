@@ -7,7 +7,7 @@
 
 全仓已经过逐条普查细审：每条域名与每个 IP 段逐一核验归属，过误杀与无用两道过滤（多租户共用平台整段、别家宣告的地址段、已注销域名等一律剔除），并以负探针反向核查——未收录的服务应落兜底，不得被任何集误捞；全部集经 Mihomo 内核实载验证，运行时计数与文件条数逐份一致。
 
-文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件名>`
+文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`（每组一个文件夹，点进文件夹可看该组的域名集、IP 集与该组说明）
 
 ## 特性
 
@@ -59,33 +59,23 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 12,719 条；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+全仓 23 份文件，共 12,719 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
 
-| 文件 | 版本 | 条数 | 内容 |
+| 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
-| [LAN_Domain.yaml](LAN_Domain.yaml) | v2.5.2 | 151 | 局域网本地域名、路由器管理域名、本地服务发现域名、反向解析域名等 |
-| [LAN_IP.yaml](LAN_IP.yaml) | v2.5.0 | 28 | 私有、保留、环回、链路本地、组播、共享地址空间与文档示例等 IP 地址段 |
-| [Google_Domain.yaml](Google_Domain.yaml) | v2.5.4 | 878 | YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务 |
-| [Google_IP.yaml](Google_IP.yaml) | v2.5.2 | 6809 | 谷歌全球 IP 地址段 |
-| [Apple_Domain.yaml](Apple_Domain.yaml) | v2.5.5 | 1441 | iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务 |
-| [Apple_IP.yaml](Apple_IP.yaml) | v2.5.1 | 11 | 苹果全球 IP 地址段 |
-| [Netflix_Domain.yaml](Netflix_Domain.yaml) | v2.5.1 | 24 | Netflix、Fast.com 等奈飞服务域名 |
-| [Netflix_IP.yaml](Netflix_IP.yaml) | v2.5.2 | 1079 | 奈飞全球 IP 地址段 |
-| [Disney_Domain.yaml](Disney_Domain.yaml) | v2.5.1 | 242 | Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等迪士尼家族服务 |
-| [Emby_Domain.yaml](Emby_Domain.yaml) | v2.5.1 | 18 | Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务与进程名 |
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | v2.5.1 | 256 | TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施 |
-| [Spotify_Domain.yaml](Spotify_Domain.yaml) | v2.5.0 | 32 | Spotify、Anchor 等服务域名 |
-| [Spotify_IP.yaml](Spotify_IP.yaml) | v2.5.0 | 2 | Spotify 全球 IP 地址段 |
-| [Telegram_Domain.yaml](Telegram_Domain.yaml) | v2.5.0 | 35 | Telegram、Telegra.ph、Fragment、TON 等服务域名 |
-| [Telegram_IP.yaml](Telegram_IP.yaml) | v2.5.5 | 15 | Telegram 全球 IP 地址段 |
-| [Meta_Domain.yaml](Meta_Domain.yaml) | v2.5.2 | 560 | Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名 |
-| [Meta_IP.yaml](Meta_IP.yaml) | v2.5.5 | 139 | Meta 全球 IP 地址段 |
-| [Twitter_Domain.yaml](Twitter_Domain.yaml) | v2.5.0 | 27 | X / Twitter、t.co、xAI / Grok 等服务域名 |
-| [Twitter_IP.yaml](Twitter_IP.yaml) | v2.5.0 | 21 | X / Twitter 全球 IP 地址段 |
-| [AI_Domain.yaml](AI_Domain.yaml) | v2.5.5 | 236 | ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、Cursor 等无总公司集的海外 AI 服务域名（全量收录） |
-| [AI_IP.yaml](AI_IP.yaml) | v2.5.1 | 2 | 海外 AI 服务 IP 地址段 |
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | v2.5.15 | 643 | OPPO 系、微信、QQ、搜狗输入法、百度输入法、支付宝、淘宝、盒马、京东、拼多多、美团、得物、航旅纵横、中国联通、币安等交易所与国内银行服务域名（用户点名名单制重构） |
-| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | v2.5.4 | 70 | 腾讯、阿里巴巴、中国联通等名单内公司作者源 IP 地址段 |
+| [LAN](LAN/) | LAN_Domain v2.5.2、LAN_IP v2.5.0 | 179 | 局域网本地域名与私有、保留等 IP 地址段 |
+| [Google](Google/) | Google_Domain v2.5.4、Google_IP v2.5.2 | 7,687 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
+| [Apple](Apple/) | Apple_Domain v2.5.5、Apple_IP v2.5.1 | 1,452 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
+| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.2 | 1,103 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
+| [Disney](Disney/) | Disney_Domain v2.5.1 | 242 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
+| [Emby](Emby/) | Emby_Domain v2.5.1 | 18 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
+| [TikTok](TikTok/) | TikTok_Domain v2.5.1 | 256 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
+| [Spotify](Spotify/) | Spotify_Domain v2.5.0、Spotify_IP v2.5.0 | 34 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
+| [Telegram](Telegram/) | Telegram_Domain v2.5.0、Telegram_IP v2.5.5 | 50 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
+| [Meta](Meta/) | Meta_Domain v2.5.2、Meta_IP v2.5.5 | 699 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.0、Twitter_IP v2.5.0 | 48 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
+| [AI](AI/) | AI_Domain v2.5.5、AI_IP v2.5.1 | 238 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.5.15、Domestic-Direct_IP v2.5.4 | 713 | 名单制国内直连：欧加、腾讯、阿里、京东、拼多多、美团、得物、航旅纵横、中国联通、交易所与国内银行 |
 
 ## 手动接入：rule-provider
 
@@ -97,7 +87,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google_Domain.yaml"
+    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml"
     path: ./ruleset/Google_Domain.yaml
     interval: 86400
 
