@@ -1,0 +1,31 @@
+# Google
+
+YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务。
+谷歌全球 IP 地址段。
+
+## 文件
+
+| 文件 | 类型 | 版本 | 条数 |
+|---|---|---|---|
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.4 | 878 |
+| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.2 | 6809 |
+
+## 接入（Mihomo rule-provider）
+
+```yaml
+rule-providers:
+  Google_Domain:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
+    interval: 86400
+  Google_IP:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
+    interval: 86400
+```
+
+引用时：域名集不带 no-resolve，靠域名本身比对；IP 集带 no-resolve，避免内核为比对地址段提前做 DNS 解析，目标已是 IP 或已解析时照常命中。
+
+返回 [仓库总目录](../README.md)。
