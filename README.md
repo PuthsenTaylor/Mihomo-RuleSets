@@ -63,7 +63,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
-| [LAN](LAN/) | LAN_Domain v2.5.2、LAN_IP v2.5.0 | 179 | 局域网本地域名与私有、保留等 IP 地址段 |
+| [LAN](LAN/) | LAN_Domain v2.5.3、LAN_IP v2.5.0 | 179 | 局域网本地域名与私有、保留等 IP 地址段 |
 | [Google](Google/) | Google_Domain v2.5.4、Google_IP v2.5.2 | 7,687 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
 | [Apple](Apple/) | Apple_Domain v2.5.5、Apple_IP v2.5.1 | 1,452 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.2 | 1,103 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
@@ -72,10 +72,10 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [TikTok](TikTok/) | TikTok_Domain v2.5.1 | 256 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.0、Spotify_IP v2.5.0 | 34 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.0、Telegram_IP v2.5.5 | 50 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
-| [Meta](Meta/) | Meta_Domain v2.5.2、Meta_IP v2.5.5 | 699 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
+| [Meta](Meta/) | Meta_Domain v2.5.3、Meta_IP v2.5.5 | 699 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.0、Twitter_IP v2.5.0 | 48 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
-| [AI](AI/) | AI_Domain v2.5.5、AI_IP v2.5.1 | 238 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.1、Domestic-Direct_IP v2.5.5 | 2712 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
+| [AI](AI/) | AI_Domain v2.5.6、AI_IP v2.5.1 | 238 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.2、Domestic-Direct_IP v2.5.5 | 2712 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
 
 ## 手动接入：rule-provider
 
