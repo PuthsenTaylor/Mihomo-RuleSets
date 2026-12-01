@@ -7,7 +7,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [LAN_Domain.yaml](LAN_Domain.yaml) | 域名 | v2.5.2 | 151 |
+| [LAN_Domain.yaml](LAN_Domain.yaml) | 域名 | v2.5.3 | 151 |
 | [LAN_IP.yaml](LAN_IP.yaml) | IP | v2.5.0 | 28 |
 
 ## 接入（Mihomo rule-provider）
