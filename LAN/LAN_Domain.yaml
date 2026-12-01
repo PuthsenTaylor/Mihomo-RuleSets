@@ -1,4 +1,4 @@
-# 版本 v2.5.2 · 日期 2026-11-26 · 时间 20:57 · 共 151 条
+# 版本 v2.5.3 · 日期 2026-11-30 · 时间 20:00 · 共 151 条
 # 内容：局域网本地域名、路由器管理域名、本地服务发现域名、反向解析域名等
 payload:
   - DOMAIN,aterm.me
@@ -56,6 +56,7 @@ payload:
   - DOMAIN-SUFFIX,168.192.in-addr.arpa
   - DOMAIN-SUFFIX,2.0.192.in-addr.arpa
   - DOMAIN-SUFFIX,254.169.in-addr.arpa
+  - DOMAIN-SUFFIX,huaweimobilewifi.com
   - DOMAIN-SUFFIX,localhost.sec.qq.com
   - DOMAIN-SUFFIX,16.172.in-addr.arpa
   - DOMAIN-SUFFIX,17.172.in-addr.arpa
@@ -109,12 +110,17 @@ payload:
   - DOMAIN-SUFFIX,97.100.in-addr.arpa
   - DOMAIN-SUFFIX,98.100.in-addr.arpa
   - DOMAIN-SUFFIX,99.100.in-addr.arpa
+  - DOMAIN-SUFFIX,tplinkplclogin.net
+  - DOMAIN-SUFFIX,tplinkrepeater.net
   - DOMAIN-SUFFIX,127.in-addr.arpa
   - DOMAIN-SUFFIX,10.in-addr.arpa
   - DOMAIN-SUFFIX,routerlogin.com
+  - DOMAIN-SUFFIX,routerlogin.net
+  - DOMAIN-SUFFIX,tplinkmodem.net
   - DOMAIN-SUFFIX,8.e.f.ip6.arpa
   - DOMAIN-SUFFIX,9.e.f.ip6.arpa
   - DOMAIN-SUFFIX,a.e.f.ip6.arpa
+  - DOMAIN-SUFFIX,asusrouter.com
   - DOMAIN-SUFFIX,b.e.f.ip6.arpa
   - DOMAIN-SUFFIX,tplinkwifi.net
   - DOMAIN-SUFFIX,ip6-localhost
@@ -122,6 +128,7 @@ payload:
   - DOMAIN-SUFFIX,d.f.ip6.arpa
   - DOMAIN-SUFFIX,ip6-loopback
   - DOMAIN-SUFFIX,peiluyou.com
+  - DOMAIN-SUFFIX,tplinkap.net
   - DOMAIN-SUFFIX,localdomain
   - DOMAIN-SUFFIX,plex.direct
   - DOMAIN-SUFFIX,hiwifi.com
@@ -132,6 +139,7 @@ payload:
   - DOMAIN-SUFFIX,home.arpa
   - DOMAIN-SUFFIX,localhost
   - DOMAIN-SUFFIX,my.router
+  - DOMAIN-SUFFIX,ui.direct
   - DOMAIN-SUFFIX,wifi.cmcc
   - DOMAIN-SUFFIX,acl4.ssr
   - DOMAIN-SUFFIX,internal
@@ -144,11 +152,3 @@ payload:
   - DOMAIN-SUFFIX,p.to
   - DOMAIN-SUFFIX,test
   - DOMAIN-SUFFIX,lan
-  - DOMAIN-SUFFIX,asusrouter.com
-  - DOMAIN-SUFFIX,huaweimobilewifi.com
-  - DOMAIN-SUFFIX,routerlogin.net
-  - DOMAIN-SUFFIX,tplinkap.net
-  - DOMAIN-SUFFIX,tplinkmodem.net
-  - DOMAIN-SUFFIX,tplinkplclogin.net
-  - DOMAIN-SUFFIX,tplinkrepeater.net
-  - DOMAIN-SUFFIX,ui.direct
