@@ -1,4 +1,4 @@
-# 版本 v2.6.0 · 日期 2026-11-30 · 时间 00:22 · 共 2641 条
+# 版本 v2.6.1 · 日期 2026-11-30 · 时间 19:40 · 共 2642 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -94,6 +94,7 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com.my
   - DOMAIN-SUFFIX,alibabacloud.com.sg
   - DOMAIN-SUFFIX,alibabacloud.com.tw
+  - DOMAIN-SUFFIX,alibabacloudsso.com
   - DOMAIN-SUFFIX,alibabapictures.com
   - DOMAIN-SUFFIX,anticheatexpert.com
   - DOMAIN-SUFFIX,apaas-zone-test.com
