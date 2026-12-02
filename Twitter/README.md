@@ -7,8 +7,8 @@ X / Twitter 全球 IP 地址段。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.0 | 27 |
-| [Twitter_IP.yaml](Twitter_IP.yaml) | IP | v2.5.2 | 17 |
+| [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.1 | 26 |
+| [Twitter_IP.yaml](Twitter_IP.yaml) | IP | v2.5.3 | 17 |
 
 ## 接入（Mihomo rule-provider）
 

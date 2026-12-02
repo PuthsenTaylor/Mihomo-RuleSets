@@ -1,4 +1,4 @@
-# 版本 v2.5.0 · 日期 2026-11-25 · 时间 10:04 · 共 27 条
+# 版本 v2.5.1 · 日期 2026-12-03 · 时间 00:26 · 共 26 条
 # 内容：X / Twitter、t.co、xAI / Grok 等服务域名
 payload:
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
@@ -10,7 +10,6 @@ payload:
   - DOMAIN-SUFFIX,grokipedia.com
   - DOMAIN-SUFFIX,twitterinc.com
   - DOMAIN-SUFFIX,twitterstat.us
-  - DOMAIN-SUFFIX,tellapart.com
   - DOMAIN-SUFFIX,tweetdeck.com
   - DOMAIN-SUFFIX,grokbot.com
   - DOMAIN-SUFFIX,twitter.biz
