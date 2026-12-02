@@ -7,7 +7,7 @@ YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Dr
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.4 | 878 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.5 | 873 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.2 | 6809 |
 
 ## 接入（Mihomo rule-provider）
@@ -17,12 +17,16 @@ rule-providers:
   Google_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
+    path: ./ruleset/Google_Domain.yaml
     interval: 86400
   Google_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
+    path: ./ruleset/Google_IP.yaml
     interval: 86400
 ```
 

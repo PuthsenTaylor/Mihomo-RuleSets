@@ -1,4 +1,4 @@
-# 版本 v2.5.4 · 日期 2026-11-26 · 时间 21:08 · 共 878 条
+# 版本 v2.5.5 · 日期 2026-12-02 · 时间 15:09 · 共 873 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务
 payload:
   - PROCESS-NAME,BackupandSync
@@ -92,7 +92,6 @@ payload:
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
   - DOMAIN-SUFFIX,adwordsexpress.com
   - DOMAIN-SUFFIX,chronicle.security
-  - DOMAIN-SUFFIX,cloudfunctions.net
   - DOMAIN-SUFFIX,dataliberation.org
   - DOMAIN-SUFFIX,doubleclick-cn.net
   - DOMAIN-SUFFIX,gongyichuangyi.net
@@ -797,7 +796,6 @@ payload:
   - DOMAIN-SUFFIX,google.vu
   - DOMAIN-SUFFIX,google.ws
   - DOMAIN-SUFFIX,kaggle.io
-  - DOMAIN-SUFFIX,page.link
   - DOMAIN-SUFFIX,tenor.com
   - DOMAIN-SUFFIX,tfhub.dev
   - DOMAIN-SUFFIX,txvia.com
@@ -849,15 +847,12 @@ payload:
   - DOMAIN-SUFFIX,on.here
   - DOMAIN-SUFFIX,on2.com
   - DOMAIN-SUFFIX,pub.dev
-  - DOMAIN-SUFFIX,run.app
-  - DOMAIN-SUFFIX,web.app
   - DOMAIN-SUFFIX,web.dev
   - DOMAIN-SUFFIX,xplr.co
   - DOMAIN-SUFFIX,youtube
   - DOMAIN-SUFFIX,api.ai
   - DOMAIN-SUFFIX,chrome
   - DOMAIN-SUFFIX,g.page
-  - DOMAIN-SUFFIX,gcr.io
   - DOMAIN-SUFFIX,go.dev
   - DOMAIN-SUFFIX,goo.gl
   - DOMAIN-SUFFIX,google
