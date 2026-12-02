@@ -1,4 +1,4 @@
-# 版本 v2.5.3 · 日期 2026-11-30 · 时间 20:00 · 共 151 条
+# 版本 v2.5.4 · 日期 2026-12-03 · 时间 02:31 · 共 152 条
 # 内容：局域网本地域名、路由器管理域名、本地服务发现域名、反向解析域名等
 payload:
   - DOMAIN,aterm.me
@@ -125,6 +125,7 @@ payload:
   - DOMAIN-SUFFIX,tplinkwifi.net
   - DOMAIN-SUFFIX,ip6-localhost
   - DOMAIN-SUFFIX,tendawifi.com
+  - DOMAIN-SUFFIX,c.f.ip6.arpa
   - DOMAIN-SUFFIX,d.f.ip6.arpa
   - DOMAIN-SUFFIX,ip6-loopback
   - DOMAIN-SUFFIX,peiluyou.com
