@@ -1,7 +1,6 @@
-# 版本 v2.5.7 · 2026-12-02 15:38 · 共 255 条
+# 版本 v2.5.8 · 2026-12-03 00:26 · 共 253 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
 payload:
-  - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,bingsettingssearch.trafficmanager.net
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
@@ -246,7 +245,6 @@ payload:
   - DOMAIN-SUFFIX,bfl.ai
   - DOMAIN-SUFFIX,fal.ai
   - DOMAIN-SUFFIX,h2o.ai
-  - DOMAIN-SUFFIX,msn.cn
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,hf.co
