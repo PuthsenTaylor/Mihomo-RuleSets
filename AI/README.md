@@ -17,12 +17,16 @@ rule-providers:
   AI_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_Domain.yaml
+    path: ./ruleset/AI_Domain.yaml
     interval: 86400
   AI_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_IP.yaml
+    path: ./ruleset/AI_IP.yaml
     interval: 86400
 ```
 

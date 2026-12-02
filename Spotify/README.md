@@ -17,12 +17,16 @@ rule-providers:
   Spotify_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Domain.yaml
+    path: ./ruleset/Spotify_Domain.yaml
     interval: 86400
   Spotify_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_IP.yaml
+    path: ./ruleset/Spotify_IP.yaml
     interval: 86400
 ```
 

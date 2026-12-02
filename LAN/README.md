@@ -17,12 +17,16 @@ rule-providers:
   LAN_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_Domain.yaml
+    path: ./ruleset/LAN_Domain.yaml
     interval: 86400
   LAN_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_IP.yaml
+    path: ./ruleset/LAN_IP.yaml
     interval: 86400
 ```
 

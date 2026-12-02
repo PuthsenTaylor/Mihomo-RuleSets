@@ -17,12 +17,16 @@ rule-providers:
   Netflix_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Domain.yaml
+    path: ./ruleset/Netflix_Domain.yaml
     interval: 86400
   Netflix_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_IP.yaml
+    path: ./ruleset/Netflix_IP.yaml
     interval: 86400
 ```
 
