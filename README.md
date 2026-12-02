@@ -67,7 +67,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Google](Google/) | Google_Domain v2.5.9、Google_IP v2.5.3 | 7,678 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
 | [Apple](Apple/) | Apple_Domain v2.5.10、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.5 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
-| [Disney](Disney/) | Disney_Domain v2.5.3 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
+| [Disney](Disney/) | Disney_Domain v2.5.4 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.3 | 17 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.3 | 265 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.1、Spotify_IP v2.5.0 | 35 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |

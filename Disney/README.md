@@ -6,7 +6,7 @@ Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等迪
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.3 | 223 |
+| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.4 | 223 |
 
 ## 接入（Mihomo rule-provider）
 
