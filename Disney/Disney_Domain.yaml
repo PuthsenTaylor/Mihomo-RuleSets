@@ -1,4 +1,4 @@
-# 版本 v2.5.3 · 日期 2026-12-03 · 时间 00:26 · 共 223 条
+# 版本 v2.5.4 · 日期 2026-12-03 · 时间 03:40 · 共 223 条
 # 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等迪士尼家族服务
 payload:
   - PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
@@ -70,7 +70,6 @@ payload:
   - DOMAIN-SUFFIX,disneytermsofuse.com
   - DOMAIN-SUFFIX,disneyturkiye.com.tr
   - DOMAIN-SUFFIX,tokyodisneyresort.jp
-  - DOMAIN-SUFFIX,disney.my.sentry.io
   - DOMAIN-SUFFIX,disneyanimation.com
   - DOMAIN-SUFFIX,disneyenconcert.com
   - DOMAIN-SUFFIX,disneylandparis.com
@@ -96,6 +95,7 @@ payload:
   - DOMAIN-SUFFIX,marvelpinball.com
   - DOMAIN-SUFFIX,nomadlandmovie.ch
   - DOMAIN-SUFFIX,watchdisneyfe.com
+  - DOMAIN-SUFFIX,disney.sentry.io
   - DOMAIN-SUFFIX,disneyaulani.com
   - DOMAIN-SUFFIX,disneyiejobs.com
   - DOMAIN-SUFFIX,disneyjunior.com
