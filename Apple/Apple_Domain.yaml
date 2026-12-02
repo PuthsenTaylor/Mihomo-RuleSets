@@ -1,4 +1,4 @@
-# 版本 v2.5.9 · 2026-12-03 01:51 · 共 903 条
+# 版本 v2.5.10 · 2026-12-03 03:16 · 共 892 条
 # 内容：iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务
 payload:
   - PROCESS-NAME,apsd
@@ -123,7 +123,6 @@ payload:
   - DOMAIN-SUFFIX,applestoreonline.com
   - DOMAIN-SUFFIX,bestshoesale2014.net
   - DOMAIN-SUFFIX,camelspaceeffect.com
-  - DOMAIN-SUFFIX,cdn-apple-mapkit.com
   - DOMAIN-SUFFIX,darwinsourcecode.com
   - DOMAIN-SUFFIX,discussionsapple.com
   - DOMAIN-SUFFIX,downloadsforipod.com
@@ -164,7 +163,6 @@ payload:
   - DOMAIN-SUFFIX,applemusic.hamburg
   - DOMAIN-SUFFIX,applemx-icloud.com
   - DOMAIN-SUFFIX,appleone.community
-  - DOMAIN-SUFFIX,bestmallawards.com
   - DOMAIN-SUFFIX,burstlyrewards.com
   - DOMAIN-SUFFIX,calendarserver.org
   - DOMAIN-SUFFIX,headphones-dre.com
@@ -476,11 +474,9 @@ payload:
   - DOMAIN-SUFFIX,camelphat.com
   - DOMAIN-SUFFIX,casque-fr.com
   - DOMAIN-SUFFIX,cdn-apple.com
-  - DOMAIN-SUFFIX,deluxe.com.hk
   - DOMAIN-SUFFIX,dl-iphone.com
   - DOMAIN-SUFFIX,drdrefnac.com
   - DOMAIN-SUFFIX,ecgapp.com.cn
-  - DOMAIN-SUFFIX,eracom.com.tw
   - DOMAIN-SUFFIX,hebiphone.com
   - DOMAIN-SUFFIX,hf-iphone.com
   - DOMAIN-SUFFIX,icloud.com.cn
@@ -515,9 +511,6 @@ payload:
   - DOMAIN-SUFFIX,macbookpro.us
   - DOMAIN-SUFFIX,macboxset.com
   - DOMAIN-SUFFIX,myappleid.com
-  - DOMAIN-SUFFIX,nxtdig.com.hk
-  - DOMAIN-SUFFIX,nxtdig.com.tw
-  - DOMAIN-SUFFIX,omoplanet.com
   - DOMAIN-SUFFIX,onsalekey.com
   - DOMAIN-SUFFIX,overapple.com
   - DOMAIN-SUFFIX,quicktime.com
@@ -601,8 +594,6 @@ payload:
   - DOMAIN-SUFFIX,mylcloud.net
   - DOMAIN-SUFFIX,mzstatic.com
   - DOMAIN-SUFFIX,powerbook.eu
-  - DOMAIN-SUFFIX,privilege.hk
-  - DOMAIN-SUFFIX,privilege.tw
   - DOMAIN-SUFFIX,quicktime.cc
   - DOMAIN-SUFFIX,quicktime.eu
   - DOMAIN-SUFFIX,quicktime.tv
@@ -755,7 +746,6 @@ payload:
   - DOMAIN-SUFFIX,appsto.re
   - DOMAIN-SUFFIX,appye.com
   - DOMAIN-SUFFIX,apyle.com
-  - DOMAIN-SUFFIX,beats.com
   - DOMAIN-SUFFIX,beddit.tv
   - DOMAIN-SUFFIX,chomp.com
   - DOMAIN-SUFFIX,dotmac.de
@@ -763,7 +753,6 @@ payload:
   - DOMAIN-SUFFIX,ibook.com
   - DOMAIN-SUFFIX,ibook.net
   - DOMAIN-SUFFIX,icloud.ch
-  - DOMAIN-SUFFIX,icloud.cn
   - DOMAIN-SUFFIX,icloud.de
   - DOMAIN-SUFFIX,icloud.ee
   - DOMAIN-SUFFIX,icloud.fi
