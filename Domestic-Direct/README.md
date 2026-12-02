@@ -7,8 +7,8 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.2 | 2642 |
-| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.6 | 69 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.3 | 2891 |
+| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.7 | 99 |
 
 ## 接入（Mihomo rule-provider）
 

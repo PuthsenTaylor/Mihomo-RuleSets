@@ -35,7 +35,7 @@
 - [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata)
 - [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)
 - [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
-- [MagicRule](https://github.com/magical404/MagicRule)
+- [MagicRule](https://magicrule.pages.dev/)（原 [GitHub 仓](https://github.com/magical404/MagicRule) 已迁至新站）
 
 历史条目中另有少量出自 blackmatrix7/ios_rule_script 的存量条目：该项目已停止更新，其存量条目按既定口径保留在册、不再作为同步来源。各条目的具体归属以维护记录为准；如原作者对条目的整理方式有异议，请通过 Issues 联系，将及时处理。
 
@@ -59,23 +59,23 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 14,116 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
+全仓 23 份文件，共 14,469 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.3、LAN_IP v2.5.0 | 179 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.5、Google_IP v2.5.2 | 7,682 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
-| [Apple](Apple/) | Apple_Domain v2.5.6、Apple_IP v2.5.1 | 907 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
-| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.2 | 1,103 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
+| [Google](Google/) | Google_Domain v2.5.6、Google_IP v2.5.2 | 7,683 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
+| [Apple](Apple/) | Apple_Domain v2.5.7、Apple_IP v2.5.1 | 917 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
+| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.3 | 1,146 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.2 | 220 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.2 | 17 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.2 | 255 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.0、Spotify_IP v2.5.0 | 34 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.0、Telegram_IP v2.5.6 | 48 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.4、Meta_IP v2.5.6 | 679 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
-| [Twitter](Twitter/) | Twitter_Domain v2.5.0、Twitter_IP v2.5.1 | 43 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
-| [AI](AI/) | AI_Domain v2.5.6、AI_IP v2.5.1 | 238 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.2、Domestic-Direct_IP v2.5.6 | 2711 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.0、Twitter_IP v2.5.2 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
+| [AI](AI/) | AI_Domain v2.5.7、AI_IP v2.5.1 | 257 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.3、Domestic-Direct_IP v2.5.7 | 2,990 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
 
 ## 手动接入：rule-provider
 
