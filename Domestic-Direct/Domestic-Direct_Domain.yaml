@@ -1,4 +1,4 @@
-# 版本 v2.6.4 · 2026-12-02 15:47 · 共 3461 条
+# 版本 v2.6.5 · 2026-12-03 00:26 · 共 3460 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -1827,7 +1827,6 @@ payload:
   - DOMAIN-SUFFIX,tdnsstic1.cn
   - DOMAIN-SUFFIX,tencentcs.cn
   - DOMAIN-SUFFIX,theduapp.com
-  - DOMAIN-SUFFIX,thepoizon.ru
   - DOMAIN-SUFFIX,thinkpad.com
   - DOMAIN-SUFFIX,tiebaimg.com
   - DOMAIN-SUFFIX,timibase.com
