@@ -1,4 +1,4 @@
-# 版本 v2.5.8 · 2026-12-03 01:27 · 共 892 条
+# 版本 v2.5.9 · 2026-12-03 01:51 · 共 903 条
 # 内容：iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务
 payload:
   - PROCESS-NAME,apsd
@@ -64,6 +64,7 @@ payload:
   - DOMAIN-SUFFIX,apple-support.akadns.net
   - DOMAIN-SUFFIX,apple.com.mwcloudcdn.com
   - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
+  - DOMAIN-SUFFIX,cooliphonecasesstore.com
   - DOMAIN-SUFFIX,apple-livephotoskit.com
   - DOMAIN-SUFFIX,appleipodsettlement.com
   - DOMAIN-SUFFIX,applepaysupplies.berlin
@@ -73,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,cheapheadphonessale.com
   - DOMAIN-SUFFIX,iphoneacessorios.com.br
   - DOMAIN-SUFFIX,ls-apple.com.akadns.net
+  - DOMAIN-SUFFIX,myferrariheadphones.com
   - DOMAIN-SUFFIX,xn--gtvz22d.xn--hxt814e
   - DOMAIN-SUFFIX,xn--ohq11k7pl25iyo8a.cn
   - DOMAIN-SUFFIX,aaagradeheadphones.com
@@ -96,6 +98,7 @@ payload:
   - DOMAIN-SUFFIX,applescreensavers.com
   - DOMAIN-SUFFIX,applewatchedition.com
   - DOMAIN-SUFFIX,applewatchseries3.net
+  - DOMAIN-SUFFIX,custom-iphonecase.com
   - DOMAIN-SUFFIX,developer-advisor.com
   - DOMAIN-SUFFIX,drdreheadphonekey.com
   - DOMAIN-SUFFIX,gamebeforethegame.com
@@ -104,6 +107,7 @@ payload:
   - DOMAIN-SUFFIX,imacapplecomputer.com
   - DOMAIN-SUFFIX,macintoshsoftware.com
   - DOMAIN-SUFFIX,officialheadphone.com
+  - DOMAIN-SUFFIX,tracking-location.com
   - DOMAIN-SUFFIX,1to1computing.com.au
   - DOMAIN-SUFFIX,apple.com.akadns.net
   - DOMAIN-SUFFIX,appleclassicipod.com
@@ -117,10 +121,14 @@ payload:
   - DOMAIN-SUFFIX,applepaysupplies.com
   - DOMAIN-SUFFIX,applepaysupplies.net
   - DOMAIN-SUFFIX,applestoreonline.com
+  - DOMAIN-SUFFIX,bestshoesale2014.net
+  - DOMAIN-SUFFIX,camelspaceeffect.com
   - DOMAIN-SUFFIX,cdn-apple-mapkit.com
   - DOMAIN-SUFFIX,darwinsourcecode.com
   - DOMAIN-SUFFIX,discussionsapple.com
   - DOMAIN-SUFFIX,downloadsforipod.com
+  - DOMAIN-SUFFIX,gobuyonlinestore.net
+  - DOMAIN-SUFFIX,iphoneunlockimei.com
   - DOMAIN-SUFFIX,itunesessentials.com
   - DOMAIN-SUFFIX,onlineapplestore.com
   - DOMAIN-SUFFIX,xn--czrs0t4phtr3a.cn
@@ -162,6 +170,7 @@ payload:
   - DOMAIN-SUFFIX,headphones-dre.com
   - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,icloud-sandbox.com
+  - DOMAIN-SUFFIX,iphonecases100.com
   - DOMAIN-SUFFIX,iphoneclaro.com.br
   - DOMAIN-SUFFIX,iphonecollcase.com
   - DOMAIN-SUFFIX,iphonehangzhou.com
@@ -211,6 +220,7 @@ payload:
   - DOMAIN-SUFFIX,applestore.net.gr
   - DOMAIN-SUFFIX,appmediagroup.com
   - DOMAIN-SUFFIX,beatsbydre.com.cn
+  - DOMAIN-SUFFIX,cheapbagshoes.com
   - DOMAIN-SUFFIX,desktopmovies.net
   - DOMAIN-SUFFIX,desktopmovies.org
   - DOMAIN-SUFFIX,device-manager.us
@@ -508,6 +518,7 @@ payload:
   - DOMAIN-SUFFIX,nxtdig.com.hk
   - DOMAIN-SUFFIX,nxtdig.com.tw
   - DOMAIN-SUFFIX,omoplanet.com
+  - DOMAIN-SUFFIX,onsalekey.com
   - DOMAIN-SUFFIX,overapple.com
   - DOMAIN-SUFFIX,quicktime.com
   - DOMAIN-SUFFIX,quicktime.net
