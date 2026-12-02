@@ -1,8 +1,15 @@
-# 版本 v2.5.2 · 日期 2026-12-02 · 时间 15:09 · 共 255 条
+# 版本 v2.5.3 · 日期 2026-12-02 · 时间 23:50 · 共 264 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施
 payload:
+  - PROCESS-NAME,com.ss.android.ugc.tiktok.lite
+  - PROCESS-NAME,com.ss.android.ugc.trill
   - PROCESS-NAME,com.zhiliaoapp.musically
+  - PROCESS-NAME,com.zhiliaoapp.musically.go
   - DOMAIN,p16-tiktokcdn-com.akamaized.net
+  - DOMAIN,pull-f5-mus.pstatp.com
+  - DOMAIN,pull-flv-l1-mus.pstatp.com
+  - DOMAIN,pull-hls-l1-mus.pstatp.com
+  - DOMAIN,pull-rtmp-l1-mus.pstatp.com
   - DOMAIN,sf3-ttcdn-tos.pstatp.com
   - DOMAIN-SUFFIX,dataleap-johor-ap-southeast-1.cr.volces.com
   - DOMAIN-SUFFIX,ai-containers-ap-southeast-1.cr.volces.com
@@ -172,6 +179,7 @@ payload:
   - DOMAIN-SUFFIX,ibyteimg.com
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,sgpstatp.com
+  - DOMAIN-SUFFIX,sgsnssdk.com
   - DOMAIN-SUFFIX,ttcdn-us.com
   - DOMAIN-SUFFIX,bx0byte.com
   - DOMAIN-SUFFIX,byte000.com
@@ -205,6 +213,7 @@ payload:
   - DOMAIN-SUFFIX,ipstatp.com
   - DOMAIN-SUFFIX,isnssdk.com
   - DOMAIN-SUFFIX,ivolces.com
+  - DOMAIN-SUFFIX,musemuse.cn
   - DOMAIN-SUFFIX,tiktokd.net
   - DOMAIN-SUFFIX,tiktokd.org
   - DOMAIN-SUFFIX,tiktokv.com
