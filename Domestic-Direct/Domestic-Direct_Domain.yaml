@@ -1,4 +1,4 @@
-# 版本 v2.6.6 · 2026-12-03 02:10 · 共 3459 条
+# 版本 v2.6.7 · 2026-12-03 02:17 · 共 3453 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -772,7 +772,6 @@ payload:
   - DOMAIN-SUFFIX,juhuiwan.com.cn
   - DOMAIN-SUFFIX,kuaishoupay.com
   - DOMAIN-SUFFIX,kugousenior.com
-  - DOMAIN-SUFFIX,larkmeetings.cn
   - DOMAIN-SUFFIX,lenovoimage.com
   - DOMAIN-SUFFIX,liangxinyao.com
   - DOMAIN-SUFFIX,lingshoujia.com
@@ -1762,7 +1761,6 @@ payload:
   - DOMAIN-SUFFIX,kunlunwe.com
   - DOMAIN-SUFFIX,kwaishop.com
   - DOMAIN-SUFFIX,kwaiying.com
-  - DOMAIN-SUFFIX,larkrooms.cn
   - DOMAIN-SUFFIX,lenovomm.com
   - DOMAIN-SUFFIX,maoercdn.com
   - DOMAIN-SUFFIX,midasbuy.com
@@ -2307,7 +2305,6 @@ payload:
   - DOMAIN-SUFFIX,wuliujie.cn
   - DOMAIN-SUFFIX,wxsbank.com
   - DOMAIN-SUFFIX,xa-bank.com
-  - DOMAIN-SUFFIX,xhaiwai.com
   - DOMAIN-SUFFIX,xianfae.com
   - DOMAIN-SUFFIX,xiaomisa.cn
   - DOMAIN-SUFFIX,xiguaapp.cn
@@ -2568,7 +2565,6 @@ payload:
   - DOMAIN-SUFFIX,jomocdn.cn
   - DOMAIN-SUFFIX,jomodns.cn
   - DOMAIN-SUFFIX,jomoxc.com
-  - DOMAIN-SUFFIX,joybuy.com
   - DOMAIN-SUFFIX,joying.com
   - DOMAIN-SUFFIX,jtamac.com
   - DOMAIN-SUFFIX,kanbox.com
@@ -2937,7 +2933,6 @@ payload:
   - DOMAIN-SUFFIX,jdpay.com
   - DOMAIN-SUFFIX,jhscm.com
   - DOMAIN-SUFFIX,joyai.com
-  - DOMAIN-SUFFIX,joybuy.es
   - DOMAIN-SUFFIX,jstti.com
   - DOMAIN-SUFFIX,juejin.cn
   - DOMAIN-SUFFIX,juejin.im
@@ -3342,7 +3337,6 @@ payload:
   - DOMAIN-SUFFIX,km9g.cn
   - DOMAIN-SUFFIX,ktv.com
   - DOMAIN-SUFFIX,kuwo.cn
-  - DOMAIN-SUFFIX,lark.cn
   - DOMAIN-SUFFIX,lrts.me
   - DOMAIN-SUFFIX,mei.com
   - DOMAIN-SUFFIX,migu.cn
