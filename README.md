@@ -59,7 +59,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 15,048 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
+全仓 23 份文件，共 15,049 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.3 | 1,146 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.2 | 220 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.2 | 17 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
-| [TikTok](TikTok/) | TikTok_Domain v2.5.3 | 264 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
+| [TikTok](TikTok/) | TikTok_Domain v2.5.3 | 265 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.0、Spotify_IP v2.5.0 | 34 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.0、Telegram_IP v2.5.6 | 48 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.4、Meta_IP v2.5.6 | 679 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
