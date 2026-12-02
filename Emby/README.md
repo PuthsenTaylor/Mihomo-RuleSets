@@ -6,7 +6,7 @@ Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务与进�
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.1 | 18 |
+| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.2 | 17 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -15,7 +15,9 @@ rule-providers:
   Emby_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Domain.yaml
+    path: ./ruleset/Emby_Domain.yaml
     interval: 86400
 ```
 

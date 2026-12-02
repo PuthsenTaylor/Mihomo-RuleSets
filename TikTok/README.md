@@ -6,7 +6,7 @@ TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外�
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.1 | 256 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.2 | 255 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -15,7 +15,9 @@ rule-providers:
   TikTok_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Domain.yaml
+    path: ./ruleset/TikTok_Domain.yaml
     interval: 86400
 ```
 

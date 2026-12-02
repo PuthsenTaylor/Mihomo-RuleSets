@@ -8,7 +8,7 @@ Telegram 全球 IP 地址段。
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Telegram_Domain.yaml](Telegram_Domain.yaml) | 域名 | v2.5.0 | 35 |
-| [Telegram_IP.yaml](Telegram_IP.yaml) | IP | v2.5.5 | 15 |
+| [Telegram_IP.yaml](Telegram_IP.yaml) | IP | v2.5.6 | 13 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -17,12 +17,16 @@ rule-providers:
   Telegram_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Domain.yaml
+    path: ./ruleset/Telegram_Domain.yaml
     interval: 86400
   Telegram_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_IP.yaml
+    path: ./ruleset/Telegram_IP.yaml
     interval: 86400
 ```
 

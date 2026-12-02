@@ -8,7 +8,7 @@ X / Twitter 全球 IP 地址段。
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.0 | 27 |
-| [Twitter_IP.yaml](Twitter_IP.yaml) | IP | v2.5.0 | 21 |
+| [Twitter_IP.yaml](Twitter_IP.yaml) | IP | v2.5.1 | 16 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -17,12 +17,16 @@ rule-providers:
   Twitter_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_Domain.yaml
+    path: ./ruleset/Twitter_Domain.yaml
     interval: 86400
   Twitter_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_IP.yaml
+    path: ./ruleset/Twitter_IP.yaml
     interval: 86400
 ```
 
