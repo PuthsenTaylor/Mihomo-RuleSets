@@ -7,7 +7,7 @@ Meta 全球 IP 地址段。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Meta_Domain.yaml](Meta_Domain.yaml) | 域名 | v2.5.5 | 540 |
+| [Meta_Domain.yaml](Meta_Domain.yaml) | 域名 | v2.5.6 | 557 |
 | [Meta_IP.yaml](Meta_IP.yaml) | IP | v2.5.6 | 122 |
 
 ## 接入（Mihomo rule-provider）

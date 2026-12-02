@@ -7,7 +7,7 @@ iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Apple_Domain.yaml](Apple_Domain.yaml) | 域名 | v2.5.8 | 892 |
+| [Apple_Domain.yaml](Apple_Domain.yaml) | 域名 | v2.5.9 | 903 |
 | [Apple_IP.yaml](Apple_IP.yaml) | IP | v2.5.1 | 11 |
 
 ## 接入（Mihomo rule-provider）
