@@ -1,4 +1,4 @@
-# 版本 v2.5.7 · 2026-12-03 00:26 · 共 875 条
+# 版本 v2.5.8 · 2026-12-03 01:27 · 共 872 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务
 payload:
   - PROCESS-NAME,BackupandSync
@@ -8,7 +8,6 @@ payload:
   - PROCESS-NAME,com.google.android.play.games
   - PROCESS-NAME,GoogleDriveFS.exe
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
-  - DOMAIN-SUFFIX,app-analytics-services-att.com
   - DOMAIN-SUFFIX,googleacquisitionmigration.com
   - DOMAIN-SUFFIX,googletraveladservices-cn.com
   - DOMAIN-SUFFIX,certificate-transparency.dev
@@ -363,7 +362,6 @@ payload:
   - DOMAIN-SUFFIX,impermium.com
   - DOMAIN-SUFFIX,lanternal.com
   - DOMAIN-SUFFIX,neverware.com
-  - DOMAIN-SUFFIX,oasisfeng.com
   - DOMAIN-SUFFIX,openthread.io
   - DOMAIN-SUFFIX,pageview.mobi
   - DOMAIN-SUFFIX,recaptcha.net
@@ -583,7 +581,6 @@ payload:
   - DOMAIN-SUFFIX,plus.codes
   - DOMAIN-SUFFIX,revolv.com
   - DOMAIN-SUFFIX,saynow.com
-  - DOMAIN-SUFFIX,schema.org
   - DOMAIN-SUFFIX,sheets.new
   - DOMAIN-SUFFIX,slides.new
   - DOMAIN-SUFFIX,urchin.com

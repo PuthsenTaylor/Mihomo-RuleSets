@@ -1,31 +1,22 @@
-# 版本 v2.5.4 · 日期 2026-12-02 · 时间 15:09 · 共 557 条
+# 版本 v2.5.5 · 日期 2026-12-03 · 时间 01:27 · 共 540 条
 # 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名
 payload:
   - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com
-  - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
-  - DOMAIN-SUFFIX,acheter-followers-instagram.com
   - DOMAIN-SUFFIX,facebookadvertisingsecrets.com
-  - DOMAIN-SUFFIX,achat-followers-instagram.com
-  - DOMAIN-SUFFIX,acheterfollowersinstagram.com
   - DOMAIN-SUFFIX,facebookmarketingpartners.com
-  - DOMAIN-SUFFIX,howtohackfacebook-account.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
   - DOMAIN-SUFFIX,facebookmarketingpartner.com
   - DOMAIN-SUFFIX,facebookdevelopergarage.com
   - DOMAIN-SUFFIX,fundraisingwithfacebook.com
-  - DOMAIN-SUFFIX,instagramtakipcisatinal.net
   - DOMAIN-SUFFIX,reachtheworldonfacebook.com
   - DOMAIN-SUFFIX,futureofbusinesssurvey.org
   - DOMAIN-SUFFIX,viewpointsfromfacebook.com
   - DOMAIN-SUFFIX,facebook-texas-holdem.com
   - DOMAIN-SUFFIX,facebook-texas-holdem.net
   - DOMAIN-SUFFIX,instagram-engineering.com
-  - DOMAIN-SUFFIX,como-hackearfacebook.com
   - DOMAIN-SUFFIX,facebookgraphsearch.info
   - DOMAIN-SUFFIX,facebooklikeexchange.com
-  - DOMAIN-SUFFIX,instagramtakiphilesi.com
   - DOMAIN-SUFFIX,advancediddetection.com
-  - DOMAIN-SUFFIX,buyingfacebooklikes.com
   - DOMAIN-SUFFIX,facebookcoronavirus.com
   - DOMAIN-SUFFIX,facebookgraphsearch.com
   - DOMAIN-SUFFIX,facebooklivestaging.net
@@ -81,10 +72,8 @@ payload:
   - DOMAIN-SUFFIX,facebookvacation.com
   - DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,friendfeed-media.com
-  - DOMAIN-SUFFIX,instagramhilecim.com
   - DOMAIN-SUFFIX,instagramizlenme.com
   - DOMAIN-SUFFIX,online-instagram.com
-  - DOMAIN-SUFFIX,theinstagramhack.com
   - DOMAIN-SUFFIX,facebook-studio.com
   - DOMAIN-SUFFIX,facebookconnect.com
   - DOMAIN-SUFFIX,facebookstories.com
@@ -98,7 +87,6 @@ payload:
   - DOMAIN-SUFFIX,instagram-brand.com
   - DOMAIN-SUFFIX,instagram-press.com
   - DOMAIN-SUFFIX,instagram-press.net
-  - DOMAIN-SUFFIX,instagramhilesi.org
   - DOMAIN-SUFFIX,instagramsepeti.com
   - DOMAIN-SUFFIX,instanttelegram.com
   - DOMAIN-SUFFIX,midentsolutions.com
@@ -123,8 +111,6 @@ payload:
   - DOMAIN-SUFFIX,facebooksafety.com
   - DOMAIN-SUFFIX,facebooksignup.net
   - DOMAIN-SUFFIX,friendfeed-api.com
-  - DOMAIN-SUFFIX,hackerfacebook.com
-  - DOMAIN-SUFFIX,hackfacebookid.com
   - DOMAIN-SUFFIX,instagram-help.com
   - DOMAIN-SUFFIX,instagramlogin.com
   - DOMAIN-SUFFIX,instagramphoto.com
@@ -153,7 +139,6 @@ payload:
   - DOMAIN-SUFFIX,instafollower.com
   - DOMAIN-SUFFIX,instagramkusu.com
   - DOMAIN-SUFFIX,instagramtips.com
-  - DOMAIN-SUFFIX,login-account.net
   - DOMAIN-SUFFIX,oculusconnect.com
   - DOMAIN-SUFFIX,web-instagram.net
   - DOMAIN-SUFFIX,whatsappbrand.com
@@ -181,7 +166,6 @@ payload:
   - DOMAIN-SUFFIX,fbinnovation.com
   - DOMAIN-SUFFIX,freefacebook.com
   - DOMAIN-SUFFIX,freefacebook.net
-  - DOMAIN-SUFFIX,hackfacebook.com
   - DOMAIN-SUFFIX,httpfacebook.com
   - DOMAIN-SUFFIX,instachecker.com
   - DOMAIN-SUFFIX,instagramium.com
@@ -218,7 +202,6 @@ payload:
   - DOMAIN-SUFFIX,facfacebook.com
   - DOMAIN-SUFFIX,fbmarketing.com
   - DOMAIN-SUFFIX,fbmessenger.com
-  - DOMAIN-SUFFIX,freefblikes.com
   - DOMAIN-SUFFIX,friendbook.info
   - DOMAIN-SUFFIX,hifacebook.info
   - DOMAIN-SUFFIX,instafallow.com
