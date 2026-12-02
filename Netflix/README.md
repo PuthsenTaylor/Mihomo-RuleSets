@@ -8,7 +8,7 @@ Netflix、Fast.com 等奈飞服务域名。
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Netflix_Domain.yaml](Netflix_Domain.yaml) | 域名 | v2.5.1 | 24 |
-| [Netflix_IP.yaml](Netflix_IP.yaml) | IP | v2.5.3 | 1122 |
+| [Netflix_IP.yaml](Netflix_IP.yaml) | IP | v2.5.4 | 1123 |
 
 ## 接入（Mihomo rule-provider）
 
