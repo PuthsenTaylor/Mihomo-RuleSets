@@ -6,7 +6,7 @@ Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务与进�
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.2 | 17 |
+| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.3 | 17 |
 
 ## 接入（Mihomo rule-provider）
 

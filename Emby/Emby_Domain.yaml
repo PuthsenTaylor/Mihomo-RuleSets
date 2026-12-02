@@ -1,4 +1,4 @@
-# 版本 v2.5.2 · 日期 2026-12-02 · 时间 15:09 · 共 17 条
+# 版本 v2.5.3 · 日期 2026-12-03 · 时间 00:26 · 共 17 条
 # 内容：Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务与进程名
 payload:
   - PROCESS-NAME,com.mb.android
@@ -16,5 +16,5 @@ payload:
   - DOMAIN-SUFFIX,emby.media
   - DOMAIN-SUFFIX,uhdnow.com
   - DOMAIN-SUFFIX,uhdgo.com
-  - DOMAIN-SUFFIX,emby.org
+  - DOMAIN-SUFFIX,inch.red
   - DOMAIN-SUFFIX,emby.tv
