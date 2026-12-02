@@ -59,13 +59,13 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 14,999 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
+全仓 23 份文件，共 14,988 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.4、LAN_IP v2.5.1 | 181 | 局域网本地域名与私有、保留等 IP 地址段 |
 | [Google](Google/) | Google_Domain v2.5.9、Google_IP v2.5.3 | 7,678 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
-| [Apple](Apple/) | Apple_Domain v2.5.9、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
+| [Apple](Apple/) | Apple_Domain v2.5.10、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.4 | 1,147 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.3 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.3 | 17 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
