@@ -7,8 +7,8 @@ YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Dr
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.8 | 872 |
-| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.2 | 6809 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.9 | 870 |
+| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.3 | 6808 |
 
 ## 接入（Mihomo rule-provider）
 
