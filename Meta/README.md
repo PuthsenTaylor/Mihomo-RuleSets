@@ -7,8 +7,8 @@ Meta 全球 IP 地址段。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Meta_Domain.yaml](Meta_Domain.yaml) | 域名 | v2.5.3 | 560 |
-| [Meta_IP.yaml](Meta_IP.yaml) | IP | v2.5.5 | 139 |
+| [Meta_Domain.yaml](Meta_Domain.yaml) | 域名 | v2.5.4 | 557 |
+| [Meta_IP.yaml](Meta_IP.yaml) | IP | v2.5.6 | 122 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -17,12 +17,16 @@ rule-providers:
   Meta_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Domain.yaml
+    path: ./ruleset/Meta_Domain.yaml
     interval: 86400
   Meta_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_IP.yaml
+    path: ./ruleset/Meta_IP.yaml
     interval: 86400
 ```
 
