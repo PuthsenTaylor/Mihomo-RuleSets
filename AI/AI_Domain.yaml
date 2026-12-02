@@ -1,15 +1,16 @@
-# 版本 v2.5.6 · 日期 2026-11-30 · 时间 20:00 · 共 236 条
+# 版本 v2.5.7 · 2026-12-02 15:38 · 共 255 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
 payload:
-  - DOMAIN,api.msn.com
-  - DOMAIN,assets.msn.com
   - DOMAIN,aurora-customization-usw2.lithium.com
+  - DOMAIN,bingsettingssearch.trafficmanager.net
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
+  - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,location.microsoft.com
   - DOMAIN,o1158394.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
@@ -24,12 +25,8 @@ payload:
   - DOMAIN,pplx-res.cloudinary.com
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,production-openaicom-storage.azureedge.net
-  - DOMAIN,r.bing.com
   - DOMAIN,self.events.data.microsoft.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
-  - DOMAIN,services.bingapis.com
-  - DOMAIN,sydney.bing.com
-  - DOMAIN,www.bing.com
   - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
@@ -44,11 +41,12 @@ payload:
   - DOMAIN-SUFFIX,modelcontextprotocol.io
   - DOMAIN-SUFFIX,diabrowser.engineering
   - DOMAIN-SUFFIX,artificialanalysis.ai
+  - DOMAIN-SUFFIX,bingapistatistics.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN-SUFFIX,claudeusercontent.com
   - DOMAIN-SUFFIX,copilot.microsoft.com
-  - DOMAIN-SUFFIX,edgeservices.bing.com
   - DOMAIN-SUFFIX,envatousercontent.com
+  - DOMAIN-SUFFIX,bingvisualsearch.com
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,openaicom.imgix.net
@@ -65,8 +63,10 @@ payload:
   - DOMAIN-SUFFIX,claudestudio.com
   - DOMAIN-SUFFIX,firefly.adobe.io
   - DOMAIN-SUFFIX,nousresearch.com
+  - DOMAIN-SUFFIX,virtualearth.net
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,bingsandbox.com
   - DOMAIN-SUFFIX,claudepages.dev
   - DOMAIN-SUFFIX,codeiumdata.com
   - DOMAIN-SUFFIX,copilot-stg.com
@@ -79,6 +79,7 @@ payload:
   - DOMAIN-SUFFIX,ampworkers.com
   - DOMAIN-SUFFIX,anthropic.team
   - DOMAIN-SUFFIX,assemblyai.com
+  - DOMAIN-SUFFIX,bingstatic.com
   - DOMAIN-SUFFIX,commandcode.ai
   - DOMAIN-SUFFIX,cursor-cdn.com
   - DOMAIN-SUFFIX,diabrowser.com
@@ -87,6 +88,7 @@ payload:
   - DOMAIN-SUFFIX,jetbrains.team
   - DOMAIN-SUFFIX,kotlinconf.com
   - DOMAIN-SUFFIX,kotlinlang.org
+  - DOMAIN-SUFFIX,liveperson.net
   - DOMAIN-SUFFIX,midjourney.com
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,perplexity.com
@@ -105,12 +107,14 @@ payload:
   - DOMAIN-SUFFIX,jetbrains.net
   - DOMAIN-SUFFIX,jetbrains.org
   - DOMAIN-SUFFIX,langchain.com
+  - DOMAIN-SUFFIX,lpsnmedia.net
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,openrouter.ai
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,ai.azure.com
   - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,bingapis.com
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,context7.com
@@ -136,6 +140,7 @@ payload:
   - DOMAIN-SUFFIX,synthesia.io
   - DOMAIN-SUFFIX,together.xyz
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,cerebras.ai
   - DOMAIN-SUFFIX,chatgpt.com
@@ -153,12 +158,14 @@ payload:
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lumalabs.ai
   - DOMAIN-SUFFIX,manus.space
+  - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,tabnine.com
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,claude.app
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claude.dev
@@ -173,6 +180,7 @@ payload:
   - DOMAIN-SUFFIX,heygen.com
   - DOMAIN-SUFFIX,kilo.codes
   - DOMAIN-SUFFIX,lmarena.ai
+  - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,mistral.ai
   - DOMAIN-SUFFIX,mozilla.ai
   - DOMAIN-SUFFIX,notegpt.io
@@ -184,6 +192,8 @@ payload:
   - DOMAIN-SUFFIX,recraft.ai
   - DOMAIN-SUFFIX,replit.com
   - DOMAIN-SUFFIX,runway.com
+  - DOMAIN-SUFFIX,tripo3d.ai
+  - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,cline.bot
@@ -193,9 +203,13 @@ payload:
   - DOMAIN-SUFFIX,gamma.app
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,novita.ai
   - DOMAIN-SUFFIX,phind.com
+  - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,arena.ai
+  - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,bing.net
   - DOMAIN-SUFFIX,bolt.new
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,cody.dev
@@ -214,11 +228,14 @@ payload:
   - DOMAIN-SUFFIX,udio.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,duck.ai
   - DOMAIN-SUFFIX,kilo.ai
+  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kotl.in
   - DOMAIN-SUFFIX,krea.ai
   - DOMAIN-SUFFIX,ktor.io
+  - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,suno.ai
@@ -229,11 +246,13 @@ payload:
   - DOMAIN-SUFFIX,bfl.ai
   - DOMAIN-SUFFIX,fal.ai
   - DOMAIN-SUFFIX,h2o.ai
+  - DOMAIN-SUFFIX,msn.cn
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,jb.gg
   - DOMAIN-SUFFIX,pi.ai
+  - DOMAIN-SUFFIX,bing
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,openai

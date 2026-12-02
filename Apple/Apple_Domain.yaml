@@ -1,4 +1,4 @@
-# 版本 v2.5.6 · 日期 2026-12-02 · 时间 15:09 · 共 896 条
+# 版本 v2.5.7 · 2026-12-02 15:38 · 共 906 条
 # 内容：iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务
 payload:
   - PROCESS-NAME,apsd
@@ -18,6 +18,7 @@ payload:
   - DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
   - DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
   - DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
+  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
   - DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net
   - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
   - DOMAIN-SUFFIX,p-events-delivery.akamaized.net
@@ -40,6 +41,8 @@ payload:
   - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
   - DOMAIN-SUFFIX,12diasderegalosdeitunes.com
   - DOMAIN-SUFFIX,applepremiumreseller.com.au
+  - DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+  - DOMAIN-SUFFIX,origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,store.apple.com.edgekey.net
   - DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
   - DOMAIN-SUFFIX,12diasderegalosdeitunes.co
@@ -55,9 +58,12 @@ payload:
   - DOMAIN-SUFFIX,applefinalcutproworld.net
   - DOMAIN-SUFFIX,applefinalcutproworld.org
   - DOMAIN-SUFFIX,axm-usercontent-apple.com
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net
   - DOMAIN-SUFFIX,www.apple.com.edgekey.net
   - DOMAIN-SUFFIX,xn--hxtr4rozx.xn--czr694b
+  - DOMAIN-SUFFIX,apple-support.akadns.net
   - DOMAIN-SUFFIX,apple.com.mwcloudcdn.com
+  - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
   - DOMAIN-SUFFIX,cooliphonecasesstore.com
   - DOMAIN-SUFFIX,designeriphonescases.com
   - DOMAIN-SUFFIX,apple-livephotoskit.com
@@ -68,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,cheapheadphonesland.com
   - DOMAIN-SUFFIX,cheapheadphonessale.com
   - DOMAIN-SUFFIX,iphoneacessorios.com.br
+  - DOMAIN-SUFFIX,ls-apple.com.akadns.net
   - DOMAIN-SUFFIX,myferrariheadphones.com
   - DOMAIN-SUFFIX,xn--gtvz22d.xn--hxt814e
   - DOMAIN-SUFFIX,xn--ohq11k7pl25iyo8a.cn
@@ -77,6 +84,7 @@ payload:
   - DOMAIN-SUFFIX,applemusicfestival.com
   - DOMAIN-SUFFIX,appleschoolcontent.com
   - DOMAIN-SUFFIX,headphonesretailer.com
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,imac-applecomputer.com
   - DOMAIN-SUFFIX,iphone5casescovers.com
   - DOMAIN-SUFFIX,itunes.com.edgekey.net
@@ -96,11 +104,13 @@ payload:
   - DOMAIN-SUFFIX,drdreheadphonekey.com
   - DOMAIN-SUFFIX,gamebeforethegame.com
   - DOMAIN-SUFFIX,icloud-content.com.cn
+  - DOMAIN-SUFFIX,icloud.com.akadns.net
   - DOMAIN-SUFFIX,imacapplecomputer.com
   - DOMAIN-SUFFIX,macintoshsoftware.com
   - DOMAIN-SUFFIX,officialheadphone.com
   - DOMAIN-SUFFIX,tracking-location.com
   - DOMAIN-SUFFIX,1to1computing.com.au
+  - DOMAIN-SUFFIX,apple.com.akadns.net
   - DOMAIN-SUFFIX,appleclassicipod.com
   - DOMAIN-SUFFIX,applecomputer.com.cn
   - DOMAIN-SUFFIX,applecomputer.com.hk
