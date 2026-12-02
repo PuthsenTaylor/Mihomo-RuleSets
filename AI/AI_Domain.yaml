@@ -1,4 +1,4 @@
-# 版本 v2.5.9 · 2026-12-03 01:27 · 共 211 条
+# 版本 v2.5.10 · 2026-12-03 02:43 · 共 215 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
 payload:
   - DOMAIN,copilot-proxy.githubusercontent.com
@@ -70,13 +70,13 @@ payload:
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,perplexity.com
   - DOMAIN-SUFFIX,plannotator.ai
-  - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,coderabbit.ai
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,deepinfra.com
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,grammarly.com
+  - DOMAIN-SUFFIX,higgsfield.ai
   - DOMAIN-SUFFIX,inflection.ai
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -114,7 +114,6 @@ payload:
   - DOMAIN-SUFFIX,claude.site
   - DOMAIN-SUFFIX,clipdrop.co
   - DOMAIN-SUFFIX,codeium.com
-  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,copilot.com
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,ideogram.ai
@@ -156,7 +155,9 @@ payload:
   - DOMAIN-SUFFIX,recraft.ai
   - DOMAIN-SUFFIX,replit.com
   - DOMAIN-SUFFIX,runway.com
+  - DOMAIN-SUFFIX,tavily.com
   - DOMAIN-SUFFIX,tripo3d.ai
+  - DOMAIN-SUFFIX,writer.com
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,claude.ai
@@ -171,10 +172,12 @@ payload:
   - DOMAIN-SUFFIX,novita.ai
   - DOMAIN-SUFFIX,phind.com
   - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,ai21.com
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,bolt.new
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,cody.dev
+  - DOMAIN-SUFFIX,d-id.com
   - DOMAIN-SUFFIX,devin.ai
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.space
@@ -203,6 +206,7 @@ payload:
   - DOMAIN-SUFFIX,zed.dev
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,bfl.ai
+  - DOMAIN-SUFFIX,exa.ai
   - DOMAIN-SUFFIX,fal.ai
   - DOMAIN-SUFFIX,h2o.ai
   - DOMAIN-SUFFIX,v0.app
