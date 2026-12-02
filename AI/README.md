@@ -7,7 +7,7 @@ ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot �
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.8 | 253 |
+| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.9 | 211 |
 | [AI_IP.yaml](AI_IP.yaml) | IP | v2.5.1 | 2 |
 
 ## 接入（Mihomo rule-provider）
