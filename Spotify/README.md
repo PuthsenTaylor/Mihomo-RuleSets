@@ -7,7 +7,7 @@ Spotify 全球 IP 地址段。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.0 | 32 |
+| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.1 | 33 |
 | [Spotify_IP.yaml](Spotify_IP.yaml) | IP | v2.5.0 | 2 |
 
 ## 接入（Mihomo rule-provider）

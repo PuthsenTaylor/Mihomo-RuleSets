@@ -1,4 +1,4 @@
-# 版本 v2.5.0 · 日期 2026-11-25 · 时间 10:04 · 共 32 条
+# 版本 v2.5.1 · 日期 2026-12-03 · 时间 00:26 · 共 33 条
 # 内容：Spotify、Anchor 等服务域名
 payload:
   - PROCESS-NAME,com.spotify.music
@@ -26,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,spotilocal.com
   - DOMAIN-SUFFIX,byspotify.com
   - DOMAIN-SUFFIX,tospotify.com
+  - DOMAIN-SUFFIX,megaphone.fm
   - DOMAIN-SUFFIX,spotify.link
   - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,anchor.fm
