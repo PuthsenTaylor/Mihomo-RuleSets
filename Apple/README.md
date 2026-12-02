@@ -7,7 +7,7 @@ iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Apple_Domain.yaml](Apple_Domain.yaml) | 域名 | v2.5.5 | 1441 |
+| [Apple_Domain.yaml](Apple_Domain.yaml) | 域名 | v2.5.6 | 896 |
 | [Apple_IP.yaml](Apple_IP.yaml) | IP | v2.5.1 | 11 |
 
 ## 接入（Mihomo rule-provider）
@@ -17,12 +17,16 @@ rule-providers:
   Apple_Domain:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_Domain.yaml
+    path: ./ruleset/Apple_Domain.yaml
     interval: 86400
   Apple_IP:
     type: http
     behavior: classical
+    format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_IP.yaml
+    path: ./ruleset/Apple_IP.yaml
     interval: 86400
 ```
 
