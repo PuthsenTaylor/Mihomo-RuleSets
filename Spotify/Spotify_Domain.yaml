@@ -1,12 +1,14 @@
-# 版本 v2.5.1 · 日期 2026-12-03 · 时间 00:26 · 共 33 条
+# 版本 v2.5.2 · 日期 2026-12-03 · 时间 11:42 · 共 36 条
 # 内容：Spotify、Anchor 等服务域名
 payload:
+  - PROCESS-NAME,com.spotify.kids
   - PROCESS-NAME,com.spotify.music
+  - PROCESS-NAME,com.spotify.s4a
+  - PROCESS-NAME,fm.anchor.android
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,cdn-spotify-experiments.conductrics.com
   - DOMAIN,heads-ak-spotify-com.akamaized.net
   - DOMAIN,spotify.map.fastly.net
-  - DOMAIN,spotify.map.fastlylb.net
   - DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net
   - DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
   - DOMAIN-SUFFIX,spotify-com.akamaized.net
@@ -24,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,spotifycdn.com
   - DOMAIN-SUFFIX,spotifycdn.net
   - DOMAIN-SUFFIX,spotilocal.com
+  - DOMAIN-SUFFIX,whosampled.com
   - DOMAIN-SUFFIX,byspotify.com
   - DOMAIN-SUFFIX,tospotify.com
   - DOMAIN-SUFFIX,megaphone.fm
