@@ -59,7 +59,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 14,987 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
+全仓 23 份文件，共 14,988 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [TikTok](TikTok/) | TikTok_Domain v2.5.4 | 267 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.2、Spotify_IP v2.5.1 | 40 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.1、Telegram_IP v2.5.7 | 52 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
-| [Meta](Meta/) | Meta_Domain v2.5.6、Meta_IP v2.5.6 | 679 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
+| [Meta](Meta/) | Meta_Domain v2.5.7、Meta_IP v2.5.7 | 680 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.2、Twitter_IP v2.5.3 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
 | [AI](AI/) | AI_Domain v2.5.11、AI_IP v2.5.1 | 206 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
 | [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.9、Domestic-Direct_IP v2.5.7 | 3,551 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、华为、联想、荣耀、vivo、米哈游、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
