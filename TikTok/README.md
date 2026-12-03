@@ -6,7 +6,7 @@ TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外�
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.3 | 265 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.4 | 267 |
 
 ## 接入（Mihomo rule-provider）
 
