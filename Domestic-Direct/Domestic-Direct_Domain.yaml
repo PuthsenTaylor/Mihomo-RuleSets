@@ -1,4 +1,4 @@
-# 版本 v2.6.7 · 2026-12-03 02:17 · 共 3453 条
+# 版本 v2.6.8 · 2026-12-03 12:31 · 共 3436 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -15,7 +15,6 @@ payload:
   - DOMAIN-SUFFIX,lenovo.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,cloud-industry-delivery.site
   - DOMAIN-SUFFIX,feishuopenplatformrecord.com
-  - DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
   - DOMAIN-SUFFIX,tencentdigitalassistant.com
   - DOMAIN-SUFFIX,icbcstandardsecurities.com
   - DOMAIN-SUFFIX,mcc460.pub.3gppnetwork.org
@@ -35,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,myhuaweicloud-custom.com
   - DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
   - DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
-  - DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
   - DOMAIN-SUFFIX,tencentelasticsearch.com
   - DOMAIN-SUFFIX,volcanoaisearchshare.com
   - DOMAIN-SUFFIX,360buyinternational.com
@@ -539,7 +537,6 @@ payload:
   - DOMAIN-SUFFIX,qcloudcdntest.cn
   - DOMAIN-SUFFIX,qcloudcos.com.cn
   - DOMAIN-SUFFIX,qcloudmarket.com
-  - DOMAIN-SUFFIX,qingtingtrip.com
   - DOMAIN-SUFFIX,qqgamedesign.com
   - DOMAIN-SUFFIX,qualitycloud.top
   - DOMAIN-SUFFIX,realmemobile.com
@@ -1308,7 +1305,6 @@ payload:
   - DOMAIN-SUFFIX,goto-game.org
   - DOMAIN-SUFFIX,govqcloud.com
   - DOMAIN-SUFFIX,hao123.com.sg
-  - DOMAIN-SUFFIX,hao123img.com
   - DOMAIN-SUFFIX,hapierxia.com
   - DOMAIN-SUFFIX,hapipixia.com
   - DOMAIN-SUFFIX,hapiyixia.com
@@ -1555,7 +1551,6 @@ payload:
   - DOMAIN-SUFFIX,baidu.com.cn
   - DOMAIN-SUFFIX,baiduapp.com
   - DOMAIN-SUFFIX,baidubce.com
-  - DOMAIN-SUFFIX,baidubcr.com
   - DOMAIN-SUFFIX,baidupcs.com
   - DOMAIN-SUFFIX,baidupcs.net
   - DOMAIN-SUFFIX,baifubao.com
@@ -1581,10 +1576,8 @@ payload:
   - DOMAIN-SUFFIX,biliintl.com
   - DOMAIN-SUFFIX,bilivideo.cn
   - DOMAIN-SUFFIX,binance.info
-  - DOMAIN-SUFFIX,binancezh.be
   - DOMAIN-SUFFIX,binancezh.cc
   - DOMAIN-SUFFIX,binancezh.co
-  - DOMAIN-SUFFIX,binancezh.sh
   - DOMAIN-SUFFIX,bitget.cloud
   - DOMAIN-SUFFIX,bnbchain.org
   - DOMAIN-SUFFIX,bocichina.cn
@@ -1594,7 +1587,6 @@ payload:
   - DOMAIN-SUFFIX,bpigagtm.net
   - DOMAIN-SUFFIX,bsappapi.com
   - DOMAIN-SUFFIX,bscdnweb.com
-  - DOMAIN-SUFFIX,building.fun
   - DOMAIN-SUFFIX,buydouke.com
   - DOMAIN-SUFFIX,byte-test.cn
   - DOMAIN-SUFFIX,bytedance.cn
@@ -1732,7 +1724,6 @@ payload:
   - DOMAIN-SUFFIX,jingdong.com
   - DOMAIN-SUFFIX,jiyoujia.com
   - DOMAIN-SUFFIX,juhuiwan.com
-  - DOMAIN-SUFFIX,juhuiwan.net
   - DOMAIN-SUFFIX,kaola.com.hk
   - DOMAIN-SUFFIX,kaolacdn.com
   - DOMAIN-SUFFIX,kcbebank.com
@@ -1769,7 +1760,6 @@ payload:
   - DOMAIN-SUFFIX,minitiao.com
   - DOMAIN-SUFFIX,missevan.com
   - DOMAIN-SUFFIX,miyoushe.com
-  - DOMAIN-SUFFIX,mmarket6.com
   - DOMAIN-SUFFIX,myalicdn.com
   - DOMAIN-SUFFIX,myqcloud.com
   - DOMAIN-SUFFIX,myqcloud.net
@@ -1868,7 +1858,6 @@ payload:
   - DOMAIN-SUFFIX,weibocdn.com
   - DOMAIN-SUFFIX,weibopay.com
   - DOMAIN-SUFFIX,wetvinfo.com
-  - DOMAIN-SUFFIX,wo-link.tech
   - DOMAIN-SUFFIX,wo116114.com
   - DOMAIN-SUFFIX,womendedw.cn
   - DOMAIN-SUFFIX,writingo.net
@@ -2196,7 +2185,6 @@ payload:
   - DOMAIN-SUFFIX,ovscdns.net
   - DOMAIN-SUFFIX,phpwind.com
   - DOMAIN-SUFFIX,phpwind.net
-  - DOMAIN-SUFFIX,powerapp.io
   - DOMAIN-SUFFIX,qdwebim.com
   - DOMAIN-SUFFIX,qianxun.com
   - DOMAIN-SUFFIX,qingfuwu.cn
@@ -2401,7 +2389,6 @@ payload:
   - DOMAIN-SUFFIX,bitauto.hk
   - DOMAIN-SUFFIX,bitget.com
   - DOMAIN-SUFFIX,bkapps.com
-  - DOMAIN-SUFFIX,bnappzh.co
   - DOMAIN-SUFFIX,bplslb.com
   - DOMAIN-SUFFIX,bsb.com.cn
   - DOMAIN-SUFFIX,build9s.io
@@ -2443,7 +2430,6 @@ payload:
   - DOMAIN-SUFFIX,coding.net
   - DOMAIN-SUFFIX,cozeide.cn
   - DOMAIN-SUFFIX,ctexcel.ca
-  - DOMAIN-SUFFIX,ctexcel.fr
   - DOMAIN-SUFFIX,ctexcel.us
   - DOMAIN-SUFFIX,ctyuncs.cn
   - DOMAIN-SUFFIX,ctyunxs.cn
@@ -3091,7 +3077,6 @@ payload:
   - DOMAIN-SUFFIX,10010.cn
   - DOMAIN-SUFFIX,10086.cn
   - DOMAIN-SUFFIX,11222.cn
-  - DOMAIN-SUFFIX,126.link
   - DOMAIN-SUFFIX,163cn.tv
   - DOMAIN-SUFFIX,1688.com
   - DOMAIN-SUFFIX,21cn.com
@@ -3128,7 +3113,6 @@ payload:
   - DOMAIN-SUFFIX,baidu.cc
   - DOMAIN-SUFFIX,baidu.cn
   - DOMAIN-SUFFIX,bhsr.com
-  - DOMAIN-SUFFIX,bili2.cc
   - DOMAIN-SUFFIX,bnbzh.ac
   - DOMAIN-SUFFIX,buf35.cn
   - DOMAIN-SUFFIX,cdnv1.cn
@@ -3186,7 +3170,6 @@ payload:
   - DOMAIN-SUFFIX,igtm.pub
   - DOMAIN-SUFFIX,imqq.com
   - DOMAIN-SUFFIX,imqq.net
-  - DOMAIN-SUFFIX,imweb.io
   - DOMAIN-SUFFIX,iqoo.com
   - DOMAIN-SUFFIX,ivweb.io
   - DOMAIN-SUFFIX,ivwi3.cn
