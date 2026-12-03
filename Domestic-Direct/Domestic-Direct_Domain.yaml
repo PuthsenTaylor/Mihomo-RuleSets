@@ -1,4 +1,4 @@
-# 版本 v2.6.11 · 日期 2026-12-03 · 时间 20:51 · 共 3668 条
+# 版本 v2.6.12 · 日期 2026-12-03 · 时间 21:52 · 共 3678 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -492,6 +492,7 @@ payload:
   - DOMAIN-SUFFIX,cloudxianyou.com
   - DOMAIN-SUFFIX,cloudyueyang.com
   - DOMAIN-SUFFIX,ctripgslb.com.cn
+  - DOMAIN-SUFFIX,diandianlife.top
   - DOMAIN-SUFFIX,didimobility.com
   - DOMAIN-SUFFIX,dingtalkapps.com
   - DOMAIN-SUFFIX,dongchediapp.com
@@ -644,6 +645,7 @@ payload:
   - DOMAIN-SUFFIX,aliyunidaas.com
   - DOMAIN-SUFFIX,animetamashi.cn
   - DOMAIN-SUFFIX,antgroup-inc.cn
+  - DOMAIN-SUFFIX,askdiandian.com
   - DOMAIN-SUFFIX,auxsmart.com.cn
   - DOMAIN-SUFFIX,auxsolar.com.cn
   - DOMAIN-SUFFIX,auxsolcloud.com
@@ -905,7 +907,10 @@ payload:
   - DOMAIN-SUFFIX,zhuoyuegame.net
   - DOMAIN-SUFFIX,1234567.com.cn
   - DOMAIN-SUFFIX,4001961200.com
+  - DOMAIN-SUFFIX,4008000000.com
+  - DOMAIN-SUFFIX,51changxie.com
   - DOMAIN-SUFFIX,8008205555.com
+  - DOMAIN-SUFFIX,91changxie.com
   - DOMAIN-SUFFIX,acfunchina.com
   - DOMAIN-SUFFIX,acfunchina.net
   - DOMAIN-SUFFIX,activity01.com
@@ -1691,6 +1696,7 @@ payload:
   - DOMAIN-SUFFIX,cdnhwc10.com
   - DOMAIN-SUFFIX,cdrcbank.com
   - DOMAIN-SUFFIX,celersyn.com
+  - DOMAIN-SUFFIX,changxie.com
   - DOMAIN-SUFFIX,changyou.com
   - DOMAIN-SUFFIX,chaspark.com
   - DOMAIN-SUFFIX,chatdrama.cn
@@ -1700,6 +1706,7 @@ payload:
   - DOMAIN-SUFFIX,chinauos.com
   - DOMAIN-SUFFIX,cignacmb.com
   - DOMAIN-SUFFIX,citiciam.com
+  - DOMAIN-SUFFIX,citicifh.com
   - DOMAIN-SUFFIX,cloud-xm.com
   - DOMAIN-SUFFIX,cloudbase.cn
   - DOMAIN-SUFFIX,cloudczs.com
@@ -2980,6 +2987,8 @@ payload:
   - DOMAIN-SUFFIX,amemv.net
   - DOMAIN-SUFFIX,andfx.net
   - DOMAIN-SUFFIX,anker.com
+  - DOMAIN-SUFFIX,auxcac.cn
+  - DOMAIN-SUFFIX,auxyl.com
   - DOMAIN-SUFFIX,b2bgo.com
   - DOMAIN-SUFFIX,baidu.com
   - DOMAIN-SUFFIX,baike.com
@@ -2995,6 +3004,7 @@ payload:
   - DOMAIN-SUFFIX,bili22.cn
   - DOMAIN-SUFFIX,bili23.cn
   - DOMAIN-SUFFIX,bili33.cn
+  - DOMAIN-SUFFIX,bjpaa.org
   - DOMAIN-SUFFIX,blmpb.com
   - DOMAIN-SUFFIX,boccfc.cc
   - DOMAIN-SUFFIX,boccfc.cn
