@@ -1,4 +1,4 @@
-# 版本 v2.5.10 · 2026-12-03 02:43 · 共 215 条
+# 版本 v2.5.11 · 2026-12-03 12:40 · 共 204 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
 payload:
   - DOMAIN,copilot-proxy.githubusercontent.com
@@ -99,14 +99,12 @@ payload:
   - DOMAIN-SUFFIX,fireworks.ai
   - DOMAIN-SUFFIX,jetbrains.ai
   - DOMAIN-SUFFIX,magnific.com
-  - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN-SUFFIX,openspec.dev
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,stability.ai
   - DOMAIN-SUFFIX,synthesia.io
   - DOMAIN-SUFFIX,together.xyz
   - DOMAIN-SUFFIX,windsurf.com
-  - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,cerebras.ai
   - DOMAIN-SUFFIX,chatgpt.com
@@ -121,15 +119,12 @@ payload:
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lumalabs.ai
-  - DOMAIN-SUFFIX,manus.space
-  - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,tabnine.com
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,typesafe.ai
-  - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,claude.app
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claude.dev
@@ -143,7 +138,6 @@ payload:
   - DOMAIN-SUFFIX,heygen.com
   - DOMAIN-SUFFIX,kilo.codes
   - DOMAIN-SUFFIX,lmarena.ai
-  - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,mistral.ai
   - DOMAIN-SUFFIX,mozilla.ai
   - DOMAIN-SUFFIX,notegpt.io
@@ -158,7 +152,6 @@ payload:
   - DOMAIN-SUFFIX,tavily.com
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,writer.com
-  - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,cline.bot
@@ -182,8 +175,6 @@ payload:
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,kiro.dev
-  - DOMAIN-SUFFIX,manus.ai
-  - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN-SUFFIX,pika.art
   - DOMAIN-SUFFIX,sider.ai
@@ -193,10 +184,8 @@ payload:
   - DOMAIN-SUFFIX,udio.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,clau.de
-  - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,duck.ai
   - DOMAIN-SUFFIX,kilo.ai
-  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,krea.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,pplx.ai
