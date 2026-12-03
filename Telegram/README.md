@@ -7,8 +7,8 @@ Telegram 全球 IP 地址段。
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Telegram_Domain.yaml](Telegram_Domain.yaml) | 域名 | v2.5.0 | 35 |
-| [Telegram_IP.yaml](Telegram_IP.yaml) | IP | v2.5.6 | 13 |
+| [Telegram_Domain.yaml](Telegram_Domain.yaml) | 域名 | v2.5.1 | 37 |
+| [Telegram_IP.yaml](Telegram_IP.yaml) | IP | v2.5.7 | 15 |
 
 ## 接入（Mihomo rule-provider）
 
