@@ -65,18 +65,18 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.4、LAN_IP v2.5.1 | 181 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.9、Google_IP v2.5.4 | 7,680 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
-| [Apple](Apple/) | Apple_Domain v2.5.10、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
-| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.5 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
+| [Google](Google/) | Google_Domain v2.5.10、Google_IP v2.5.4 | 7,680 | YouTube、Gmail、Gemini 等谷歌全线服务与谷歌全球 IP 地址段 |
+| [Apple](Apple/) | Apple_Domain v2.5.11、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
+| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.6 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.4 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.4 | 18 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.4 | 267 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.2、Spotify_IP v2.5.1 | 40 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.1、Telegram_IP v2.5.7 | 52 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.7、Meta_IP v2.5.7 | 680 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
-| [Twitter](Twitter/) | Twitter_Domain v2.5.2、Twitter_IP v2.5.3 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
-| [AI](AI/) | AI_Domain v2.5.11、AI_IP v2.5.1 | 206 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.9、Domestic-Direct_IP v2.5.7 | 3,551 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、华为、联想、荣耀、vivo、米哈游、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.2、Twitter_IP v2.5.4 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
+| [AI](AI/) | AI_Domain v2.5.12、AI_IP v2.5.1 | 206 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.10、Domestic-Direct_IP v2.5.8 | 3,551 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、华为、联想、荣耀、vivo、米哈游、滴滴、Bilibili、知乎、微博、交易所与国内银行 |
 
 ## 手动接入：rule-provider
 
