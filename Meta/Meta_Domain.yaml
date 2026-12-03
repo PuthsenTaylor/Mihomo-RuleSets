@@ -1,4 +1,4 @@
-# 版本 v2.5.6 · 日期 2026-12-03 · 时间 01:51 · 共 557 条
+# 版本 v2.5.7 · 日期 2026-12-03 · 时间 13:08 · 共 557 条
 # 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名
 payload:
   - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com
@@ -74,7 +74,6 @@ payload:
   - DOMAIN-SUFFIX,facebookexchange.net
   - DOMAIN-SUFFIX,facebookfacebook.com
   - DOMAIN-SUFFIX,facebookmanager.info
-  - DOMAIN-SUFFIX,facebookquotes4u.com
   - DOMAIN-SUFFIX,facebooksecurity.net
   - DOMAIN-SUFFIX,facebooksupplier.com
   - DOMAIN-SUFFIX,facebookswagemea.com
@@ -541,6 +540,7 @@ payload:
   - DOMAIN-SUFFIX,hhvm.com
   - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,klik.me
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,muse.ai
