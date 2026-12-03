@@ -1,8 +1,9 @@
-# 版本 v2.5.3 · 日期 2026-12-02 · 时间 23:54 · 共 265 条
+# 版本 v2.5.4 · 日期 2026-12-03 · 时间 11:30 · 共 267 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施
 payload:
   - PROCESS-NAME,com.ss.android.ugc.tiktok.lite
   - PROCESS-NAME,com.ss.android.ugc.trill
+  - PROCESS-NAME,com.tiktok.lite.go
   - PROCESS-NAME,com.zhiliaoapp.musically
   - PROCESS-NAME,com.zhiliaoapp.musically.go
   - AND,((PROCESS-NAME,com.zhiliaoapp.musically),(DOMAIN-SUFFIX,pstatp.com))
@@ -12,6 +13,7 @@ payload:
   - DOMAIN,pull-hls-l1-mus.pstatp.com
   - DOMAIN,pull-rtmp-l1-mus.pstatp.com
   - DOMAIN,sf3-ttcdn-tos.pstatp.com
+  - DOMAIN,trae-api-sg.mchost.guru
   - DOMAIN-SUFFIX,dataleap-johor-ap-southeast-1.cr.volces.com
   - DOMAIN-SUFFIX,ai-containers-ap-southeast-1.cr.volces.com
   - DOMAIN-SUFFIX,cp-enterprise-ap-southeast-1.cr.volces.com
