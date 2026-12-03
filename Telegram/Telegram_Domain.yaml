@@ -1,8 +1,11 @@
-# 版本 v2.5.0 · 日期 2026-11-25 · 时间 10:04 · 共 35 条
+# 版本 v2.5.1 · 日期 2026-12-03 · 时间 11:52 · 共 37 条
 # 内容：Telegram、Telegra.ph、Fragment、TON 等服务域名
 payload:
+  - PROCESS-NAME,app.nicegram
   - PROCESS-NAME,nekox.messenger
   - PROCESS-NAME,org.telegram.messenger
+  - PROCESS-NAME,org.telegram.plus
+  - PROCESS-NAME,org.thunderdog.challegram
   - PROCESS-NAME,telegram-desktop
   - PROCESS-NAME,Telegram.exe
   - PROCESS-NAME,tw.nekomimi.nekogram
@@ -11,7 +14,6 @@ payload:
   - DOMAIN,api.swiftgram.app
   - DOMAIN-SUFFIX,telegramdownload.com
   - DOMAIN-SUFFIX,cdn-telegram.org
-  - DOMAIN-SUFFIX,telegram-cdn.org
   - DOMAIN-SUFFIX,usercontent.dev
   - DOMAIN-SUFFIX,quiz.directory
   - DOMAIN-SUFFIX,telegram.space
