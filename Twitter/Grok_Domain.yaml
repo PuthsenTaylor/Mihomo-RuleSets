@@ -1,0 +1,8 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 07:05 · 共 5 条
+# 内容：Grok、xAI 等 xAI 服务（自 Twitter 主本提取的独立集，可自行改指 AI 组）
+payload:
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,x.ai
