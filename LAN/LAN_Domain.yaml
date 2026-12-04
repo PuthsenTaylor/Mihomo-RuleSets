@@ -1,23 +1,16 @@
-# 版本 v2.5.4 · 日期 2026-12-03 · 时间 02:31 · 共 152 条
+# 版本 v2.5.5 · 日期 2026-12-05 · 时间 03:51 · 共 144 条
 # 内容：局域网本地域名、路由器管理域名、本地服务发现域名、反向解析域名等
 payload:
   - DOMAIN,aterm.me
-  - DOMAIN,board.zash.run.place
   - DOMAIN,console.gl-inet.com
-  - DOMAIN,dash.sing-box.app
   - DOMAIN,instant.arubanetworks.com
   - DOMAIN,local.adguard.org
   - DOMAIN,localhost.weixin.qq.com
   - DOMAIN,localhost.work.weixin.qq.com
-  - DOMAIN,metacubex.github.io
-  - DOMAIN,metacubexd.pages.dev
   - DOMAIN,oasisauth.h3c.com
   - DOMAIN,repeater.asus.com
   - DOMAIN,router.asus.com
   - DOMAIN,setmeup.arubanetworks.com
-  - DOMAIN,sing-box-dashboard.sagernet.org
-  - DOMAIN,yacd.metacubex.one
-  - DOMAIN,zephyruso.github.io
   - DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
   - DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
   - DOMAIN-SUFFIX,255.255.255.255.in-addr.arpa
@@ -142,7 +135,6 @@ payload:
   - DOMAIN-SUFFIX,my.router
   - DOMAIN-SUFFIX,ui.direct
   - DOMAIN-SUFFIX,wifi.cmcc
-  - DOMAIN-SUFFIX,acl4.ssr
   - DOMAIN-SUFFIX,internal
   - DOMAIN-SUFFIX,leike.cc
   - DOMAIN-SUFFIX,zte.home
