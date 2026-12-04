@@ -1,7 +1,8 @@
 # Netflix
 
-Netflix、Fast.com 等奈飞服务域名。
-奈飞全球 IP 地址段。
+本集收录奈飞服务：Netflix、Fast.com 等服务域名，以及奈飞全球 IP 地址段。
+
+命中本集的流量落 Netflix 策略组。
 
 ## 文件
 

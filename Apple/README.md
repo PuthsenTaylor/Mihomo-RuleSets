@@ -1,7 +1,8 @@
 # Apple
 
-iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务。
-苹果全球 IP 地址段。
+本集收录苹果全线服务：iCloud、App Store、Apple Music、Apple TV、Beats 等服务域名，以及苹果全球 IP 地址段。
+
+命中本集的流量落 Apple 策略组。
 
 ## 文件
 

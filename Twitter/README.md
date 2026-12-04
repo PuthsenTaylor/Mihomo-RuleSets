@@ -1,7 +1,8 @@
 # Twitter
 
-X / Twitter、t.co、xAI / Grok 等服务域名。
-X / Twitter 全球 IP 地址段。
+本集收录 X 相关服务：X / Twitter、t.co、xAI / Grok 等服务域名，以及 X 全球 IP 地址段。
+
+命中本集的流量落 Twitter 策略组。
 
 ## 文件
 

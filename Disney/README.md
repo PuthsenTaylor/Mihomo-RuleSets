@@ -1,6 +1,8 @@
 # Disney
 
-Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等迪士尼家族服务。
+本集收录迪士尼家族服务：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等。
+
+本集只有域名文件。命中本集的流量落 Disney 策略组。
 
 ## 文件
 

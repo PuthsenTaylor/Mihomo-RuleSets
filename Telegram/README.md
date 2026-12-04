@@ -1,7 +1,8 @@
 # Telegram
 
-Telegram、Telegra.ph、Fragment、TON 等服务域名。
-Telegram 全球 IP 地址段。
+本集收录 Telegram 相关服务：Telegram、Telegra.ph、Fragment、TON 等服务域名，以及 Telegram 全球 IP 地址段。
+
+命中本集的流量落 Telegram 策略组。
 
 ## 文件
 

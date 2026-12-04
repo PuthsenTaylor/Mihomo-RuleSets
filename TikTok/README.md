@@ -1,6 +1,8 @@
 # TikTok
 
-TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施。
+本集收录字节跳动海外服务：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等，以及字节全球共用基础设施。
+
+本集只有域名文件：IP 侧覆盖由配套配置中的 ASN 直达行与 GEOIP 兜底承担（原因见根目录 README「架构与口径」）。命中本集的流量落 TikTok 策略组。
 
 ## 文件
 

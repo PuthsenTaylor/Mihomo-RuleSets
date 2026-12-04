@@ -1,7 +1,8 @@
 # Spotify
 
-Spotify、Anchor 等服务域名。
-Spotify 全球 IP 地址段。
+本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，以及 Spotify 全球 IP 地址段。
+
+命中本集的流量落 Spotify 策略组。
 
 ## 文件
 

@@ -1,7 +1,8 @@
 # Google
 
-YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务。
-谷歌全球 IP 地址段。
+本集收录谷歌全线服务：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等服务域名，以及谷歌全球 IP 地址段。
+
+命中本集的流量落 Google 策略组。
 
 ## 文件
 

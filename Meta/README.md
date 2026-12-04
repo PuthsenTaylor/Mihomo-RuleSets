@@ -1,7 +1,8 @@
 # Meta
 
-Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名。
-Meta 全球 IP 地址段。
+本集收录 Meta 全线服务：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名，以及 Meta 全球 IP 地址段。
+
+命中本集的流量落 Meta 策略组。
 
 ## 文件
 

@@ -5,7 +5,9 @@
 
 自建 Mihomo 分流规则集（Rule Set）合集：多家公开作者规则全量合并、逐条审计、零自建，供 Mihomo 内核以 rule-provider（classical）方式加载。
 
-全仓已经过逐条普查细审：每条域名与每个 IP 段逐一核验归属，过误杀与无用两道过滤（多租户共用平台整段、别家宣告的地址段、已注销域名等一律剔除），并以负探针反向核查——未收录的服务应落兜底，不得被任何集误捞；全部集经 Mihomo 内核实载验证，运行时计数与文件条数逐份一致。
+全仓已经过逐条普查细审：每条域名与每个 IP 段逐一核验归属，并过误杀与无用两道过滤——多租户共用平台整段、别家宣告的地址段、已注销域名等一律剔除。
+
+另以负探针反向核查：未收录的服务应落兜底，不得被任何集误捞。全部集经 Mihomo 内核实载验证，运行时计数与文件条数逐份一致。
 
 文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`（每组一个文件夹，点进文件夹可看该组的域名集、IP 集与该组说明）
 
@@ -20,7 +22,8 @@
 ## 分流理念
 
 - **按公司归属分流**：谷歌走谷歌、苹果走苹果，有总公司归属的服务只进总公司集，不按地理名单混编。
-- **国外全代理、国内全直连**：海外服务的第一命中落自家代理策略组，不落漏网、不落直连；国内服务一律直连，在服务商眼中始终是国内 IP，账号风控画像连贯。国内厂商旗下海外面随伞直连（直连不通属国内用户正常结果）；TikTok、Temu、AliExpress 等独立海外品牌不按国内算，归代理侧、不入直连集。
+- **国外全代理、国内全直连**：海外服务的第一命中落自家代理策略组，不落漏网、不落直连；国内服务一律直连，在服务商眼中始终是国内 IP，账号风控画像连贯。
+  国内厂商旗下海外面随伞直连（直连不通属国内用户正常结果）；TikTok、Temu、AliExpress 等独立海外品牌不按国内算，归代理侧、不入直连集。
 - **宁可漏、不可误杀**：多租户共用平台的整段域名不入集，宁可让个别域名走兜底，也不劫持无关流量。
 - **零自建**：每条规则均有公开作者出处，不凭空编写域名；拿不准归属的条目不入集。极少数无作者出处、但经实证确认归属的条目，按点名破例单独登记保留，不在此限。
 - **字节跳动三分离**：海外字节（TikTok、CapCut、Lark 海外版、BytePlus 等）与全球共用基础设施归 TikTok 集走代理，国内字节（抖音、头条、飞书、火山引擎等）不进海外集，归国内直连集走直连，两边彻底划开。
@@ -38,11 +41,15 @@
 - [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
 - [MagicRule](https://magicrule.pages.dev/)（原 [GitHub 仓](https://github.com/magical404/MagicRule) 已迁至新站）
 
-历史条目中另有少量出自 blackmatrix7/ios_rule_script 的存量条目：该项目已停止更新，其存量条目按既定口径保留在册、不再作为同步来源。各条目的具体归属以维护记录为准；如原作者对条目的整理方式有异议，请通过 Issues 联系，将及时处理。
+历史条目中另有少量出自 blackmatrix7/ios_rule_script 的存量条目：该项目已停止更新，其存量条目按既定口径保留在册、不再作为同步来源。
+
+各条目的具体归属以维护记录为准；如原作者对条目的整理方式有异议，请通过 Issues 联系，将及时处理。
 
 ## 一键使用：覆写脚本（推荐）
 
-不想自己写规则的，直接用配套覆写脚本 **MihomoOverride.js**：在支持 JavaScript 覆写的 Mihomo 客户端中，把脚本地址填入覆写（脚本）一栏即可。脚本会保留你订阅自带的节点与传输参数，只重建 DNS、嗅探、全套策略组、本仓库全套规则集的引用与全部分流规则；脚本本身不包含任何节点信息，节点全部来自你自己的订阅。
+不想自己写规则的，直接用配套覆写脚本 **MihomoOverride.js**：在支持 JavaScript 覆写的 Mihomo 客户端中，把脚本地址填入覆写（脚本）一栏即可。
+
+脚本保留你订阅自带的节点与传输参数，只重建 DNS、嗅探、全套策略组、本仓库全套规则集的引用与全部分流规则。脚本本身不包含任何节点信息，节点全部来自你自己的订阅。
 
 脚本地址（raw 直链，可直接粘贴到客户端）：
 
@@ -54,13 +61,24 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 架构与口径
 
-- **ASN 不入集、由配置直达行承载**：classical 规则集只要混入一条 IP-ASN 条目，整份集在内核运行时会加载为零，因此本仓库所有 IP 集均不收 IP-ASN。字节海外、Telegram、Meta 与腾讯的自治系统号（ASN）覆盖，改由配套配置中的 IP-ASN 直达行按号精确承载。使用覆写脚本接入时，脚本会一并写入这些直达行。这也是 TikTok 只有 `_Domain` 域名文件、没有 `_IP` 文件的原因：其 IP 侧覆盖由 ASN 直达行与 GEOIP 兜底承担。
-- **国内直连伞形制**：国内直连集（Domestic-Direct）按国内厂商伞形全量收录：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、欧加（OPPO 系）、拼多多、得物、三家运营商、网易、快手、小米、华为、联想、荣耀、vivo、米哈游、滴滴、Bilibili、知乎、微博、航旅纵横等国内厂商的全部产品线均走直连，厂商旗下海外面随伞直连（国内用户直连不通属正常结果）；TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外，仍归代理侧。交易所 5 家与银行 8 家维持专套收录。未入集的国内服务由 GEOSITE,cn 兜底直连。
-- **AI 集范围**：AI 集只收没有总公司集的海外 AI 服务，全量收录（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、Cursor 等）；有总公司集的 AI 服务归各自公司集——Google 的 AI 入 Google 集、Grok 入 Twitter 集、Meta AI 入 Meta 集；Copilot 系（微软 Copilot、GitHub Copilot）与 JetBrains AI 因属 AI 服务本体、且无总公司集，按本体留在 AI 集，非 AI 服务不以厂商从属寄放本集。
+- **ASN 不入集、由配置直达行承载**
+  classical 规则集只要混入一条 IP-ASN 条目，整份集在内核运行时会加载为零，因此本仓库所有 IP 集均不收 IP-ASN。
+  字节海外、Telegram、Meta 与腾讯的 ASN 覆盖，改由配套配置中的 IP-ASN 直达行按号精确承载；使用覆写脚本接入时，脚本会一并写入这些直达行。
+  这也是 TikTok 只有 `_Domain` 域名文件、没有 `_IP` 文件的原因：其 IP 侧覆盖由 ASN 直达行与 GEOIP 兜底承担。
+- **国内直连伞形制**
+  国内直连集（Domestic-Direct）按国内厂商伞形全量收录，厂商的全部产品线均走直连，旗下海外面随伞直连（国内用户直连不通属正常结果）。
+  主要厂商包括腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，以及三家运营商、物流快递、家电、游戏、媒体、证券、教育等国内行业服务（完整分组见该集 README）。
+  TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外，仍归代理侧。交易所 5 家与银行 8 家维持专套收录。未入集的国内服务由 GEOSITE,cn 兜底直连。
+- **AI 集范围**
+  AI 集只收没有总公司集的海外 AI 服务，全量收录（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、Cursor 等）。
+  有总公司集的 AI 服务归各自公司集：Google 的 AI 入 Google 集、Grok 入 Twitter 集、Meta AI 入 Meta 集。
+  Copilot 系（微软 Copilot、GitHub Copilot）与 JetBrains AI 属 AI 服务本体、且无总公司集，按本体留在 AI 集；非 AI 服务不以厂商从属寄放本集。
 
 ## 文件清单
 
-全仓 23 份文件，共 18,719 条，按服务分为 13 个文件夹；每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，其中 Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。点进文件夹可看该组的文件、版本、条数与接入示例。
+全仓 23 份文件，共 18,719 条，按服务分为 13 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+
+点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
@@ -76,7 +94,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Meta](Meta/) | Meta_Domain v2.5.7、Meta_IP v2.5.7 | 680 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.2、Twitter_IP v2.5.4 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
 | [AI](AI/) | AI_Domain v2.5.12、AI_IP v2.5.1 | 206 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.14、Domestic-Direct_IP v2.5.8 | 7,289 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、欧加、拼多多、得物、航旅纵横、三家运营商、网易、快手、小米、华为、联想、荣耀、vivo、米哈游、滴滴、Bilibili、知乎、微博、国航、奥克斯、平安、中信、安克、东方财富、鹰角、库洛、心动、小红书、统信、乐鑫、创维、地铁与交通卡、北京市专利代理师协会、360、4399、天翼云、UCloud、央视、嘉立创、物流快递（顺丰/圆通/中通/极兔等）、家电（TCL/美的/格力/海尔等）、媒体、证券、教育、国内游戏厂商与游戏加速器、交易所与国内银行 |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.14、Domestic-Direct_IP v2.5.8 | 7,289 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内厂商全量产品线，以及云服务、物流、家电、游戏、媒体、金融等国内行业服务（分组名单见该集 README） |
 
 ## 手动接入：rule-provider
 
@@ -100,7 +118,13 @@ rules:
   - GEOIP,google,Google,no-resolve
 ```
 
-域名集（`_Domain`）与 GEOSITE 的规则行不带 `no-resolve`，靠域名本身比对，不涉及解析；IP 集（`_IP`）的规则行同样不带——这是有意为之：内核为了比对地址段，会先经本地 DNS 把域名解析成 IP，IP 集规则才能对域名流量真正命中，解析走向由配置中的 nameserver-policy 分流决定；GEOIP 与 IP-ASN 的规则行带 `no-resolve`，直接复用已解析出的 IP 比对，不重复触发解析。目标本来就是 IP 时，各行均照常命中。
+引用时的 `no-resolve` 口径：
+
+- 域名集（`_Domain`）与 GEOSITE 的规则行不带 `no-resolve`，靠域名本身比对，不涉及解析。
+- IP 集（`_IP`）的规则行同样不带，这是**有意为之**：内核为比对地址段，会先经本地 DNS 把域名解析成 IP，IP 集规则才能对域名流量真正命中；解析走向由配置中的 nameserver-policy 分流决定。
+- GEOIP 与 IP-ASN 的规则行带 `no-resolve`，直接复用已解析出的 IP 比对，不重复触发解析。
+
+目标本来就是 IP 时，各行均照常命中。
 
 ## 更新与维护机制
 

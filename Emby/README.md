@@ -1,6 +1,8 @@
 # Emby
 
-Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务与进程名。
+本集收录 Emby 及第三方客户端服务：Emby、Infuse、VidHub、Forward、Fileball、AfuseKt、FinFlow 等服务域名与进程名。
+
+本集只有域名文件。命中本集的流量落 Emby 策略组。
 
 ## 文件
 
