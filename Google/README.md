@@ -1,14 +1,14 @@
 # Google
 
-本集收录谷歌全线服务，分四份文件：全家桶（Gmail、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等）、YouTube 与 Gemini 各自独立成集，另有全家共用的 IP 集。
+本集收录谷歌全线服务，分四份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube 与 Gemini 另各有一份自主体提取的独立集，另有全家共用的 IP 集。
 
-YouTube、Gemini 需要单独走节点的，分别引用各自的域名集并排在全家桶之前；只用全家桶的照旧引用 Google_Domain 与 Google_IP。
+只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行）。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.12 | 697 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.13 | 869 |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.0 | 175 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.0 | 51 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6810 |

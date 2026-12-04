@@ -76,14 +76,14 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 25 份文件，共 18,772 条，按服务分为 13 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Google 文件夹另有 YouTube、Gemini 两份独立域名集（自全家桶拆分，供单独分流）；Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+全仓 25 份文件，共 18,944 条，按服务分为 13 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Google 文件夹另有 YouTube、Gemini 两份自主体提取的独立域名集（供单独分流；Google_Domain 仍为包含全部服务的全量主本）；Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.12、YouTube_Domain v1.0.0、Gemini_Domain v1.0.0、Google_IP v2.5.4 | 7,733 | Gmail、Google Play 等谷歌全家桶服务，YouTube、Gemini 独立成集可单独分流，以及谷歌全球 IP 地址段 |
+| [Google](Google/) | Google_Domain v2.5.13、YouTube_Domain v1.0.0、Gemini_Domain v1.0.0、Google_IP v2.5.4 | 7,905 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini 另有独立提取集可单独分流，以及谷歌全球 IP 地址段 |
 | [Apple](Apple/) | Apple_Domain v2.5.11、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.6 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.4 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
