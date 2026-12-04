@@ -76,7 +76,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 23 份文件，共 18,719 条，按服务分为 13 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+全仓 23 份文件，共 18,718 条，按服务分为 13 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Disney、Emby 只有域名文件，TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
@@ -94,7 +94,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Meta](Meta/) | Meta_Domain v2.5.7、Meta_IP v2.5.7 | 680 | Facebook、Instagram、WhatsApp、Meta AI 等服务与 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.2、Twitter_IP v2.5.4 | 44 | X / Twitter、xAI / Grok 等服务与 X 全球 IP 地址段 |
 | [AI](AI/) | AI_Domain v2.5.12、AI_IP v2.5.1 | 206 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录） |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.14、Domestic-Direct_IP v2.5.8 | 7,289 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内厂商全量产品线，以及云服务、物流、家电、游戏、媒体、金融等国内行业服务（分组名单见该集 README） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.15、Domestic-Direct_IP v2.5.8 | 7,288 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内厂商全量产品线，以及云服务、物流、家电、游戏、媒体、金融等国内行业服务（分组名单见该集 README） |
 
 ## 手动接入：rule-provider
 
