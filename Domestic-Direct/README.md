@@ -14,13 +14,14 @@
 - **游戏**：米哈游、鹰角网络、库洛游戏、心动、4399 等国内游戏厂商，以及国内游戏加速器
 - **出行与公共服务**：顺丰、圆通、中通、极兔等物流快递，中国国际航空、航旅纵横，各地地铁与交通卡，以及中国联通、中国移动、中国电信三家运营商
 
-引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；域名文件内含少量国内 App 的应用进程条目，与域名条目同文件存放。其中的应用进程条目供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名条目照常生效。
+引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部 App 的应用进程，供开启了「查找应用进程」的客户端按 App 整体直连，未开启时不生效，域名与 IP 条目照常生效。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.17 | 7,184 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.18 | 7,180 |
+| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.0 | 58 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.8 | 99 |
 
 ## 接入（Mihomo rule-provider）
@@ -33,6 +34,13 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Domain.yaml
     path: ./ruleset/Domestic-Direct_Domain.yaml
+    interval: 86400
+  Domestic-Direct_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Process.yaml
+    path: ./ruleset/Domestic-Direct_Process.yaml
     interval: 86400
   Domestic-Direct_IP:
     type: http
