@@ -4,7 +4,7 @@
 
 只需要 GitHub 整体分流的，引用 Github_Domain 即可；Copilot 需要单独走节点（或改指 AI 组）的，再加引 Copilot_Domain 并排在 Github_Domain 之前（先命中先行）。
 
-自家子服务 GitHub Copilot、npm 与 Actions 制品存储均全量在主本在册（Copilot 归本集、不在 AI 集，AI 集只留微软 Copilot）；GitHub 的 IP 段与云厂商共享，按仓库既定口径不建 IP 集。
+自家子服务 GitHub Copilot、npm 与 Actions 制品存储均全量收录于主本（Copilot 归本集、不在 AI 集，AI 集只留微软 Copilot）；GitHub 的 IP 段与云厂商共享，按仓库既定口径不建 IP 集。
 
 ## 文件
 
