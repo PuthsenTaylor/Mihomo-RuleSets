@@ -1,0 +1,9 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:45 · 共 6 条
+# 内容：YouTube、YouTube Music、YouTube Kids、YouTube Studio、YouTube TV 等 YouTube 服务应用进程（自 Google 主本提取的独立集）
+payload:
+  - PROCESS-NAME,com.google.android.apps.youtube.creator
+  - PROCESS-NAME,com.google.android.apps.youtube.kids
+  - PROCESS-NAME,com.google.android.apps.youtube.music
+  - PROCESS-NAME,com.google.android.apps.youtube.unplugged
+  - PROCESS-NAME,com.google.android.youtube
+  - PROCESS-NAME,com.google.android.youtube.tv

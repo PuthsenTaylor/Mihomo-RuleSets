@@ -1,0 +1,39 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:45 · 共 36 条
+# 内容：Google 全线服务应用进程（Android 包名与桌面进程名；含 YouTube、Gemini 全部进程，与域名主本全量口径一致）
+payload:
+  - PROCESS-NAME,com.android.vending
+  - PROCESS-NAME,com.google.android.apps.bard
+  - PROCESS-NAME,com.google.android.apps.books
+  - PROCESS-NAME,com.google.android.apps.chromecast.app
+  - PROCESS-NAME,com.google.android.apps.docs
+  - PROCESS-NAME,com.google.android.apps.docs.editors.docs
+  - PROCESS-NAME,com.google.android.apps.docs.editors.sheets
+  - PROCESS-NAME,com.google.android.apps.docs.editors.slides
+  - PROCESS-NAME,com.google.android.apps.dynamite
+  - PROCESS-NAME,com.google.android.apps.fitness
+  - PROCESS-NAME,com.google.android.apps.labs.language.tailwind
+  - PROCESS-NAME,com.google.android.apps.magazines
+  - PROCESS-NAME,com.google.android.apps.maps
+  - PROCESS-NAME,com.google.android.apps.nbu.files
+  - PROCESS-NAME,com.google.android.apps.photos
+  - PROCESS-NAME,com.google.android.apps.subscriptions.red
+  - PROCESS-NAME,com.google.android.apps.tachyon
+  - PROCESS-NAME,com.google.android.apps.tasks
+  - PROCESS-NAME,com.google.android.apps.translate
+  - PROCESS-NAME,com.google.android.apps.walletnfcrel
+  - PROCESS-NAME,com.google.android.apps.youtube.creator
+  - PROCESS-NAME,com.google.android.apps.youtube.kids
+  - PROCESS-NAME,com.google.android.apps.youtube.music
+  - PROCESS-NAME,com.google.android.apps.youtube.unplugged
+  - PROCESS-NAME,com.google.android.calendar
+  - PROCESS-NAME,com.google.android.contacts
+  - PROCESS-NAME,com.google.android.gm
+  - PROCESS-NAME,com.google.android.googlequicksearchbox
+  - PROCESS-NAME,com.google.android.keep
+  - PROCESS-NAME,com.google.android.play.games
+  - PROCESS-NAME,com.google.android.videos
+  - PROCESS-NAME,com.google.android.youtube
+  - PROCESS-NAME,com.google.android.youtube.tv
+  - PROCESS-NAME,com.google.ar.lens
+  - PROCESS-NAME,com.google.earth
+  - PROCESS-NAME,GoogleDriveFS.exe

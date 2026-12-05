@@ -1,17 +1,20 @@
 # Google
 
-本集收录谷歌全线服务，分四份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube 与 Gemini 另各有一份自主体提取的独立集，另有全家共用的 IP 集。
+本集收录谷歌全线服务，分七份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube 与 Gemini 另各有一份自主体提取的独立集，另有全家共用的 IP 集；应用进程另按同一结构分三份文件：Google_Process 为全量主本，YouTube 与 Gemini 另各有独立提取集。
 
-只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行）。
+只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行）。进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时引用也不生效。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.13 | 869 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.14 | 863 |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
+| [Google_Process.yaml](Google_Process.yaml) | 进程 | v1.0.0 | 36 |
+| [YouTube_Process.yaml](YouTube_Process.yaml) | 进程 | v1.0.0 | 6 |
+| [Gemini_Process.yaml](Gemini_Process.yaml) | 进程 | v1.0.0 | 2 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -44,6 +47,27 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Domain.yaml
     path: ./ruleset/Gemini_Domain.yaml
+    interval: 86400
+  Google_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml
+    path: ./ruleset/Google_Process.yaml
+    interval: 86400
+  YouTube_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YouTube_Process.yaml
+    path: ./ruleset/YouTube_Process.yaml
+    interval: 86400
+  Gemini_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Process.yaml
+    path: ./ruleset/Gemini_Process.yaml
     interval: 86400
 ```
 

@@ -1,0 +1,5 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:45 · 共 2 条
+# 内容：Gemini、NotebookLM 等 Google AI 服务应用进程（自 Google 主本提取的独立集）
+payload:
+  - PROCESS-NAME,com.google.android.apps.bard
+  - PROCESS-NAME,com.google.android.apps.labs.language.tailwind

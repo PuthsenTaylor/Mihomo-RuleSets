@@ -1,12 +1,6 @@
-# 版本 v2.5.13 · 日期 2026-12-05 · 时间 06:59 · 共 869 条
+# 版本 v2.5.14 · 日期 2026-12-05 · 时间 11:45 · 共 863 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务（全量主本；YouTube、Gemini 另有独立提取集并存）
 payload:
-  - PROCESS-NAME,BackupandSync
-  - PROCESS-NAME,com.android.vending
-  - PROCESS-NAME,com.google.android.gms
-  - PROCESS-NAME,com.google.android.gsf
-  - PROCESS-NAME,com.google.android.play.games
-  - PROCESS-NAME,GoogleDriveFS.exe
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN-SUFFIX,googleacquisitionmigration.com
   - DOMAIN-SUFFIX,googletraveladservices-cn.com
