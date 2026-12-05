@@ -10,7 +10,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.14 | 863 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.15 | 863 |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.0 | 1 |

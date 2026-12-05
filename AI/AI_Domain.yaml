@@ -1,5 +1,5 @@
-# 版本 v2.5.15 · 日期 2026-12-05 · 时间 09:49 · 共 204 条
-# 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
+# 版本 v2.5.16 · 日期 2026-12-05 · 时间 14:22 · 共 204 条
+# 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、微软 Copilot 等海外 AI 服务域名
 payload:
   - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,o1158394.ingest.us.sentry.io

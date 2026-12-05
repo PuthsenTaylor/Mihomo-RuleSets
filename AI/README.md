@@ -10,7 +10,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.15 | 204 |
+| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.16 | 204 |
 | [AI_Process.yaml](AI_Process.yaml) | 应用进程 | v1.0.0 | 14 |
 | [AI_IP.yaml](AI_IP.yaml) | IP | v2.5.1 | 2 |
 
