@@ -75,7 +75,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 41 份文件，共 19,180 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；Disney 文件夹另有 Disney_Process v1.0.0/5 一份（迪士尼全线应用进程）；Emby 文件夹另有 Emby_Process v1.0.0/6 一份（Emby 官方应用与服务器、第三方客户端应用进程）；TikTok 文件夹另有 TikTok_Process v1.0.0/11 一份（TikTok 各区域本体与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集）；Emby 不单设 IP 集（服务器由使用者自选、自建，无官方地址段，IP 层经审计定性为「无此层」）；Disney 不单设 IP 集（投递走共享 CDN、无迪士尼专属宣告段，IP 层经审计定性为「无此层」），TikTok 不单设 IP 集、其 IP 侧覆盖由 ASN 直达行承载（见上文「架构与口径」）。
+全仓 42 份文件，共 19,182 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；Disney 文件夹另有 Disney_Process v1.0.0/5 一份（迪士尼全线应用进程）；Emby 文件夹另有 Emby_Process v1.0.0/6 一份（Emby 官方应用与服务器、第三方客户端应用进程）；TikTok 文件夹另有 TikTok_Process v1.0.0/11 一份（TikTok 各区域本体与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 应用进程）；Spotify 文件夹另有 Spotify_Process v1.0.0/6 一份（Spotify 全线应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集）；Emby 不单设 IP 集（服务器由使用者自选、自建，无官方地址段，IP 层经审计定性为「无此层」）；Disney 不单设 IP 集（投递走共享 CDN、无迪士尼专属宣告段，IP 层经审计定性为「无此层」），TikTok 不单设 IP 集、其 IP 侧覆盖由 ASN 直达行承载（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
@@ -88,7 +88,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Disney](Disney/) | Disney_Domain v2.5.5、Disney_Process v1.0.0 | 225 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
 | [Emby](Emby/) | Emby_Domain v2.5.5、Emby_Process v1.0.0 | 18 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.5、TikTok_Process v1.0.0 | 272 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
-| [Spotify](Spotify/) | Spotify_Domain v2.5.2、Spotify_IP v2.5.1 | 40 | Spotify、Anchor 等服务与 Spotify 全球 IP 地址段 |
+| [Spotify](Spotify/) | Spotify_Domain v2.5.3、Spotify_Process v1.0.0、Spotify_IP v2.5.1 | 42 | Spotify、Anchor 等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.1、Telegram_IP v2.5.7 | 52 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.7、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7 | 771 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立提取集可单独分流，以及 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.2、Grok_Domain v1.0.0、Twitter_IP v2.5.4 | 49 | X / Twitter 全量主本，Grok（xAI）另有独立提取集可单独分流或改指 AI 组，以及 X 全球 IP 地址段 |

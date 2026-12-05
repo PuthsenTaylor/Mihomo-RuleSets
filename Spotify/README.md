@@ -1,16 +1,17 @@
 # Spotify
 
-本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，以及 Spotify 全球 IP 地址段；域名文件内含少量 Spotify 客户端应用进程条目，与域名条目同文件存放。
+本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，Spotify 全线应用进程，以及 Spotify 全球 IP 地址段。
 
 命中本集的流量落 Spotify 策略组。
 
-引用 Spotify_Domain 与 Spotify_IP 两份即可整集分流。其中的应用进程条目供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名条目照常生效。
+引用 Spotify_Domain、Spotify_Process 与 Spotify_IP 三份即可整集分流。其中应用进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名与 IP 条目照常生效。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.2 | 36 |
+| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.3 | 32 |
+| [Spotify_Process.yaml](Spotify_Process.yaml) | 应用进程 | v1.0.0 | 6 |
 | [Spotify_IP.yaml](Spotify_IP.yaml) | IP | v2.5.1 | 4 |
 
 ## 接入（Mihomo rule-provider）
@@ -23,6 +24,13 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Domain.yaml
     path: ./ruleset/Spotify_Domain.yaml
+    interval: 86400
+  Spotify_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Process.yaml
+    path: ./ruleset/Spotify_Process.yaml
     interval: 86400
   Spotify_IP:
     type: http

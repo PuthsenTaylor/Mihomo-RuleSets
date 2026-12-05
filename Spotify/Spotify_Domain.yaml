@@ -1,10 +1,6 @@
-# 版本 v2.5.2 · 日期 2026-12-03 · 时间 11:42 · 共 36 条
+# 版本 v2.5.3 · 日期 2026-12-05 · 时间 12:41 · 共 32 条
 # 内容：Spotify、Anchor 等服务域名
 payload:
-  - PROCESS-NAME,com.spotify.kids
-  - PROCESS-NAME,com.spotify.music
-  - PROCESS-NAME,com.spotify.s4a
-  - PROCESS-NAME,fm.anchor.android
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,cdn-spotify-experiments.conductrics.com
   - DOMAIN,heads-ak-spotify-com.akamaized.net

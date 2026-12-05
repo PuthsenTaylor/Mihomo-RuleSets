@@ -1,0 +1,9 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:41 · 共 6 条
+# 内容：Spotify 全线服务应用进程（Android 包名）
+payload:
+  - PROCESS-NAME,com.spotify.kids
+  - PROCESS-NAME,com.spotify.music
+  - PROCESS-NAME,com.spotify.s4a
+  - PROCESS-NAME,com.spotify.tv.android
+  - PROCESS-NAME,com.whosampled
+  - PROCESS-NAME,fm.anchor.android
