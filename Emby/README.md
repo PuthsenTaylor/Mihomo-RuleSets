@@ -1,6 +1,6 @@
 # Emby
 
-本集收录 Emby 媒体服务，分两份文件：Emby_Domain 收 Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端厂商的服务域名，Emby_Process 收 Emby 官方应用与服务器进程及 VidHub、FinFlow 等第三方 Emby 客户端的应用进程。
+本集收录 Emby 媒体服务，分两份文件：Emby_Domain 收 Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端厂商的服务域名，Emby_Process 收 Emby 官方应用与服务器进程及 VidHub、FinFlow、AfuseKt 等第三方 Emby 客户端的应用进程。
 
 本集不单设 IP 集：Emby 的服务形态是客户端连接使用者自选（多为自建）的服务器，服务器地址因人而异、没有官方地址段可收，IP 层经审计定性为「无此层」，不建文件。客户端连接自建服务器的流量没有固定域名可认，主要靠进程集按 App 分流兜底，这也是本集进程层的权重高于域名层的原因。
 
@@ -13,7 +13,7 @@
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.5 | 12 |
-| [Emby_Process.yaml](Emby_Process.yaml) | 应用进程 | v1.0.0 | 6 |
+| [Emby_Process.yaml](Emby_Process.yaml) | 应用进程 | v1.0.1 | 7 |
 
 ## 接入（Mihomo rule-provider）
 

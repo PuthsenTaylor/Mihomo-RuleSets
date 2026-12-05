@@ -15,7 +15,7 @@
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.0 | 1 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
-| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.0 | 36 |
+| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.1 | 37 |
 | [YouTube_Process.yaml](YouTube_Process.yaml) | 应用进程 | v1.0.0 | 6 |
 | [Gemini_Process.yaml](Gemini_Process.yaml) | 应用进程 | v1.0.0 | 2 |
 | [YTMusic_Process.yaml](YTMusic_Process.yaml) | 应用进程 | v1.0.0 | 1 |
