@@ -1,9 +1,6 @@
-# 版本 v2.5.4 · 日期 2026-12-03 · 时间 03:40 · 共 223 条
+# 版本 v2.5.5 · 日期 2026-12-05 · 时间 12:18 · 共 220 条
 # 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等迪士尼家族服务
 payload:
-  - PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-  - PROCESS-NAME,com.disney.disneyplus
-  - PROCESS-NAME,com.hulu.plus
   - DOMAIN,hses.akamaized.net
   - DOMAIN,hses1.akamaized.net
   - DOMAIN,hses2.akamaized.net
