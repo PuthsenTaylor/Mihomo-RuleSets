@@ -1,0 +1,7 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:58 · 共 4 条
+# 内容：Instagram、Threads、Edits 等 Instagram 服务应用进程（自 Meta 主本提取的独立集）
+payload:
+  - PROCESS-NAME,com.instagram.android
+  - PROCESS-NAME,com.instagram.barcelona
+  - PROCESS-NAME,com.instagram.basel
+  - PROCESS-NAME,com.instagram.lite

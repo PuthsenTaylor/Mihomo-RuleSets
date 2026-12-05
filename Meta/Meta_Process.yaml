@@ -1,0 +1,15 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:58 · 共 12 条
+# 内容：Meta 全线服务应用进程（Android 包名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI、Meta Horizon 全部进程，与域名主本全量口径一致）
+payload:
+  - PROCESS-NAME,com.facebook.katana
+  - PROCESS-NAME,com.facebook.lite
+  - PROCESS-NAME,com.facebook.orca
+  - PROCESS-NAME,com.facebook.pages.app
+  - PROCESS-NAME,com.facebook.stella
+  - PROCESS-NAME,com.instagram.android
+  - PROCESS-NAME,com.instagram.barcelona
+  - PROCESS-NAME,com.instagram.basel
+  - PROCESS-NAME,com.instagram.lite
+  - PROCESS-NAME,com.oculus.twilight
+  - PROCESS-NAME,com.whatsapp
+  - PROCESS-NAME,com.whatsapp.w4b
