@@ -1,0 +1,15 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:50 · 共 12 条
+# 内容：Telegram 官方客户端与第三方客户端应用进程（Android 包名与桌面端进程名）
+payload:
+  - PROCESS-NAME,app.nicegram
+  - PROCESS-NAME,com.exteragram.messenger
+  - PROCESS-NAME,com.iMe.android
+  - PROCESS-NAME,com.radolyn.ayugram
+  - PROCESS-NAME,nekox.messenger
+  - PROCESS-NAME,org.telegram.messenger
+  - PROCESS-NAME,org.telegram.plus
+  - PROCESS-NAME,org.thunderdog.challegram
+  - PROCESS-NAME,telegram-desktop
+  - PROCESS-NAME,Telegram.exe
+  - PROCESS-NAME,tw.nekomimi.nekogram
+  - PROCESS-NAME,xyz.nextalone.nagram
