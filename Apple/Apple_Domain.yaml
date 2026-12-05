@@ -1,14 +1,6 @@
-# 版本 v2.5.11 · 日期 2026-12-03 · 时间 20:35 · 共 892 条
+# 版本 v2.5.12 · 日期 2026-12-05 · 时间 12:02 · 共 884 条
 # 内容：iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务
 payload:
-  - PROCESS-NAME,apsd
-  - PROCESS-NAME,com.apple.Maps
-  - PROCESS-NAME,findmydevice-user-agent
-  - PROCESS-NAME,fmfd
-  - PROCESS-NAME,mapspushd
-  - PROCESS-NAME,Music
-  - PROCESS-NAME,TV
-  - PROCESS-NAME,WeatherWidget
   - DOMAIN,apple-events.akamaized.net
   - DOMAIN,apple-relay.cloudflare.com
   - DOMAIN,apple-relay.fastly-edge.com

@@ -1,0 +1,22 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:02 · 共 19 条
+# 内容：苹果全线服务应用进程（Android 包名、macOS 应用/服务进程与 iCloud for Windows 进程；含 Apple Music、Apple TV、Find My、iCloud 等）
+payload:
+  - PROCESS-NAME,ApplePhotoStreams.exe
+  - PROCESS-NAME,com.apple.android.music
+  - PROCESS-NAME,com.apple.android.music.classical
+  - PROCESS-NAME,com.apple.atve.androidtv.appletv
+  - PROCESS-NAME,com.apple.atve.sony.appletv
+  - PROCESS-NAME,com.apple.bnd
+  - PROCESS-NAME,com.apple.Maps
+  - PROCESS-NAME,com.apple.trackerdetect
+  - PROCESS-NAME,com.shazam.android
+  - PROCESS-NAME,findmydevice-user-agent
+  - PROCESS-NAME,fmfd
+  - PROCESS-NAME,iCloud.exe
+  - PROCESS-NAME,iCloudDrive.exe
+  - PROCESS-NAME,iCloudPhotos.exe
+  - PROCESS-NAME,iCloudServices.exe
+  - PROCESS-NAME,mapspushd
+  - PROCESS-NAME,Music
+  - PROCESS-NAME,TV
+  - PROCESS-NAME,WeatherWidget
