@@ -42,8 +42,6 @@
 
 历史条目中另有少量出自 blackmatrix7/ios_rule_script 的存量条目：该项目已停止更新，其存量条目按既定口径保留在册、不再作为同步来源。
 
-广告集（Ads）为专项来源，不并入上述八家分流来源口径：主源 [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)（MIT），补充来源为 bett-rules / v2fly 系 geosite 分类 category-ads-all；其同步与排除口径见 [MAINTENANCE.md](MAINTENANCE.md) 的 Ads 专项登记。
-
 各条目的具体归属以维护记录为准；如原作者对条目的整理方式有异议，请通过 Issues 联系，将及时处理。
 
 ## 一键使用：覆写脚本（推荐）
@@ -70,8 +68,6 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
   国内直连集（Domestic-Direct）按国内厂商伞形全量收录，厂商的全部产品线均走直连，旗下海外面随伞直连（国内用户直连不通属正常结果）。
   主要厂商包括腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，以及三家运营商、物流快递、家电、游戏、媒体、证券、教育等国内行业服务（完整分组见该集 README）。
   TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外，仍归代理侧。交易所 5 家与银行 8 家维持专套收录。未入集的国内服务由 GEOSITE,cn 兜底直连。
-- **广告集口径**
-  Ads 集只收广告投放与广告追踪域名、指向 REJECT，与各厂商集方向天然不同：它按「域名是不是广告本业」收录，不按厂商归属。与厂商集在册域名冲突时逐条分级——广告投放本业（如 admob、doubleclick、穿山甲、阿里妈妈）保留在本集并登记集间覆盖关系；厂商功能、统计、推送、公共 CDN 与冻结条目一律按排除清单剔除（见 MAINTENANCE.md 专项登记），宁可漏拦一个广告，也不误掐一个功能域名。本集只有域名层；现行配套配置（三件套）未引用本集，是否接入另行裁定。
 - **AI 集范围**
   AI 集只收没有总公司集的海外 AI 服务，全量收录（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、Cursor 等）。
   有总公司集的 AI 服务归各自公司集：Google 的 AI 入 Google 集、Grok 入 Twitter 集、Meta AI 入 Meta 集。
@@ -79,14 +75,13 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 53 份文件，共 120,378 条，按服务分为 15 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；Disney 文件夹另有 Disney_Process v1.0.0/5 一份（迪士尼全线应用进程）；Emby 文件夹另有 Emby_Process v1.0.1/7 一份（Emby 官方应用与服务器、第三方客户端应用进程）；TikTok 文件夹另有 TikTok_Process v1.0.0/11 一份（TikTok 各区域本体与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 应用进程）；Spotify 文件夹另有 Spotify_Process v1.0.0/6 一份（Spotify 全线应用进程）；Telegram 文件夹另有 Telegram_Process v1.0.0/12 一份（Telegram 官方客户端与现行活跃第三方客户端应用进程）；Twitter 文件夹另有 Twitter_Process v1.0.0/3、Grok_Process v1.0.0/1 两份（X 本体、X-Lite 与 Grok 独立 App 应用进程，提取集与域名侧同模型）；Meta 文件夹另有 Meta_Process v1.0.0/12、Instagram_Process v1.0.0/4、WhatsApp_Process v1.0.0/2、Muse_Process v1.0.0/1 四份（Meta 全线应用进程，提取集与域名侧同模型）；Github 文件夹另有 Github_Process v1.0.0/3 一份（GitHub 移动 App 与 GitHub Desktop 应用进程）；AI 文件夹另有 AI_Process v1.0.0/14 一份（ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等无总公司集海外 AI 服务官方 App 应用进程）；Domestic-Direct 文件夹另有 Domestic-Direct_Process v1.0.2/70 一份（国内头部 App 与交易所客户端应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Grok 不单设 IP 集（其实测解析落点为 Cloudflare 共享 anycast 地址段、无 xAI 专属可拆分宣告，IP 层经审计定性为「无此层」，由全家共用的 Twitter_IP 承载）；Github 不单设 IP 集（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集）；Copilot 不单设进程集（其独立形态 Copilot CLI 的进程名与微软 Copilot 的 Windows 应用进程同名、靠进程名无法区分，桌面 App 进程名无官方逐字证据，其余形态均由宿主 App 进程承载，进程层经审计定性为「无此层」）；Emby 不单设 IP 集（服务器由使用者自选、自建，无官方地址段，IP 层经审计定性为「无此层」）；Disney 不单设 IP 集（投递走共享 CDN、无迪士尼专属宣告段，IP 层经审计定性为「无此层」），TikTok 不单设 IP 集、其 IP 侧覆盖由 ASN 直达行承载（见上文「架构与口径」）。
+全仓 52 份文件，共 19,282 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；Disney 文件夹另有 Disney_Process v1.0.0/5 一份（迪士尼全线应用进程）；Emby 文件夹另有 Emby_Process v1.0.1/7 一份（Emby 官方应用与服务器、第三方客户端应用进程）；TikTok 文件夹另有 TikTok_Process v1.0.0/11 一份（TikTok 各区域本体与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 应用进程）；Spotify 文件夹另有 Spotify_Process v1.0.0/6 一份（Spotify 全线应用进程）；Telegram 文件夹另有 Telegram_Process v1.0.0/12 一份（Telegram 官方客户端与现行活跃第三方客户端应用进程）；Twitter 文件夹另有 Twitter_Process v1.0.0/3、Grok_Process v1.0.0/1 两份（X 本体、X-Lite 与 Grok 独立 App 应用进程，提取集与域名侧同模型）；Meta 文件夹另有 Meta_Process v1.0.0/12、Instagram_Process v1.0.0/4、WhatsApp_Process v1.0.0/2、Muse_Process v1.0.0/1 四份（Meta 全线应用进程，提取集与域名侧同模型）；Github 文件夹另有 Github_Process v1.0.0/3 一份（GitHub 移动 App 与 GitHub Desktop 应用进程）；AI 文件夹另有 AI_Process v1.0.0/14 一份（ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等无总公司集海外 AI 服务官方 App 应用进程）；Domestic-Direct 文件夹另有 Domestic-Direct_Process v1.0.2/70 一份（国内头部 App 与交易所客户端应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Grok 不单设 IP 集（其实测解析落点为 Cloudflare 共享 anycast 地址段、无 xAI 专属可拆分宣告，IP 层经审计定性为「无此层」，由全家共用的 Twitter_IP 承载）；Github 不单设 IP 集（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集）；Copilot 不单设进程集（其独立形态 Copilot CLI 的进程名与微软 Copilot 的 Windows 应用进程同名、靠进程名无法区分，桌面 App 进程名无官方逐字证据，其余形态均由宿主 App 进程承载，进程层经审计定性为「无此层」）；Emby 不单设 IP 集（服务器由使用者自选、自建，无官方地址段，IP 层经审计定性为「无此层」）；Disney 不单设 IP 集（投递走共享 CDN、无迪士尼专属宣告段，IP 层经审计定性为「无此层」），TikTok 不单设 IP 集、其 IP 侧覆盖由 ASN 直达行承载（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Ads](Ads/) | Ads_Domain v1.0.0 | 101,096 | 广告投放与广告追踪域名屏蔽集（anti-AD 为主源、category-ads-all 为补充，逐条过误杀闸，排除清单见 MAINTENANCE 专项登记；只有域名层，IP 与进程层经审计定性为「无此层」） |
 | [Google](Google/) | Google_Domain v2.5.15、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.0、Google_IP v2.5.4、Google_Process v1.0.1、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立提取集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程提取集） |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.0、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
