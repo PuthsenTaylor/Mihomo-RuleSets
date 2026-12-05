@@ -1,0 +1,6 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:09 · 共 3 条
+# 内容：Netflix 安卓与安卓电视客户端、Fast.com 测速等奈飞服务应用进程（Android 包名）
+payload:
+  - PROCESS-NAME,com.netflix.mediaclient
+  - PROCESS-NAME,com.netflix.ninja
+  - PROCESS-NAME,com.netflix.Speedtest

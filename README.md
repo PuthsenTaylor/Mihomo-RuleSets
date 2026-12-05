@@ -75,7 +75,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 37 份文件，共 19,171 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Disney、Emby、Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集），TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+全仓 38 份文件，共 19,173 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Disney、Emby、Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集），TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
@@ -84,7 +84,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
 | [Google](Google/) | Google_Domain v2.5.14、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.0、Google_IP v2.5.4、Google_Process v1.0.0、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,945 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立提取集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程提取集） |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.0、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
-| [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.6 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
+| [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.4 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
 | [Emby](Emby/) | Emby_Domain v2.5.4 | 18 | Emby 与 Infuse、VidHub 等第三方客户端服务与进程名 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.4 | 267 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |

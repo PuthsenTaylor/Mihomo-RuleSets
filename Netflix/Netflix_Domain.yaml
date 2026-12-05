@@ -1,7 +1,6 @@
-# 版本 v2.5.1 · 日期 2026-11-26 · 时间 21:26 · 共 24 条
+# 版本 v2.5.2 · 日期 2026-12-05 · 时间 12:09 · 共 23 条
 # 内容：Netflix、Fast.com 等奈飞服务域名
 payload:
-  - PROCESS-NAME,com.netflix.mediaclient
   - DOMAIN,e13252.dscg.akamaiedge.net
   - DOMAIN,h-netflix.online-metrix.net
   - DOMAIN-SUFFIX,netflix.com.edgesuite.net

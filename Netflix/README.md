@@ -1,6 +1,6 @@
 # Netflix
 
-本集收录奈飞服务：Netflix、Fast.com 等服务域名，以及奈飞全球 IP 地址段。
+本集收录奈飞服务：Netflix、Fast.com 等服务域名，奈飞全线应用进程，以及奈飞全球 IP 地址段。
 
 命中本集的流量落 Netflix 策略组。
 
@@ -8,7 +8,8 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Netflix_Domain.yaml](Netflix_Domain.yaml) | 域名 | v2.5.1 | 24 |
+| [Netflix_Domain.yaml](Netflix_Domain.yaml) | 域名 | v2.5.2 | 23 |
+| [Netflix_Process.yaml](Netflix_Process.yaml) | 应用进程 | v1.0.0 | 3 |
 | [Netflix_IP.yaml](Netflix_IP.yaml) | IP | v2.5.6 | 1,121 |
 
 ## 接入（Mihomo rule-provider）
@@ -21,6 +22,13 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Domain.yaml
     path: ./ruleset/Netflix_Domain.yaml
+    interval: 86400
+  Netflix_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Process.yaml
+    path: ./ruleset/Netflix_Process.yaml
     interval: 86400
   Netflix_IP:
     type: http
