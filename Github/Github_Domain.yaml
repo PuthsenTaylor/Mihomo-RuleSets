@@ -1,15 +1,48 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 08:08 · 共 34 条
-# 内容：GitHub 本体服务域名：代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客等（Copilot 归 AI 集、npm 不收）
+# 版本 v1.0.1 · 日期 2026-12-05 · 时间 08:16 · 共 70 条
+# 内容：GitHub 全量服务域名：代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及自家子服务 GitHub Copilot、npm 与 Actions 制品存储等
 payload:
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-telemetry-service.githubusercontent.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
+  - DOMAIN,copilot-workspace.githubnext.com
+  - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,github-cloud.s3.amazonaws.com
   - DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
   - DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
   - DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
   - DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+  - DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+  - DOMAIN,production-copilot-host.webpubsub.azure.com
+  - DOMAIN,productionresultssa0.blob.core.windows.net
+  - DOMAIN,productionresultssa1.blob.core.windows.net
+  - DOMAIN,productionresultssa10.blob.core.windows.net
+  - DOMAIN,productionresultssa11.blob.core.windows.net
+  - DOMAIN,productionresultssa12.blob.core.windows.net
+  - DOMAIN,productionresultssa13.blob.core.windows.net
+  - DOMAIN,productionresultssa14.blob.core.windows.net
+  - DOMAIN,productionresultssa15.blob.core.windows.net
+  - DOMAIN,productionresultssa16.blob.core.windows.net
+  - DOMAIN,productionresultssa17.blob.core.windows.net
+  - DOMAIN,productionresultssa18.blob.core.windows.net
+  - DOMAIN,productionresultssa19.blob.core.windows.net
+  - DOMAIN,productionresultssa2.blob.core.windows.net
+  - DOMAIN,productionresultssa3.blob.core.windows.net
+  - DOMAIN,productionresultssa4.blob.core.windows.net
+  - DOMAIN,productionresultssa5.blob.core.windows.net
+  - DOMAIN,productionresultssa6.blob.core.windows.net
+  - DOMAIN,productionresultssa7.blob.core.windows.net
+  - DOMAIN,productionresultssa8.blob.core.windows.net
+  - DOMAIN,productionresultssa9.blob.core.windows.net
   - DOMAIN-SUFFIX,githubusercontent.com
   - DOMAIN-SUFFIX,githubhackathon.com
   - DOMAIN-SUFFIX,githubuniverse.com
+  - DOMAIN-SUFFIX,githubcopilot.com
   - DOMAIN-SUFFIX,githubpreview.dev
   - DOMAIN-SUFFIX,githubsupport.com
   - DOMAIN-SUFFIX,thegithubshop.com
@@ -24,11 +57,14 @@ payload:
   - DOMAIN-SUFFIX,github.career
   - DOMAIN-SUFFIX,githubapp.com
   - DOMAIN-SUFFIX,myoctocat.com
+  - DOMAIN-SUFFIX,npm.community
   - DOMAIN-SUFFIX,github.blog
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,github.dev
   - DOMAIN-SUFFIX,github.ai
   - DOMAIN-SUFFIX,github.io
+  - DOMAIN-SUFFIX,npmjs.com
+  - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,repo.new
   - DOMAIN-SUFFIX,atom.io
   - DOMAIN-SUFFIX,ghcr.io

@@ -1,11 +1,6 @@
-# 版本 v2.5.13 · 日期 2026-12-05 · 时间 08:12 · 共 207 条
+# 版本 v2.5.14 · 日期 2026-12-05 · 时间 08:20 · 共 200 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等海外 AI 服务域名
 payload:
-  - DOMAIN,copilot-proxy.githubusercontent.com
-  - DOMAIN,copilot-telemetry-service.githubusercontent.com
-  - DOMAIN,copilot-telemetry.githubusercontent.com
-  - DOMAIN,copilot-workspace.githubnext.com
-  - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,o1158394.ingest.us.sentry.io
   - DOMAIN,o207216.ingest.sentry.io
@@ -19,7 +14,6 @@ payload:
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
-  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
@@ -47,7 +41,6 @@ payload:
   - DOMAIN-SUFFIX,claudeacademy.com
   - DOMAIN-SUFFIX,comfyregistry.org
   - DOMAIN-SUFFIX,firefly.adobe.com
-  - DOMAIN-SUFFIX,githubcopilot.com
   - DOMAIN-SUFFIX,oystermercury.top
   - DOMAIN-SUFFIX,claudestudio.com
   - DOMAIN-SUFFIX,firefly.adobe.io
