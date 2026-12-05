@@ -1,5 +1,5 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 06:44 · 共 175 条
-# 内容：YouTube 本体、YouTube Music、YouTube Kids 及官方 API 等 YouTube 服务（自 Google 集拆分）
+# 版本 v1.0.1 · 日期 2026-12-05 · 时间 08:48 · 共 175 条
+# 内容：YouTube 本体、YouTube Music、YouTube Kids 及官方 API 等 YouTube 服务（自 Google 主本提取的独立集）
 payload:
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com

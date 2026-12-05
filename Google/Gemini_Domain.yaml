@@ -1,5 +1,5 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 06:44 · 共 51 条
-# 内容：Gemini、AI Studio、NotebookLM、DeepMind 等 Google AI 服务（自 Google 集拆分）
+# 版本 v1.0.1 · 日期 2026-12-05 · 时间 08:48 · 共 51 条
+# 内容：Gemini、AI Studio、NotebookLM、DeepMind 等 Google AI 服务（自 Google 主本提取的独立集）
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,alkalicore-pa.clients6.google.com
