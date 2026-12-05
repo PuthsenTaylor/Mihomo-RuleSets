@@ -15,7 +15,7 @@
 
 - **多源交叉比对**：同一服务取多家作者数据的并集，单家独有条目逐条复核后才收，不整包照收任何一家。
 - **双闸过滤**：误杀闸拦多租户共用平台整段与泛关键词，无用闸拦被宽条目遮蔽的冗余、已关停服务的死条目。
-- **每日巡检**：每天 08:00 巡检各来源作者的更新，并入与裁定的具体方式见下文「更新与维护机制」。
+- **每日巡检**：每天 08:00（CST）巡检各来源作者的更新，并入与裁定的具体方式见下文「更新与维护机制」。
 - **方法公开**：本仓库的维护方法与完整检查清单见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 ## 分流理念
@@ -75,14 +75,14 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 31 份文件，共 19,121 条，按服务分为 14 个文件夹。每份集按域名与 IP 拆分为 `_Domain` / `_IP` 双文件；Google 文件夹另有 YouTube、Gemini 两份自主体提取的独立域名集、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Disney、Emby、Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集），TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
+全仓 31 份文件，共 19,121 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini 两份自主体提取的独立域名集、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Disney、Emby、Github 只有域名文件（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集），TikTok 的 IP 侧覆盖由 ASN 直达行承载、同样只有域名文件（见上文「架构与口径」）。
 
 点进文件夹可看该组的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.13、YouTube_Domain v1.0.0、Gemini_Domain v1.0.0、Google_IP v2.5.4 | 7,905 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini 另有独立提取集可单独分流，以及谷歌全球 IP 地址段 |
+| [Google](Google/) | Google_Domain v2.5.13、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、Google_IP v2.5.4 | 7,905 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini 另有独立提取集可单独分流，以及谷歌全球 IP 地址段 |
 | [Apple](Apple/) | Apple_Domain v2.5.11、Apple_IP v2.5.1 | 903 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.1、Netflix_IP v2.5.6 | 1,145 | Netflix、Fast.com 等奈飞服务与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.4 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务 |
@@ -128,7 +128,7 @@ rules:
 
 ## 更新与维护机制
 
-- **同步节奏**：每天 08:00 巡检上述八家来源的公开更新，逐份比对；无更新的来源不重复处理。
+- **同步节奏**：每天 08:00（CST）巡检上述八家来源的公开更新，逐份比对；无更新的来源不重复处理。
 - **并入方式**：作者新增且通过归属、误杀、无用三道审计、且落在既定原则覆盖范围内的条目，自动并入对应集并升补丁版；过不了闸、或原则覆盖不了的新增只登记、不并入。
 - **人工裁定**：作者删除的条目、归属存疑的新增、以及与本仓库既定裁定冲突的内容，不自动处理，攒齐后由维护者逐项裁定。已被裁定剔除的内容登记在案，作者再发也不会被自动带回。
 - **伞形制范围**：国内直连集按国内厂商伞形同步（见「架构与口径」），伞形范围外的新增一律只登记待裁。

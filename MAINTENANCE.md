@@ -2,6 +2,8 @@
 
 本仓库的每条规则都不是整包照收来的：来源数据先要过比对、再逐项检查，最后才并入。这份文档公开本仓库的维护方法与完整检查清单，让使用者能核对每条规则的来历与去留依据。
 
+本清单现行沿袭口径为 58 项，其中可逐项点数者 56 个：比对来源 20 个单位（上游作者 8 家、权威资料 10 类、本仓库规矩 2 条）、内容检查 17 项、形式检查 13 项、流程检查 6 项。下文按此结构逐项列明。
+
 ## 一、比对来源
 
 新增与复核一条规则时，不只看一家作者，而是三面交叉对齐：
@@ -11,11 +13,11 @@
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
 - [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules)
-- [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata)
-- [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
+- [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata)
 - [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)
-- [MagicRule](https://magicrule.pages.dev/)
+- [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
+- [MagicRule](https://magicrule.pages.dev/)（原 GitHub 仓已迁至新站）
 
 **权威资料（十类）**
 
@@ -83,5 +85,5 @@
 2. **过闸才推送**：候选条目过完内容与形式两轮检查、且落在既定原则覆盖范围内的，自动并入推送；原则覆盖不了的只登记、等人工裁定。
 3. **推送后逐字节回读**：推送完成后回读远端文件，与并入前备好的版本逐字节比对，一致才算落库。
 4. **状态与记录留档**：每轮的水位、并入与裁定结果都留档，下一轮从上次的记录接着查。
-5. **配置联动回归**：提取集落地时，配置三件套同步组中组结构，引用序为提取集在前、主本在后；覆写脚本须实跑回归，含链式代理场景。
+5. **配置联动回归**：提取集落地后，配置三件套是否引用提取集以维护者裁定为准（现行三件套不引用提取集、维持叶子组结构）；凡配置引用发生变化，覆写脚本须实跑回归（含链式代理场景），且引用序为提取集在前、主本在后。
 6. **受阻来源处置**：来源因防人机验证等原因暂时取不到数据的，只登记监控、不强行突破，按已知水位继续跟踪；取不到数据不等于作者不活跃、也不等于没有更新。

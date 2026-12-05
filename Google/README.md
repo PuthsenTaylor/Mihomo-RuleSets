@@ -9,9 +9,9 @@
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.13 | 869 |
-| [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.0 | 175 |
-| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.0 | 51 |
-| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6810 |
+| [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
+| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
+| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
 
 ## 接入（Mihomo rule-provider）
 
