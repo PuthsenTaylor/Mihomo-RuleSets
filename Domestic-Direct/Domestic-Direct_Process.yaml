@@ -1,14 +1,16 @@
-# 版本 v1.0.1 · 日期 2026-12-05 · 时间 14:58 · 共 63 条
-# 内容：国内头部 App 应用进程（腾讯、阿里、京东、百度、字节跳动国内、美团、网易、快手等国内厂商与国内银行、交易所客户端），供开启「查找应用进程」的客户端按 App 整体直连
+# 版本 v1.0.2 · 日期 2026-12-05 · 时间 15:12 · 共 70 条
+# 内容：国内头部 App 应用进程（腾讯、阿里、京东、百度、字节跳动国内、美团、网易、快手等国内厂商与国内银行、运营商、交易所客户端），供开启「查找应用进程」的客户端按 App 整体直连
 payload:
   - PROCESS-NAME,Binance.exe
   - PROCESS-NAME,cmb.pb
   - PROCESS-NAME,cn.wps.moffice_eng
   - PROCESS-NAME,com.alibaba.android.rimet
   - PROCESS-NAME,com.aliyun.tongyi
+  - PROCESS-NAME,com.android.bankabc
   - PROCESS-NAME,com.autonavi.minimap
   - PROCESS-NAME,com.baidu.BaiduMap
   - PROCESS-NAME,com.baidu.netdisk
+  - PROCESS-NAME,com.baidu.newapp
   - PROCESS-NAME,com.baidu.searchbox
   - PROCESS-NAME,com.baidu.tieba
   - PROCESS-NAME,com.bankcomm.Bankcomm
@@ -16,11 +18,14 @@ payload:
   - PROCESS-NAME,com.binance.us
   - PROCESS-NAME,com.cainiao.wireless
   - PROCESS-NAME,com.chinamworld.bocmbci
+  - PROCESS-NAME,com.chinamworld.main
+  - PROCESS-NAME,com.ct.client
   - PROCESS-NAME,com.deepseek.chat
   - PROCESS-NAME,com.dianping.v1
   - PROCESS-NAME,com.dragon.read
   - PROCESS-NAME,com.eg.android.AlipayGphone
   - PROCESS-NAME,com.gateio.gateio
+  - PROCESS-NAME,com.greenpoint.android.mc10086.activity
   - PROCESS-NAME,com.icbc
   - PROCESS-NAME,com.iflytek.spark
   - PROCESS-NAME,com.jd.jrapp
@@ -40,6 +45,7 @@ payload:
   - PROCESS-NAME,com.sdu.didi.psnger
   - PROCESS-NAME,com.shizhuang.duapp
   - PROCESS-NAME,com.sina.weibo
+  - PROCESS-NAME,com.sinovatech.unicom.ui
   - PROCESS-NAME,com.smile.gifmaker
   - PROCESS-NAME,com.ss.android.article.news
   - PROCESS-NAME,com.ss.android.lark
@@ -58,6 +64,7 @@ payload:
   - PROCESS-NAME,com.unionpay
   - PROCESS-NAME,com.xingin.xhs
   - PROCESS-NAME,com.xunmeng.pinduoduo
+  - PROCESS-NAME,com.yitong.mbank.psbc
   - PROCESS-NAME,com.youku.phone
   - PROCESS-NAME,com.zhihu.android
   - PROCESS-NAME,ctrip.android.view

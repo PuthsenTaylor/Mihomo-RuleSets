@@ -1,4 +1,4 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:45 · 共 36 条
+# 版本 v1.0.1 · 日期 2026-12-05 · 时间 15:12 · 共 37 条
 # 内容：Google 全线服务应用进程（Android 包名与桌面进程名；含 YouTube、Gemini 全部进程，与域名主本全量口径一致）
 payload:
   - PROCESS-NAME,com.android.vending
@@ -27,6 +27,7 @@ payload:
   - PROCESS-NAME,com.google.android.apps.youtube.unplugged
   - PROCESS-NAME,com.google.android.calendar
   - PROCESS-NAME,com.google.android.contacts
+  - PROCESS-NAME,com.google.android.dialer
   - PROCESS-NAME,com.google.android.gm
   - PROCESS-NAME,com.google.android.googlequicksearchbox
   - PROCESS-NAME,com.google.android.keep
