@@ -8,7 +8,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.14 | 200 |
+| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.15 | 204 |
 | [AI_IP.yaml](AI_IP.yaml) | IP | v2.5.1 | 2 |
 
 ## 接入（Mihomo rule-provider）
