@@ -1,6 +1,6 @@
 # AI
 
-本集收录没有总公司集的海外 AI 服务：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、Copilot 等服务域名，以及相关 IP 地址段，全量收录。
+本集收录没有总公司集的海外 AI 服务：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、Cursor、微软 Copilot 等服务域名，以及相关 IP 地址段，全量收录。
 
 有总公司集的 AI 服务归各自公司集（如 Gemini 归 Google 集、Grok 归 Twitter 集、GitHub Copilot 归 Github 集）。命中本集的流量落 AI 策略组。
 

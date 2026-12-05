@@ -23,4 +23,6 @@ rule-providers:
     interval: 86400
 ```
 
+引用时：域名集的规则行不带 no-resolve，靠域名本身比对。
+
 返回 [仓库总目录](../README.md)。

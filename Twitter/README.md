@@ -1,6 +1,6 @@
 # Twitter
 
-本集收录 X 相关服务：Twitter_Domain 为全量主本（X / Twitter、t.co、xAI / Grok 等全部在内），Grok 另有一份自主本提取的独立集，另有 X 全球 IP 地址段。
+本集收录 X 相关服务：Twitter_Domain 为全量主本（X / Twitter、t.co、xAI / Grok 等全部在内），Grok 另有一份自主体提取的独立集，另有 X 全球 IP 地址段。
 
 只需要 X 整体分流的，引用 Twitter_Domain 与 Twitter_IP 即可；Grok 需要单独走节点（或改指 AI 组）的，再加引 Grok_Domain 并排在 Twitter_Domain 之前。
 

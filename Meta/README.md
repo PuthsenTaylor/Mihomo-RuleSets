@@ -1,6 +1,6 @@
 # Meta
 
-本集收录 Meta 全线服务：Meta_Domain 为全量主本（Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全部在内），Instagram、WhatsApp、Muse（Meta AI）另各有一份自主本提取的独立集，另有全家共用的 IP 集。
+本集收录 Meta 全线服务：Meta_Domain 为全量主本（Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全部在内），Instagram、WhatsApp、Muse（Meta AI）另各有一份自主体提取的独立集，另有全家共用的 IP 集。
 
 只需要 Meta 整体分流的，引用 Meta_Domain 与 Meta_IP 即可；Instagram、WhatsApp、Muse 需要单独走节点的，再加引各自的独立集并排在 Meta_Domain 之前（先命中先行）；Muse 集也可自行改指 AI 策略组。
 
