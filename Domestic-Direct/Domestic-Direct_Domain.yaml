@@ -1,4 +1,4 @@
-# 版本 v2.6.15 · 日期 2026-12-05 · 时间 06:19 · 共 7189 条
+# 版本 v2.6.16 · 日期 2026-12-05 · 时间 09:49 · 共 7185 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、OPPO 系、拼多多、得物、中国联通、中国移动、中国电信、网易、快手、小米、滴滴、Bilibili、知乎、微博、航旅纵横、币安等交易所与国内银行服务域名（国内厂商伞形全量直连，独立海外品牌除外）
 payload:
   - PROCESS-NAME,Binance.exe
@@ -3031,7 +3031,6 @@ payload:
   - DOMAIN-SUFFIX,mafengwo.com
   - DOMAIN-SUFFIX,mafengwo.net
   - DOMAIN-SUFFIX,mail4399.com
-  - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN-SUFFIX,maoercdn.com
   - DOMAIN-SUFFIX,mayihttp.com
   - DOMAIN-SUFFIX,mcpworld.com
@@ -3991,7 +3990,6 @@ payload:
   - DOMAIN-SUFFIX,mafengwo.cn
   - DOMAIN-SUFFIX,maimemo.com
   - DOMAIN-SUFFIX,maixhub.com
-  - DOMAIN-SUFFIX,manus.space
   - DOMAIN-SUFFIX,marscode.cn
   - DOMAIN-SUFFIX,matpool.com
   - DOMAIN-SUFFIX,matpool.net
@@ -6559,8 +6557,6 @@ payload:
   - DOMAIN-SUFFIX,lwurl.to
   - DOMAIN-SUFFIX,m-now.cn
   - DOMAIN-SUFFIX,m1905.cn
-  - DOMAIN-SUFFIX,manus.ai
-  - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,mcadn.cn
   - DOMAIN-SUFFIX,mcmod.cn
   - DOMAIN-SUFFIX,mdcdn.cn
