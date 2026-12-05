@@ -20,7 +20,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.18 | 7,180 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.19 | 7,169 |
 | [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.2 | 70 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.8 | 99 |
 
