@@ -1,8 +1,10 @@
 # Spotify
 
-本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，以及 Spotify 全球 IP 地址段。
+本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，以及 Spotify 全球 IP 地址段；域名文件内含少量 Spotify 客户端应用进程条目，与域名条目同文件存放。
 
 命中本集的流量落 Spotify 策略组。
+
+引用 Spotify_Domain 与 Spotify_IP 两份即可整集分流。其中的应用进程条目供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名条目照常生效。
 
 ## 文件
 

@@ -1,8 +1,10 @@
 # Telegram
 
-本集收录 Telegram 相关服务：Telegram、Telegra.ph、Fragment、TON 等服务域名，以及 Telegram 全球 IP 地址段。
+本集收录 Telegram 相关服务：Telegram、Telegra.ph、Fragment、TON 等服务域名，以及 Telegram 全球 IP 地址段；域名文件内含少量 Telegram 客户端应用进程条目，与域名条目同文件存放。
 
 命中本集的流量落 Telegram 策略组。
+
+引用 Telegram_Domain 与 Telegram_IP 两份即可整集分流。其中的应用进程条目供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名条目照常生效。
 
 ## 文件
 

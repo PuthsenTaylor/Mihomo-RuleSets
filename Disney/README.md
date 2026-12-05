@@ -2,7 +2,9 @@
 
 本集收录迪士尼家族服务：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等。
 
-本集只有域名文件。命中本集的流量落 Disney 策略组。
+本集现只有域名文件一份，文件内含少量应用进程条目（PROCESS-NAME），与域名条目同文件存放。命中本集的流量落 Disney 策略组。
+
+引用 Disney_Domain 一份即可。其中的应用进程条目供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名条目照常生效。
 
 ## 文件
 

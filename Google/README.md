@@ -15,10 +15,10 @@
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.0 | 1 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
-| [Google_Process.yaml](Google_Process.yaml) | 进程 | v1.0.0 | 36 |
-| [YouTube_Process.yaml](YouTube_Process.yaml) | 进程 | v1.0.0 | 6 |
-| [Gemini_Process.yaml](Gemini_Process.yaml) | 进程 | v1.0.0 | 2 |
-| [YTMusic_Process.yaml](YTMusic_Process.yaml) | 进程 | v1.0.0 | 1 |
+| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.0 | 36 |
+| [YouTube_Process.yaml](YouTube_Process.yaml) | 应用进程 | v1.0.0 | 6 |
+| [Gemini_Process.yaml](Gemini_Process.yaml) | 应用进程 | v1.0.0 | 2 |
+| [YTMusic_Process.yaml](YTMusic_Process.yaml) | 应用进程 | v1.0.0 | 1 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -30,13 +30,6 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
     path: ./ruleset/Google_Domain.yaml
-    interval: 86400
-  Google_IP:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
-    path: ./ruleset/Google_IP.yaml
     interval: 86400
   YouTube_Domain:
     type: http
@@ -51,6 +44,20 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Domain.yaml
     path: ./ruleset/Gemini_Domain.yaml
+    interval: 86400
+  YTMusic_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Domain.yaml
+    path: ./ruleset/YTMusic_Domain.yaml
+    interval: 86400
+  Google_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
+    path: ./ruleset/Google_IP.yaml
     interval: 86400
   Google_Process:
     type: http
@@ -72,13 +79,6 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Process.yaml
     path: ./ruleset/Gemini_Process.yaml
-    interval: 86400
-  YTMusic_Domain:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Domain.yaml
-    path: ./ruleset/YTMusic_Domain.yaml
     interval: 86400
   YTMusic_Process:
     type: http

@@ -1,8 +1,8 @@
 # Meta
 
-本集收录 Meta 全线服务：Meta_Domain 为全量主本（Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全部在内），Instagram、WhatsApp、Muse（Meta AI）另各有一份自主体提取的独立集，另有全家共用的 IP 集。
+本集收录 Meta 全线服务：Meta_Domain 为全量主本（Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全部在内），Instagram、WhatsApp、Muse（Meta AI）另各有一份自主体提取的独立集，另有全家共用的 IP 集。子服务共用 Meta 的 IP 宣告，IP 集同样只在全家一层设立，提取集不另设 IP 文件。
 
-只需要 Meta 整体分流的，引用 Meta_Domain 与 Meta_IP 即可；Instagram、WhatsApp、Muse 需要单独走节点的，再加引各自的独立集并排在 Meta_Domain 之前（先命中先行）；Muse 集也可自行改指 AI 策略组。
+只需要 Meta 整体分流的，引用 Meta_Domain 与 Meta_IP 即可；Instagram、WhatsApp、Muse 需要单独走节点的，再加引各自的独立集并排在 Meta_Domain 之前（先命中先行）；Muse 集也可自行改指 AI 策略组。本集现无应用进程文件，分流靠域名与 IP 两类文件承担。
 
 ## 文件
 
@@ -25,13 +25,6 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Domain.yaml
     path: ./ruleset/Meta_Domain.yaml
     interval: 86400
-  Meta_IP:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_IP.yaml
-    path: ./ruleset/Meta_IP.yaml
-    interval: 86400
   Instagram_Domain:
     type: http
     behavior: classical
@@ -52,6 +45,13 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Muse_Domain.yaml
     path: ./ruleset/Muse_Domain.yaml
+    interval: 86400
+  Meta_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_IP.yaml
+    path: ./ruleset/Meta_IP.yaml
     interval: 86400
 ```
 

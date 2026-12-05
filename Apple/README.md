@@ -1,8 +1,10 @@
 # Apple
 
-本集收录苹果全线服务：iCloud、App Store、Apple Music、Apple TV、Beats 等服务域名，苹果全线应用进程，以及苹果全球 IP 地址段。
+本集收录苹果全线服务，分三份文件：Apple_Domain 收 iCloud、App Store、Apple Music、Apple TV、Beats 等服务域名，Apple_Process 收苹果全线应用进程（安卓端苹果 App 的包名、macOS 应用与服务进程、iCloud for Windows 进程），Apple_IP 收苹果全球 IP 地址段。
 
-命中本集的流量落 Apple 策略组。
+命中本集的流量落 Apple 策略组。苹果子服务多为 apple.com、icloud.com 的子域，按既定结论不另切提取集，全部收在主本之内。
+
+引用三份即可整集分流：域名与 IP 两份按址比对，进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时引用也不生效。
 
 ## 文件
 

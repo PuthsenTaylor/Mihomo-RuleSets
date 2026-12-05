@@ -4,6 +4,8 @@
 
 有总公司集的 AI 服务归各自公司集（如 Gemini 归 Google 集、Grok 归 Twitter 集、GitHub Copilot 归 Github 集）。命中本集的流量落 AI 策略组。
 
+引用 AI_Domain 与 AI_IP 两份即可整集分流；本集现无应用进程文件。
+
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |

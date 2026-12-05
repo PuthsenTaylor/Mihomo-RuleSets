@@ -1,8 +1,10 @@
 # Netflix
 
-本集收录奈飞服务：Netflix、Fast.com 等服务域名，奈飞全线应用进程，以及奈飞全球 IP 地址段。
+本集收录奈飞服务，分三份文件：Netflix_Domain 收 Netflix、Fast.com 等服务域名，Netflix_Process 收奈飞应用进程（安卓与安卓电视客户端、Fast.com 测速 App 的包名），Netflix_IP 收奈飞全球 IP 地址段。
 
 命中本集的流量落 Netflix 策略组。
+
+引用三份即可整集分流：域名与 IP 两份按址比对，进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时引用也不生效。
 
 ## 文件
 
