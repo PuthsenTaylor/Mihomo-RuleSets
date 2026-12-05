@@ -1,8 +1,10 @@
 # Google
 
-本集收录谷歌全线服务，分七份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube 与 Gemini 另各有一份自主体提取的独立集，另有全家共用的 IP 集；应用进程另按同一结构分三份文件：Google_Process 为全量主本，YouTube 与 Gemini 另各有独立提取集。
+本集收录谷歌全线服务，分九份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube、Gemini 与 YouTube Music 另各有一份自主体提取的独立集，另有全家共用的 IP 集；应用进程另按同一结构分四份文件：Google_Process 为全量主本，YouTube、Gemini 与 YouTube Music 另各有独立提取集。
 
-只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行）。进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时引用也不生效。
+子服务不单设 IP 集：YouTube、Gemini、YouTube Music 的 IP 流量全部由全家共用的 Google_IP 承载——三者的投递面前缀均由 Google 全家 ASN（AS15169，含多服务共用的 Google Global Cache）宣告，物理上不可按服务拆分，三者 IP 层经审计定性为「无此层」，不建文件。
+
+只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini、YouTube Music 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行；YouTube Music 的集再排在 YouTube 的集之前）。进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时引用也不生效。
 
 ## 文件
 
@@ -11,10 +13,12 @@
 | [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.14 | 863 |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
+| [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.0 | 1 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
 | [Google_Process.yaml](Google_Process.yaml) | 进程 | v1.0.0 | 36 |
 | [YouTube_Process.yaml](YouTube_Process.yaml) | 进程 | v1.0.0 | 6 |
 | [Gemini_Process.yaml](Gemini_Process.yaml) | 进程 | v1.0.0 | 2 |
+| [YTMusic_Process.yaml](YTMusic_Process.yaml) | 进程 | v1.0.0 | 1 |
 
 ## 接入（Mihomo rule-provider）
 
@@ -68,6 +72,20 @@ rule-providers:
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Process.yaml
     path: ./ruleset/Gemini_Process.yaml
+    interval: 86400
+  YTMusic_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Domain.yaml
+    path: ./ruleset/YTMusic_Domain.yaml
+    interval: 86400
+  YTMusic_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Process.yaml
+    path: ./ruleset/YTMusic_Process.yaml
     interval: 86400
 ```
 

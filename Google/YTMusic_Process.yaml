@@ -1,0 +1,4 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:51 · 共 1 条
+# 内容：YouTube Music 应用进程（自 YouTube 进程集/Google 进程主本提取的独立集）
+payload:
+  - PROCESS-NAME,com.google.android.apps.youtube.music

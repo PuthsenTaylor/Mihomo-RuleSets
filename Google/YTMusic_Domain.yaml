@@ -1,0 +1,4 @@
+# 版本 v1.0.0 · 日期 2026-12-05 · 时间 11:51 · 共 1 条
+# 内容：YouTube Music 本体域名（自 YouTube 集/Google 主本提取的独立集；API、流媒体与图片均为 YouTube/Google 共用基础设施，不收）
+payload:
+  - DOMAIN,music.youtube.com
