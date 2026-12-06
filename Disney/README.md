@@ -1,6 +1,6 @@
 # Disney
 
-本集收录迪士尼家族服务，分两份文件：Disney_Domain 收 Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等服务域名，Disney_Process 收迪士尼家族应用进程（Disney+、Hulu 手机与电视端、ESPN、ABC News 的安卓包名）。
+本集收录迪士尼家族服务，分两份文件：Disney_Domain 收 Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等服务域名，Disney_Process 收迪士尼家族应用进程（Disney+、Hulu 手机与电视端、ESPN、ABC News 的安卓包名）。
 
 本集不设 IP 集：投递走共享 CDN、无专属宣告段（「无此层」）。
 
@@ -12,7 +12,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.5 | 220 |
+| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.6 | 213 |
 | [Disney_Process.yaml](Disney_Process.yaml) | 应用进程 | v1.0.0 | 5 |
 
 ## 接入（Mihomo rule-provider）

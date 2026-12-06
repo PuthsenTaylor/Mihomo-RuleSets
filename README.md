@@ -76,7 +76,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份文件，共 19,285 条，按服务分为 14 个文件夹。
+全仓 52 份文件，共 19,278 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -88,7 +88,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | [Google](Google/) | Google_Domain v2.5.17、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程集） |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.1、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
-| [Disney](Disney/) | Disney_Domain v2.5.5、Disney_Process v1.0.0 | 225 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
+| [Disney](Disney/) | Disney_Domain v2.5.6、Disney_Process v1.0.0 | 218 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
 | [Emby](Emby/) | Emby_Domain v2.5.6、Emby_Process v1.0.2 | 19 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.5、TikTok_Process v1.0.1 | 272 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.4、Spotify_Process v1.0.2、Spotify_IP v2.5.1 | 42 | Spotify、Spotify for Creators（原 Anchor）等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
