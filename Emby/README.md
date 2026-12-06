@@ -12,7 +12,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.5 | 12 |
+| [Emby_Domain.yaml](Emby_Domain.yaml) | 域名 | v2.5.6 | 12 |
 | [Emby_Process.yaml](Emby_Process.yaml) | 应用进程 | v1.0.1 | 7 |
 
 ## 接入（Mihomo rule-provider）

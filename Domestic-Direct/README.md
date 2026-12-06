@@ -14,15 +14,15 @@
 - **游戏**：米哈游、鹰角网络、库洛游戏、心动、4399 等国内游戏厂商，以及国内游戏加速器
 - **出行与公共服务**：顺丰、圆通、中通、极兔等物流快递，中国国际航空、航旅纵横，各地地铁与交通卡，以及中国联通、中国移动、中国电信三家运营商
 
-引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部 App 的应用进程，按应用进程整体直连。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
+引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部应用进程，按应用进程整体直连。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.20 | 7,172 |
-| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.2 | 70 |
-| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.8 | 99 |
+| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.3 | 70 |
+| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.9 | 99 |
 
 ## 接入（Mihomo rule-provider）
 

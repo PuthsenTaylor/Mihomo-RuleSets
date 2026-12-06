@@ -1,5 +1,5 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 13:03 · 共 3 条
-# 内容：X / Twitter 与 xAI / Grok 全线服务应用进程（Android 包名；含 X 本体、X-Lite 与 Grok 独立 App，与域名主本全量口径一致）
+# 版本 v1.0.1 · 日期 2026-12-06 · 时间 11:35 · 共 3 条
+# 内容：X / Twitter 与 xAI / Grok 全线服务应用进程（Android 包名；含 X 本体、X-Lite 与 Grok 独立应用，与域名主本全量口径一致）
 payload:
   - PROCESS-NAME,ai.x.grok
   - PROCESS-NAME,com.twitter.android

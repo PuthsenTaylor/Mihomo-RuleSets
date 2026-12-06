@@ -1,5 +1,5 @@
-# 版本 v2.5.5 · 日期 2026-12-05 · 时间 12:23 · 共 12 条
-# 内容：Emby、Infuse、VidHub、Forward、Fileball、AfuseKt 等客户端厂商与服务域名
+# 版本 v2.5.6 · 日期 2026-12-06 · 时间 11:35 · 共 12 条
+# 内容：Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端的服务域名
 payload:
   - DOMAIN-SUFFIX,mediabrowser.tv
   - DOMAIN-SUFFIX,uhdnow.online

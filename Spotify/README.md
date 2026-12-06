@@ -1,6 +1,6 @@
 # Spotify
 
-本集收录 Spotify 相关服务：Spotify、Anchor 等服务域名，Spotify 全线应用进程，以及 Spotify 全球 IP 地址段。Anchor 已更名为 Spotify for Creators，其应用包名仍为 fm.anchor.android，故进程条目沿用该包名。
+本集收录 Spotify 相关服务：Spotify、Spotify for Creators（原 Anchor）等服务域名，Spotify 全线应用进程，以及 Spotify 全球 IP 地址段。Spotify for Creators 的应用包名仍为 fm.anchor.android（沿用原 Anchor 包名），故进程条目沿用该包名。
 
 命中本集的流量落 Spotify 策略组。
 
@@ -10,8 +10,8 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.3 | 32 |
-| [Spotify_Process.yaml](Spotify_Process.yaml) | 应用进程 | v1.0.0 | 6 |
+| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 域名 | v2.5.4 | 32 |
+| [Spotify_Process.yaml](Spotify_Process.yaml) | 应用进程 | v1.0.1 | 6 |
 | [Spotify_IP.yaml](Spotify_IP.yaml) | IP | v2.5.1 | 4 |
 
 ## 接入（Mihomo rule-provider）

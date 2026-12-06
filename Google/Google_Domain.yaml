@@ -1,5 +1,5 @@
-# 版本 v2.5.15 · 日期 2026-12-05 · 时间 14:22 · 共 863 条
-# 内容：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立提取集并存）
+# 版本 v2.5.16 · 日期 2026-12-06 · 时间 11:35 · 共 863 条
+# 内容：YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立集并存）
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN-SUFFIX,googleacquisitionmigration.com

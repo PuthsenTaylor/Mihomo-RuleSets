@@ -1,5 +1,5 @@
-# 版本 v2.5.3 · 日期 2026-12-05 · 时间 12:41 · 共 32 条
-# 内容：Spotify、Anchor 等服务域名
+# 版本 v2.5.4 · 日期 2026-12-06 · 时间 11:35 · 共 32 条
+# 内容：Spotify、Spotify for Creators（原 Anchor）等服务域名
 payload:
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,cdn-spotify-experiments.conductrics.com

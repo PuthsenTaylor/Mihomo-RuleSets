@@ -10,8 +10,8 @@
 |---|---|---|---|
 | [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.2 | 27 |
 | [Grok_Domain.yaml](Grok_Domain.yaml) | 域名 | v1.0.0 | 5 |
-| [Twitter_Process.yaml](Twitter_Process.yaml) | 应用进程 | v1.0.0 | 3 |
-| [Grok_Process.yaml](Grok_Process.yaml) | 应用进程 | v1.0.0 | 1 |
+| [Twitter_Process.yaml](Twitter_Process.yaml) | 应用进程 | v1.0.1 | 3 |
+| [Grok_Process.yaml](Grok_Process.yaml) | 应用进程 | v1.0.1 | 1 |
 | [Twitter_IP.yaml](Twitter_IP.yaml) | IP | v2.5.4 | 17 |
 
 ## 接入（Mihomo rule-provider）

@@ -11,8 +11,8 @@ GitHub 的 IP 段与云厂商共享，按仓库既定口径不建 IP 集。
 Copilot 不单设进程文件，进程层经审计定性为「无此层」：
 
 - Copilot CLI 的进程名 `copilot` 与微软 Copilot 的 Windows 应用进程同名，靠进程名无法区分，收了会把微软 Copilot 串入本集。
-- Copilot 桌面 App 的进程名无官方逐字证据。
-- 其余形态（编辑器扩展、网页端、GitHub 移动 App 内嵌 Copilot）均由宿主 App 的进程承载。
+- Copilot 桌面应用的进程名无官方逐字证据。
+- 其余形态（编辑器扩展、网页端、GitHub 移动应用内嵌 Copilot）均由宿主应用的进程承载。
 
 Copilot 的流量由宿主进程与 Copilot_Domain 域名集覆盖。
 
@@ -22,7 +22,7 @@ Copilot 的流量由宿主进程与 Copilot_Domain 域名集覆盖。
 |---|---|---|---|
 | [Github_Domain.yaml](Github_Domain.yaml) | 域名 | v1.0.1 | 70 |
 | [Copilot_Domain.yaml](Copilot_Domain.yaml) | 域名 | v1.0.0 | 15 |
-| [Github_Process.yaml](Github_Process.yaml) | 应用进程 | v1.0.0 | 3 |
+| [Github_Process.yaml](Github_Process.yaml) | 应用进程 | v1.0.1 | 3 |
 
 ## 接入（Mihomo rule-provider）
 
