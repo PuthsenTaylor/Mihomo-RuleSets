@@ -1,4 +1,4 @@
-# 版本 v2.6.21 · 日期 2026-12-06 · 时间 11:48 · 共 7172 条
+# 版本 v2.6.22 · 日期 2026-12-06 · 时间 13:23 · 共 7174 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内厂商及国内银行、交易所服务域名（伞形全量直连，独立海外品牌除外）
 payload:
   - DOMAIN,app.moegirl.org.cn
@@ -1818,6 +1818,7 @@ payload:
   - DOMAIN-SUFFIX,10jqka.com.cn
   - DOMAIN-SUFFIX,114piaowu.com
   - DOMAIN-SUFFIX,114shouji.com
+  - DOMAIN-SUFFIX,12306.cn
   - DOMAIN-SUFFIX,12365auto.com
   - DOMAIN-SUFFIX,123panpay.com
   - DOMAIN-SUFFIX,163qiyukf.com
@@ -4343,6 +4344,7 @@ payload:
   - DOMAIN-SUFFIX,zdns.org.cn
   - DOMAIN-SUFFIX,zdzq.com.cn
   - DOMAIN-SUFFIX,zgcbank.com
+  - DOMAIN-SUFFIX,zhangyue.com
   - DOMAIN-SUFFIX,zhaopin.com
   - DOMAIN-SUFFIX,zhilian.com
   - DOMAIN-SUFFIX,zhipucn.com
