@@ -1,4 +1,4 @@
-# 版本 v2.5.17 · 日期 2026-12-06 · 时间 12:15 · 共 195 条
+# 版本 v2.5.18 · 日期 2026-12-06 · 时间 12:25 · 共 199 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务域名
 payload:
   - DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -92,6 +92,7 @@ payload:
   - DOMAIN-SUFFIX,fireworks.ai
   - DOMAIN-SUFFIX,jetbrains.ai
   - DOMAIN-SUFFIX,magnific.com
+  - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN-SUFFIX,openspec.dev
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,stability.ai
@@ -112,6 +113,7 @@ payload:
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lumalabs.ai
+  - DOMAIN-SUFFIX,manus.space
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
@@ -166,6 +168,8 @@ payload:
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,otter.ai
   - DOMAIN-SUFFIX,pika.art
   - DOMAIN-SUFFIX,sider.ai

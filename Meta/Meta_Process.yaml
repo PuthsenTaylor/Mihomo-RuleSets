@@ -1,5 +1,5 @@
-# 版本 v1.0.2 · 日期 2026-12-06 · 时间 12:15 · 共 13 条
-# 内容：Meta 全线应用进程（Android 包名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI、Manus 等）
+# 版本 v1.0.3 · 日期 2026-12-06 · 时间 12:25 · 共 12 条
+# 内容：Meta 全线应用进程（Android 包名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI 等）
 payload:
   - PROCESS-NAME,com.facebook.katana
   - PROCESS-NAME,com.facebook.lite
@@ -13,4 +13,3 @@ payload:
   - PROCESS-NAME,com.oculus.twilight
   - PROCESS-NAME,com.whatsapp
   - PROCESS-NAME,com.whatsapp.w4b
-  - PROCESS-NAME,tech.butterfly.app

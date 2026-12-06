@@ -1,5 +1,5 @@
-# 版本 v1.0.3 · 日期 2026-12-06 · 时间 12:15 · 共 13 条
-# 内容：无总公司集的海外 AI 服务应用进程（Android 包名；含 ChatGPT、Claude、Perplexity、微软 Copilot 等）
+# 版本 v1.0.4 · 日期 2026-12-06 · 时间 12:25 · 共 14 条
+# 内容：无总公司集的海外 AI 服务应用进程（Android 包名；含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等）
 payload:
   - PROCESS-NAME,ai.character.app
   - PROCESS-NAME,ai.mainfunc.genspark
@@ -14,3 +14,4 @@ payload:
   - PROCESS-NAME,com.runwayml.prod
   - PROCESS-NAME,com.suno.android
   - PROCESS-NAME,io.elevenlabs.readerapp
+  - PROCESS-NAME,tech.butterfly.app
