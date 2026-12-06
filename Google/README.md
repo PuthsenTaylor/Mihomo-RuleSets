@@ -1,8 +1,8 @@
 # Google
 
-本集收录谷歌全线服务，分九份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Google Search、Google Maps、Google Drive、Google Photos 等全部在内），YouTube、Gemini 与 YouTube Music 另各有一份独立集，另有全家共用的 IP 集；应用进程另按同一结构分四份文件：Google_Process 为全量主本，YouTube、Gemini 与 YouTube Music 另各有独立集。
+本集收录谷歌全线服务，分九份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等），YouTube、Gemini、YouTube Music 各有独立集（域名与进程各一份），Google_Process 为进程全量主本，另有全家共用的 Google_IP。
 
-子服务不单设 IP 集：YouTube、Gemini、YouTube Music 的 IP 流量全部由全家共用的 Google_IP 承载——三者的投递面前缀均由 Google 全家 ASN（AS15169，含多服务共用的 Google Global Cache）宣告，物理上不可按服务拆分，三者 IP 层经审计定性为「无此层」，不建文件。
+子服务不设 IP 集：IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN、不可按服务拆分，「无此层」）。
 
 只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini、YouTube Music 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行；YouTube Music 的集再排在 YouTube 的集之前）。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
@@ -10,12 +10,12 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.16 | 863 |
+| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.17 | 863 |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
-| [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.0 | 1 |
+| [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.1 | 1 |
 | [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
-| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.1 | 37 |
+| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.2 | 37 |
 | [YouTube_Process.yaml](YouTube_Process.yaml) | 应用进程 | v1.0.0 | 6 |
 | [Gemini_Process.yaml](Gemini_Process.yaml) | 应用进程 | v1.0.0 | 2 |
 | [YTMusic_Process.yaml](YTMusic_Process.yaml) | 应用进程 | v1.0.0 | 1 |

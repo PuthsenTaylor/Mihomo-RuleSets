@@ -20,8 +20,8 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.20 | 7,172 |
-| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.3 | 70 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.21 | 7,172 |
+| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.4 | 70 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.9 | 99 |
 
 ## 接入（Mihomo rule-provider）

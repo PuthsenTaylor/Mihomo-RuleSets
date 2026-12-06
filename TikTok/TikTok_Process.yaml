@@ -1,5 +1,5 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 12:30 · 共 11 条
-# 内容：TikTok 全球版、亚洲版、Lite 各区域版与 Pro 版、TikTok Studio、TikTok Shop Seller、CapCut 海外版、Lemon8 等字节跳动海外服务应用进程
+# 版本 v1.0.1 · 日期 2026-12-06 · 时间 11:48 · 共 11 条
+# 内容：TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等应用进程
 payload:
   - PROCESS-NAME,com.bd.nproject
   - PROCESS-NAME,com.lemon.lvoverseas

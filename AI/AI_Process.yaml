@@ -1,5 +1,5 @@
-# 版本 v1.0.1 · 日期 2026-12-06 · 时间 11:35 · 共 14 条
-# 内容：无总公司集的海外 AI 服务全线应用进程（Android 包名；含 ChatGPT、Claude、Perplexity、Poe、微软 Copilot、Manus 等官方应用，与域名主本全量口径一致；Gemini、Grok、Meta AI、GitHub Copilot 归各自总公司集、不在此列）
+# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 14 条
+# 内容：无总公司集的海外 AI 服务应用进程（Android 包名；含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等）
 payload:
   - PROCESS-NAME,ai.character.app
   - PROCESS-NAME,ai.mainfunc.genspark

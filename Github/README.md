@@ -1,28 +1,20 @@
 # Github
 
-本集收录 GitHub 全线服务：Github_Domain 为全量主本（代码托管与 API、GitHub Pages、容器镜像（GHCR）、企业云数据驻留（GHE.com）、github.dev 网页编辑器、状态页与官方博客等，自家子服务一个不缺），Copilot 另有一份独立集。应用进程另有一份 Github_Process（全量主本口径）。
+本集收录 GitHub 全线服务：Github_Domain 为全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客等，含 Copilot、npm、Actions 制品存储等子服务），Copilot 另有一份独立集；Github_Process 为全量进程集。
 
 只需要 GitHub 整体分流的，引用 Github_Domain 即可；Copilot 需要单独走节点（或改指 AI 组）的，再加引 Copilot_Domain 并排在 Github_Domain 之前（先命中先行）。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
-自家子服务 GitHub Copilot、npm 与 Actions 制品存储均全量收录于主本（Copilot 归本集、不在 AI 集，AI 集只留微软 Copilot）。
+Copilot 归本集、不在 AI 集。本集不设 IP 集：IP 段与云厂商共享。
 
-GitHub 的 IP 段与云厂商共享，按仓库既定口径不建 IP 集。
-
-Copilot 不单设进程文件，进程层经审计定性为「无此层」：
-
-- Copilot CLI 的进程名 `copilot` 与微软 Copilot 的 Windows 应用进程同名，靠进程名无法区分，收了会把微软 Copilot 串入本集。
-- Copilot 桌面应用的进程名无官方逐字证据。
-- 其余形态（编辑器扩展、网页端、GitHub 移动应用内嵌 Copilot）均由宿主应用的进程承载。
-
-Copilot 的流量由宿主进程与 Copilot_Domain 域名集覆盖。
+Copilot 不设进程集（「无此层」）：其 CLI 进程名与微软 Copilot 同名、不可区分，桌面应用进程名无官方证据，其余形态由宿主应用的进程承载。Copilot 的流量由宿主进程与 Copilot_Domain 覆盖。
 
 ## 文件
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Github_Domain.yaml](Github_Domain.yaml) | 域名 | v1.0.1 | 70 |
+| [Github_Domain.yaml](Github_Domain.yaml) | 域名 | v1.0.2 | 70 |
 | [Copilot_Domain.yaml](Copilot_Domain.yaml) | 域名 | v1.0.0 | 15 |
-| [Github_Process.yaml](Github_Process.yaml) | 应用进程 | v1.0.1 | 3 |
+| [Github_Process.yaml](Github_Process.yaml) | 应用进程 | v1.0.2 | 3 |
 
 ## 接入（Mihomo rule-provider）
 

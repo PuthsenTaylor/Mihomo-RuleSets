@@ -1,5 +1,5 @@
-# 版本 v1.0.1 · 日期 2026-12-05 · 时间 15:12 · 共 7 条
-# 内容：Emby 官方应用（安卓、安卓电视、Windows）与服务器进程，及 VidHub、FinFlow、AfuseKt 等第三方 Emby 客户端应用进程
+# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 7 条
+# 内容：Emby 官方应用与服务器进程，及 VidHub、FinFlow、AfuseKt 等第三方客户端应用进程
 payload:
   - PROCESS-NAME,com.attempt.afusekt
   - PROCESS-NAME,com.mb.android

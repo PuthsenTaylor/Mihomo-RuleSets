@@ -2,7 +2,7 @@
 
 本集收录迪士尼家族服务，分两份文件：Disney_Domain 收 Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理、Hotstar 等服务域名，Disney_Process 收迪士尼家族应用进程（Disney+、Hulu 手机与电视端、ESPN、ABC News 的安卓包名）。
 
-本集不单设 IP 集：迪士尼流媒体投递走 Akamai 等多家共享 CDN（域名集内的 akamaized.net、akamaihd.net 投递主机即是），没有可归属迪士尼一家的专属宣告地址段，上游各家亦无迪士尼 IP 清单，IP 层经审计定性为「无此层」，不建文件。
+本集不设 IP 集：投递走共享 CDN、无专属宣告段（「无此层」）。
 
 命中本集的流量落 Disney 策略组。
 

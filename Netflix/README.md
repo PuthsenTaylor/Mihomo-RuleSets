@@ -4,7 +4,7 @@
 
 命中本集的流量落 Netflix 策略组。
 
-引用三份即可整集分流：域名与 IP 两份按地址比对，进程集按应用进程比对。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
+引用三份即可整集分流。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
 ## 文件
 

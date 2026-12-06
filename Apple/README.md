@@ -2,7 +2,7 @@
 
 本集收录苹果全线服务，分三份文件：Apple_Domain 收 iCloud、App Store、Apple Music、Apple TV、Beats 等服务域名，Apple_Process 收苹果全线应用进程（安卓端苹果应用的包名、macOS 应用与服务进程、iCloud for Windows 进程），Apple_IP 收苹果全球 IP 地址段。
 
-命中本集的流量落 Apple 策略组。苹果子服务多为 apple.com、icloud.com 的子域，无法按子服务干净拆分，故不另设独立集，全部收在主本之内。
+命中本集的流量落 Apple 策略组。子服务多为 apple.com、icloud.com 的子域，不另设独立集。
 
 引用三份即可整集分流：域名与 IP 两份按地址比对，进程集按应用进程比对。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
@@ -11,7 +11,7 @@
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
 | [Apple_Domain.yaml](Apple_Domain.yaml) | 域名 | v2.5.12 | 884 |
-| [Apple_Process.yaml](Apple_Process.yaml) | 应用进程 | v1.0.0 | 19 |
+| [Apple_Process.yaml](Apple_Process.yaml) | 应用进程 | v1.0.1 | 19 |
 | [Apple_IP.yaml](Apple_IP.yaml) | IP | v2.5.1 | 11 |
 
 ## 接入（Mihomo rule-provider）
