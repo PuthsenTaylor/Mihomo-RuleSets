@@ -2,7 +2,7 @@
 
 本集收录国内厂商与国内服务的域名，以及国内厂商源 IP 地址段。命中本集的流量走直连。
 
-收录按国内厂商伞形全量展开，厂商旗下海外面随伞直连。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外，不入本集。
+收录按国内厂商伞形全量展开，厂商旗下海外面随伞直连。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外，不入本集。2026-12-06 起收录口径为「主流 + 点名」：只收国内主流厂商与各品类头部服务及点名条目，非主流长尾不再收录，其流量由 GEOSITE,cn / GEOIP,CN 兜底直连。
 
 主要覆盖（分组列举，均为代表性名称）：
 
@@ -11,8 +11,8 @@
 - **云与安全**：天翼云、UCloud、360、嘉立创等
 - **金融**：中国平安、中信、东方财富等，以及交易所与国内银行
 - **媒体与行业服务**：央视等国内媒体，以及证券、教育类服务
-- **游戏**：米哈游、鹰角网络、库洛游戏、心动、4399 等国内游戏厂商，以及国内游戏加速器
-- **出行与公共服务**：顺丰、圆通、中通、极兔等物流快递，中国国际航空、航旅纵横，各地地铁与交通卡，以及中国联通、中国移动、中国电信三家运营商
+- **游戏**：米哈游、鹰角网络、库洛游戏、心动、4399 等国内游戏厂商
+- **出行与公共服务**：顺丰、圆通、中通、极兔等物流快递，中国国际航空、航旅纵横，以及中国联通、中国移动、中国电信三家运营商
 
 引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部应用进程，按应用进程整体直连。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
@@ -20,9 +20,9 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.22 | 7,174 |
-| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.6 | 125 |
-| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.9 | 99 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 域名 | v2.6.23 | 3,022 |
+| [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 应用进程 | v1.0.7 | 125 |
+| [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | IP | v2.5.10 | 99 |
 
 ## 接入（Mihomo rule-provider）
 
