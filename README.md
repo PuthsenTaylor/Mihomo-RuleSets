@@ -60,7 +60,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按厂商伞形全量收录：全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。主要厂商有腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，及运营商、物流、家电、游戏、媒体、证券、教育等行业服务（完整分组见该集 README）。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外。交易所 5 家与银行 8 家维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
 - **AI 集范围**
-  AI 集只收没有总公司集的海外 AI 服务（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、Cursor、微软 Copilot、JetBrains AI 等）。有总公司集的归各自公司集：Gemini 入 Google 集、Grok 入 Twitter 集、Meta AI 入 Meta 集、GitHub Copilot 入 Github 集。非 AI 服务不寄放本集。
+  AI 集只收没有总公司集的海外 AI 服务（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、微软 Copilot、JetBrains AI 等）。有总公司集的归各自公司集：Gemini 入 Google 集、Grok 与 Grok Build（原 Cursor）入 Twitter 集、Meta AI 与 Manus 入 Meta 集、GitHub Copilot 入 Github 集。非 AI 服务不寄放本集。
 
 ## 进程规则怎么生效
 
@@ -76,7 +76,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份文件，共 19,278 条，按服务分为 14 个文件夹。
+全仓 52 份文件，共 19,269 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -88,15 +88,15 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | [Google](Google/) | Google_Domain v2.5.17、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程集） |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.1、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
-| [Disney](Disney/) | Disney_Domain v2.5.6、Disney_Process v1.0.0 | 218 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
+| [Disney](Disney/) | Disney_Domain v2.5.7、Disney_Process v1.0.0 | 209 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
 | [Emby](Emby/) | Emby_Domain v2.5.6、Emby_Process v1.0.2 | 19 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.5、TikTok_Process v1.0.1 | 272 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.4、Spotify_Process v1.0.2、Spotify_IP v2.5.1 | 42 | Spotify、Spotify for Creators（原 Anchor）等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与 Telegram 全球 IP 地址段 |
-| [Meta](Meta/) | Meta_Domain v2.5.7、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.1、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |
-| [Twitter](Twitter/) | Twitter_Domain v2.5.2、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 53 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
+| [Meta](Meta/) | Meta_Domain v2.5.8、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.2、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 795 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
 | [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及 GitHub Copilot、npm、Actions 制品存储等自家子服务），Copilot 另有独立集可单独分流或改指 AI 组，应用进程另有全量进程集（Copilot 无独立进程集） |
-| [AI](AI/) | AI_Domain v2.5.16、AI_Process v1.0.2、AI_IP v2.5.1 | 220 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方应用进程 |
+| [AI](AI/) | AI_Domain v2.5.17、AI_Process v1.0.3、AI_IP v2.5.1 | 210 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方应用进程 |
 | [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.21、Domestic-Direct_Process v1.0.4、Domestic-Direct_IP v2.5.9 | 7,341 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内厂商全量产品线，以及云服务、物流、家电、游戏、媒体、金融等国内行业服务（分组名单见该集 README） |
 
 ## 手动接入：rule-provider

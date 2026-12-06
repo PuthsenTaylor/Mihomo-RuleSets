@@ -1,5 +1,5 @@
-# 版本 v2.5.7 · 日期 2026-12-03 · 时间 13:08 · 共 557 条
-# 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名
+# 版本 v2.5.8 · 日期 2026-12-06 · 时间 12:15 · 共 561 条
+# 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI、Manus 等服务域名
 payload:
   - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com
   - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
@@ -439,6 +439,7 @@ payload:
   - DOMAIN-SUFFIX,intagram.com
   - DOMAIN-SUFFIX,internet.org
   - DOMAIN-SUFFIX,liverail.com
+  - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN-SUFFIX,mcrouter.net
   - DOMAIN-SUFFIX,mcrouter.org
   - DOMAIN-SUFFIX,metaaivm.com
@@ -491,6 +492,7 @@ payload:
   - DOMAIN-SUFFIX,intagrm.com
   - DOMAIN-SUFFIX,intgram.com
   - DOMAIN-SUFFIX,liverail.tv
+  - DOMAIN-SUFFIX,manus.space
   - DOMAIN-SUFFIX,pyrobot.org
   - DOMAIN-SUFFIX,reactjs.com
   - DOMAIN-SUFFIX,reactjs.org
@@ -539,6 +541,8 @@ payload:
   - DOMAIN-SUFFIX,flow.org
   - DOMAIN-SUFFIX,hhvm.com
   - DOMAIN-SUFFIX,igtv.com
+  - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,klik.me

@@ -12,7 +12,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.6 | 213 |
+| [Disney_Domain.yaml](Disney_Domain.yaml) | 域名 | v2.5.7 | 204 |
 | [Disney_Process.yaml](Disney_Process.yaml) | 应用进程 | v1.0.0 | 5 |
 
 ## 接入（Mihomo rule-provider）

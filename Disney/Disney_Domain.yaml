@@ -1,14 +1,6 @@
-# 版本 v2.5.6 · 日期 2026-12-06 · 时间 12:07 · 共 213 条
+# 版本 v2.5.7 · 日期 2026-12-06 · 时间 12:15 · 共 204 条
 # 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务
 payload:
-  - DOMAIN,hses.akamaized.net
-  - DOMAIN,hses1.akamaized.net
-  - DOMAIN,hses2.akamaized.net
-  - DOMAIN,hses3.akamaized.net
-  - DOMAIN,hses4.akamaized.net
-  - DOMAIN,hses5.akamaized.net
-  - DOMAIN,hses6.akamaized.net
-  - DOMAIN,hses7.akamaized.net
   - DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
   - DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
   - DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
@@ -42,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,disneymovieinsiders.com
   - DOMAIN-SUFFIX,disneypeoplesurveys.com
   - DOMAIN-SUFFIX,disneyprivacycenter.com
-  - DOMAIN-SUFFIX,hsprepack.akamaized.net
   - DOMAIN-SUFFIX,searchlightpictures.com
   - DOMAIN-SUFFIX,20thcenturystudios.com
   - DOMAIN-SUFFIX,adventuresbydisney.com

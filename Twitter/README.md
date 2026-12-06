@@ -1,6 +1,6 @@
 # Twitter
 
-本集收录 X 相关服务：Twitter_Domain 为全量主本（X / Twitter、t.co、xAI / Grok 等全部在内），Grok 另有一份独立集，另有 X 全球 IP 地址段。
+本集收录 X 相关服务：Twitter_Domain 为全量主本（X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全部在内），Grok 另有一份独立集，另有 X 全球 IP 地址段。
 
 只需要 X 整体分流的，引用 Twitter_Domain 与 Twitter_IP 即可；Grok 单独分流（或改指 AI 组）的，再加引 Grok_Domain 并排在 Twitter_Domain 之前。进程集同构：Twitter_Process 为全量主本，Grok 另有独立集。Grok 不设 IP 文件（「无此层」）：解析落共享 anycast 段、无专属宣告，其 IP 流量由 Twitter_IP 承载。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
@@ -8,7 +8,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.2 | 27 |
+| [Twitter_Domain.yaml](Twitter_Domain.yaml) | 域名 | v2.5.3 | 32 |
 | [Grok_Domain.yaml](Grok_Domain.yaml) | 域名 | v1.0.0 | 5 |
 | [Twitter_Process.yaml](Twitter_Process.yaml) | 应用进程 | v1.0.2 | 3 |
 | [Grok_Process.yaml](Grok_Process.yaml) | 应用进程 | v1.0.1 | 1 |
