@@ -14,7 +14,7 @@
 - **游戏**：米哈游、鹰角网络、库洛游戏、心动、4399 等国内游戏厂商，以及国内游戏加速器
 - **出行与公共服务**：顺丰、圆通、中通、极兔等物流快递，中国国际航空、航旅纵横，各地地铁与交通卡，以及中国联通、中国移动、中国电信三家运营商
 
-引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部 App 的应用进程，供开启了「查找应用进程」的客户端按 App 整体直连，未开启时不生效，域名与 IP 条目照常生效。
+引用 Domestic-Direct_Domain 与 Domestic-Direct_IP 两份即可整集分流；另有 Domestic-Direct_Process 一份，收录国内头部 App 的应用进程，按应用进程整体直连。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
 ## 文件
 
@@ -28,19 +28,19 @@
 
 ```yaml
 rule-providers:
-  Domestic-Direct_Domain:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Domain.yaml
-    path: ./ruleset/Domestic-Direct_Domain.yaml
-    interval: 86400
   Domestic-Direct_Process:
     type: http
     behavior: classical
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Process.yaml
     path: ./ruleset/Domestic-Direct_Process.yaml
+    interval: 86400
+  Domestic-Direct_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Domain.yaml
+    path: ./ruleset/Domestic-Direct_Domain.yaml
     interval: 86400
   Domestic-Direct_IP:
     type: http
@@ -51,6 +51,15 @@ rule-providers:
     interval: 86400
 ```
 
-引用时：域名集与 IP 集的规则行均不带 no-resolve：域名集靠域名本身比对，IP 集靠内核先解析域名再比对地址段；只有 GEOIP 与 IP-ASN 的规则行带 no-resolve。目标已是 IP 或已解析时照常命中。
+引用顺序（rules 示例，先命中先行，进程集排在域名集之前）：
+
+```yaml
+rules:
+  - RULE-SET,Domestic-Direct_Process,DIRECT
+  - RULE-SET,Domestic-Direct_Domain,DIRECT
+  - RULE-SET,Domestic-Direct_IP,DIRECT
+```
+
+引用时的 no-resolve 口径见根 README「手动接入」一节。
 
 返回 [仓库总目录](../README.md)。

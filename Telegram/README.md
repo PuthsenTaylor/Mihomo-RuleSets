@@ -4,7 +4,7 @@
 
 命中本集的流量落 Telegram 策略组。
 
-引用 Telegram_Domain、Telegram_Process 与 Telegram_IP 三份即可整集分流。应用进程集供开启了「查找应用进程」的客户端按 App 分流，未开启时不生效，域名与 IP 条目照常生效。
+引用 Telegram_Domain、Telegram_Process 与 Telegram_IP 三份即可整集分流。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
 
 ## 文件
 
@@ -18,19 +18,19 @@
 
 ```yaml
 rule-providers:
-  Telegram_Domain:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Domain.yaml
-    path: ./ruleset/Telegram_Domain.yaml
-    interval: 86400
   Telegram_Process:
     type: http
     behavior: classical
     format: yaml
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Process.yaml
     path: ./ruleset/Telegram_Process.yaml
+    interval: 86400
+  Telegram_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Domain.yaml
+    path: ./ruleset/Telegram_Domain.yaml
     interval: 86400
   Telegram_IP:
     type: http
@@ -41,6 +41,15 @@ rule-providers:
     interval: 86400
 ```
 
-引用时：域名集与 IP 集的规则行均不带 no-resolve：域名集靠域名本身比对，IP 集靠内核先解析域名再比对地址段；只有 GEOIP 与 IP-ASN 的规则行带 no-resolve。目标已是 IP 或已解析时照常命中。
+引用顺序（rules 示例，先命中先行，进程集排在域名集之前）：
+
+```yaml
+rules:
+  - RULE-SET,Telegram_Process,Telegram
+  - RULE-SET,Telegram_Domain,Telegram
+  - RULE-SET,Telegram_IP,Telegram
+```
+
+引用时的 no-resolve 口径见根 README「手动接入」一节。
 
 返回 [仓库总目录](../README.md)。

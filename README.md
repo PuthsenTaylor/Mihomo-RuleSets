@@ -60,6 +60,9 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 架构与口径
 
+- **主本与独立集**
+  厂商主本永远全量收录旗下全部服务，不因拆分而瘦身。
+  「独立集」（即从主本中另行摘出的提取集）是把某个子服务的条目单独成一份、可单独分流的集；主本仍全量保留，独立集与主本的条目重合属设计内，不是重复收录。
 - **ASN 不入集、由配置直达行承载**
   classical 规则集只要混入一条 IP-ASN 条目，整份集在内核运行时会加载为零，因此本仓库所有 IP 集均不收 IP-ASN。
   字节海外、Telegram、Meta 与腾讯的 ASN 覆盖，改由配套配置中的 IP-ASN 直达行按号精确承载；使用覆写脚本接入时，脚本会一并写入这些直达行。
@@ -73,26 +76,46 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
   有总公司集的 AI 服务归各自公司集：Google 的 AI 入 Google 集、Grok 入 Twitter 集、Meta AI 入 Meta 集。
   微软 Copilot 与 JetBrains AI 属 AI 服务本体，按本体留在 AI 集；GitHub Copilot 有总公司集、归 Github 集，不在 AI 集；非 AI 服务不以厂商从属寄放本集。
 
+## 进程规则怎么生效
+
+_Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-process-mode 决定要不要为一条连接查找它由哪个应用/程序发起：
+
+- **strict（默认，推荐）**：按需查找——只有规则走到进程规则时才查，平时不查、开销小，进程规则照常命中。保持默认即可，不需要特意去开什么开关。
+- **always**：始终查找——每条连接一进入就先查进程，命中最稳，但开销最大，只在 strict 下仍有个别进程规则漏命中时才用。
+- **off**：关闭查找——所有进程规则一律不命中，且不报错（静默失效），只适合路由器等完全不用进程规则的场景。
+
+图形客户端里叫法不一：strict 常显示为「智能 / 按需」、always 常显示为「总是 / 始终」，认准 always / strict / off 三个值即可。
+
+另：Mihomo 没有「刷新应用进程」这个动作——进程是每条连接建立时实时查找的，不存在一份名单要刷新；客户端里的「刷新应用列表」刷的是它自己的分应用名单，与本仓库的进程规则无关。
+
+本设置只影响 _Process 文件，_Domain 与 _IP 永远照常生效。Android 上进程名即应用包名，桌面端为程序进程名。
+
 ## 文件清单
 
-全仓 52 份文件，共 19,285 条，按服务分为 14 个文件夹。各集原则上按域名与 IP 拆分为 `_Domain` / `_IP` 双文件，只有域名文件的集见本段末尾说明；Google 文件夹另有 YouTube、Gemini、YouTube Music 三份自主体提取的独立域名集，以及 Google、YouTube、Gemini、YouTube Music 四份自主体提取的应用进程集（`_Process`，供开启「查找应用进程」的客户端按 App 分流）；Apple 文件夹另有 Apple_Process v1.0.0/19 一份（苹果全线应用进程）；Netflix 文件夹另有 Netflix_Process v1.0.0/3 一份（奈飞全线应用进程）；Disney 文件夹另有 Disney_Process v1.0.0/5 一份（迪士尼全线应用进程）；Emby 文件夹另有 Emby_Process v1.0.1/7 一份（Emby 官方应用与服务器、第三方客户端应用进程）；TikTok 文件夹另有 TikTok_Process v1.0.0/11 一份（TikTok 各区域本体与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 应用进程）；Spotify 文件夹另有 Spotify_Process v1.0.0/6 一份（Spotify 全线应用进程）；Telegram 文件夹另有 Telegram_Process v1.0.0/12 一份（Telegram 官方客户端与现行活跃第三方客户端应用进程）；Twitter 文件夹另有 Twitter_Process v1.0.0/3、Grok_Process v1.0.0/1 两份（X 本体、X-Lite 与 Grok 独立 App 应用进程，提取集与域名侧同模型）；Meta 文件夹另有 Meta_Process v1.0.0/12、Instagram_Process v1.0.0/4、WhatsApp_Process v1.0.0/2、Muse_Process v1.0.0/1 四份（Meta 全线应用进程，提取集与域名侧同模型）；Github 文件夹另有 Github_Process v1.0.0/3 一份（GitHub 移动 App 与 GitHub Desktop 应用进程）；AI 文件夹另有 AI_Process v1.0.0/14 一份（ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等无总公司集海外 AI 服务官方 App 应用进程）；Domestic-Direct 文件夹另有 Domestic-Direct_Process v1.0.2/70 一份（国内头部 App 与交易所客户端应用进程）；YouTube、Gemini、YouTube Music 三个子服务不单设 IP 集，其 IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN 宣告、不可按服务拆分，IP 层经审计定性为「无此层」）、Meta 文件夹另有 Instagram、WhatsApp、Muse 三份、Twitter 文件夹另有 Grok 一份、Github 文件夹另有 Copilot 一份（均供单独分流；各家主本仍为包含全部服务的全量）；Grok 不单设 IP 集（其实测解析落点为 Cloudflare 共享 anycast 地址段、无 xAI 专属可拆分宣告，IP 层经审计定性为「无此层」，由全家共用的 Twitter_IP 承载）；Github 不单设 IP 集（Github 的 IP 段与云厂商共享，按既定口径不建 IP 集）；Copilot 不单设进程集（其独立形态 Copilot CLI 的进程名与微软 Copilot 的 Windows 应用进程同名、靠进程名无法区分，桌面 App 进程名无官方逐字证据，其余形态均由宿主 App 进程承载，进程层经审计定性为「无此层」）；Emby 不单设 IP 集（服务器由使用者自选、自建，无官方地址段，IP 层经审计定性为「无此层」）；Disney 不单设 IP 集（投递走共享 CDN、无迪士尼专属宣告段，IP 层经审计定性为「无此层」），TikTok 不单设 IP 集、其 IP 侧覆盖由 ASN 直达行承载（见上文「架构与口径」）。
+全仓 52 份文件，共 19,285 条，按服务分为 14 个文件夹。
 
-点进文件夹可看该组的文件、版本、条数与接入示例。
+每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
+
+哪一类经审计不存在，就不建该类文件：例如子服务共用全家 IP 宣告、无法按服务拆分时，不单设子服务的 IP 文件；局域网集按目的地定义、与发起应用无关，不设进程文件。各集缺哪一层、为什么缺，写在该集自己的 README 里，不在这里逐份重复。
+
+主本与独立集并存：主本全量收录，独立集供子服务单独分流（见上文「架构与口径」）。
+
+各集的文件、版本与条数见下表；点进文件夹可看该集的文件、版本、条数与接入示例。
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.15、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.0、Google_IP v2.5.4、Google_Process v1.0.1、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立提取集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程提取集） |
+| [Google](Google/) | Google_Domain v2.5.15、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.0、Google_IP v2.5.4、Google_Process v1.0.1、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程集） |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.0、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.5、Disney_Process v1.0.0 | 225 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
 | [Emby](Emby/) | Emby_Domain v2.5.5、Emby_Process v1.0.1 | 19 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
 | [TikTok](TikTok/) | TikTok_Domain v2.5.5、TikTok_Process v1.0.0 | 272 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.3、Spotify_Process v1.0.0、Spotify_IP v2.5.1 | 42 | Spotify、Anchor 等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
-| [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、TON 等服务与 Telegram 全球 IP 地址段 |
-| [Meta](Meta/) | Meta_Domain v2.5.7、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.0、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立提取集可单独分流，以及 Meta 全球 IP 地址段 |
-| [Twitter](Twitter/) | Twitter_Domain v2.5.2、Grok_Domain v1.0.0、Twitter_Process v1.0.0、Grok_Process v1.0.0、Twitter_IP v2.5.4 | 53 | X / Twitter 全量主本，Grok（xAI）另有独立提取集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
-| [Github](Github/) | Github_Domain v1.0.1、Copilot_Domain v1.0.0、Github_Process v1.0.0 | 88 | GitHub 全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及 GitHub Copilot、npm、Actions 制品存储等自家子服务），Copilot 另有独立提取集可单独分流或改指 AI 组，应用进程另有全量进程集（Copilot 无独立进程集） |
+| [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与 Telegram 全球 IP 地址段 |
+| [Meta](Meta/) | Meta_Domain v2.5.7、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.0、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.2、Grok_Domain v1.0.0、Twitter_Process v1.0.0、Grok_Process v1.0.0、Twitter_IP v2.5.4 | 53 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
+| [Github](Github/) | Github_Domain v1.0.1、Copilot_Domain v1.0.0、Github_Process v1.0.0 | 88 | GitHub 全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及 GitHub Copilot、npm、Actions 制品存储等自家子服务），Copilot 另有独立集可单独分流或改指 AI 组，应用进程另有全量进程集（Copilot 无独立进程集） |
 | [AI](AI/) | AI_Domain v2.5.16、AI_Process v1.0.0、AI_IP v2.5.1 | 220 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方 App 应用进程 |
 | [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.20、Domestic-Direct_Process v1.0.2、Domestic-Direct_IP v2.5.8 | 7,341 | 伞形国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内厂商全量产品线，以及云服务、物流、家电、游戏、媒体、金融等国内行业服务（分组名单见该集 README） |
 
@@ -102,6 +125,13 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ```yaml
 rule-providers:
+  Google_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml"
+    path: ./ruleset/Google_Process.yaml
+    interval: 86400
   Google_Domain:
     type: http
     behavior: classical
@@ -109,11 +139,19 @@ rule-providers:
     url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml"
     path: ./ruleset/Google_Domain.yaml
     interval: 86400
+  Google_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml"
+    path: ./ruleset/Google_IP.yaml
+    interval: 86400
 
 rules:
+  - RULE-SET,Google_Process,Google
   - RULE-SET,Google_Domain,Google
   - RULE-SET,Google_IP,Google
-# 使用代理软件自身数据库兜底
+# 使用 Mihomo 客户端内置的 GeoSite / GeoIP 数据库兜底
   - GEOSITE,google,Google
   - GEOIP,google,Google,no-resolve
 ```
