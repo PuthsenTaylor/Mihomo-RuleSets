@@ -58,7 +58,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
 - **国内直连伞形制**
-  国内直连集（Domestic-Direct）按厂商伞形全量收录：全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。主要厂商有腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，及运营商、物流、家电、游戏、媒体、证券、教育等行业服务（完整分组见该集 README）。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外。交易所 5 家与银行 8 家维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
+  国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。主要厂商有腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，及运营商、物流、家电、游戏、媒体、证券、教育等行业头部服务（完整分组见该集 README）。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
 - **AI 集范围**
   AI 集只收没有总公司集的海外 AI 服务（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、微软 Copilot、JetBrains AI 等）。有总公司集的归各自公司集：Gemini 入 Google 集、Grok 与 Grok Build（原 Cursor）入 Twitter 集、Meta AI 入 Meta 集、GitHub Copilot 入 Github 集。非 AI 服务不寄放本集。
 
