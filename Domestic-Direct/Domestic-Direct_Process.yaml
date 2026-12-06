@@ -1,9 +1,11 @@
-# 版本 v1.0.7 · 日期 2026-12-06 · 时间 14:01 · 共 125 条
+# 版本 v1.0.8 · 日期 2026-12-06 · 时间 15:25 · 共 144 条
 # 内容：国内头部应用进程（腾讯、阿里、京东、百度、字节跳动国内、美团、网易、快手等厂商及银行、运营商、交易所客户端），按应用进程整体直连
 payload:
   - PROCESS-NAME,air.tv.douyu.android
   - PROCESS-NAME,Binance.exe
   - PROCESS-NAME,cmb.pb
+  - PROCESS-NAME,cn.com.chsi.chsiapp
+  - PROCESS-NAME,cn.com.cmbc.newmbank
   - PROCESS-NAME,cn.gov.tax.its
   - PROCESS-NAME,cn.soulapp.android
   - PROCESS-NAME,cn.wps.moffice_eng
@@ -23,6 +25,7 @@ payload:
   - PROCESS-NAME,com.baidu.searchbox.lite
   - PROCESS-NAME,com.baidu.tieba
   - PROCESS-NAME,com.bankcomm.Bankcomm
+  - PROCESS-NAME,com.bankcomm.maidanba
   - PROCESS-NAME,com.binance.dev
   - PROCESS-NAME,com.binance.us
   - PROCESS-NAME,com.boohee.one
@@ -32,13 +35,17 @@ payload:
   - PROCESS-NAME,com.chinamworld.bocmbci
   - PROCESS-NAME,com.chinamworld.main
   - PROCESS-NAME,com.cmcc.cmvideo
+  - PROCESS-NAME,com.coolapk.market
   - PROCESS-NAME,com.ct.client
   - PROCESS-NAME,com.cubic.autohome
   - PROCESS-NAME,com.dangdang.buy2
   - PROCESS-NAME,com.deepseek.chat
   - PROCESS-NAME,com.dianping.v1
   - PROCESS-NAME,com.douban.frodo
+  - PROCESS-NAME,com.douyu.rush
+  - PROCESS-NAME,com.dp.android.elong
   - PROCESS-NAME,com.dragon.read
+  - PROCESS-NAME,com.duowan.kiwi
   - PROCESS-NAME,com.eg.android.AlipayGphone
   - PROCESS-NAME,com.gateio.gateio
   - PROCESS-NAME,com.gotokeep.keep
@@ -54,6 +61,7 @@ payload:
   - PROCESS-NAME,com.larus.nova
   - PROCESS-NAME,com.lemon.lv
   - PROCESS-NAME,com.lianjia.beike
+  - PROCESS-NAME,com.meitu.meiyancamera
   - PROCESS-NAME,com.MobileTicket
   - PROCESS-NAME,com.moji.mjweather
   - PROCESS-NAME,com.moonshot.kimichat
@@ -63,6 +71,7 @@ payload:
   - PROCESS-NAME,com.netease.yanxuan
   - PROCESS-NAME,com.okex.android
   - PROCESS-NAME,com.okinc.okex.gp
+  - PROCESS-NAME,com.p1.mobile.putong
   - PROCESS-NAME,com.qidian.QDReader
   - PROCESS-NAME,com.qiyi.video
   - PROCESS-NAME,com.qq.reader
@@ -70,13 +79,16 @@ payload:
   - PROCESS-NAME,com.Qunar
   - PROCESS-NAME,com.sankuai.meituan
   - PROCESS-NAME,com.sankuai.meituan.takeoutnew
+  - PROCESS-NAME,com.sankuai.youxuan
   - PROCESS-NAME,com.sdu.didi.psnger
+  - PROCESS-NAME,com.sf.activity
   - PROCESS-NAME,com.shizhuang.duapp
   - PROCESS-NAME,com.shuqi.controller
   - PROCESS-NAME,com.sina.weibo
   - PROCESS-NAME,com.sinovatech.unicom.ui
   - PROCESS-NAME,com.smile.gifmaker
   - PROCESS-NAME,com.smzdm.client.android
+  - PROCESS-NAME,com.sohu.newsclient
   - PROCESS-NAME,com.ss.android.article.lite
   - PROCESS-NAME,com.ss.android.article.news
   - PROCESS-NAME,com.ss.android.article.video
@@ -85,10 +97,13 @@ payload:
   - PROCESS-NAME,com.ss.android.ugc.aweme
   - PROCESS-NAME,com.ss.android.ugc.aweme.lite
   - PROCESS-NAME,com.ss.android.ugc.live
+  - PROCESS-NAME,com.suning.mobile.ebuy
   - PROCESS-NAME,com.taobao.idlefish
+  - PROCESS-NAME,com.taobao.live
   - PROCESS-NAME,com.taobao.qianniu
   - PROCESS-NAME,com.taobao.taobao
   - PROCESS-NAME,com.taobao.trip
+  - PROCESS-NAME,com.taou.maimai
   - PROCESS-NAME,com.tencent.androidqqmail
   - PROCESS-NAME,com.tencent.gamehelper.pg
   - PROCESS-NAME,com.tencent.gamehelper.smoba
@@ -109,6 +124,7 @@ payload:
   - PROCESS-NAME,com.tmall.wireless
   - PROCESS-NAME,com.tmri.app.main
   - PROCESS-NAME,com.tongcheng.android
+  - PROCESS-NAME,com.tuniu.app.ui
   - PROCESS-NAME,com.UCMobile
   - PROCESS-NAME,com.umetrip.android.msky.app
   - PROCESS-NAME,com.unionpay
@@ -117,7 +133,10 @@ payload:
   - PROCESS-NAME,com.xiachufang
   - PROCESS-NAME,com.ximalaya.ting.android
   - PROCESS-NAME,com.xingin.xhs
+  - PROCESS-NAME,com.xt.retouch
+  - PROCESS-NAME,com.xunlei.downloadprovider
   - PROCESS-NAME,com.xunmeng.pinduoduo
+  - PROCESS-NAME,com.yaya.zone
   - PROCESS-NAME,com.yitong.mbank.psbc
   - PROCESS-NAME,com.youdao.dict
   - PROCESS-NAME,com.youku.phone

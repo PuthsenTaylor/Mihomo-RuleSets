@@ -76,7 +76,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份文件，共 15,174 条，按服务分为 14 个文件夹。
+全仓 52 份文件，共 15,196 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -97,7 +97,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
 | [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及 GitHub Copilot、npm、Actions 制品存储等自家子服务），Copilot 另有独立集可单独分流或改指 AI 组，应用进程另有全量进程集（Copilot 无独立进程集） |
 | [AI](AI/) | AI_Domain v2.5.18、AI_Process v1.0.4、AI_IP v2.5.1 | 215 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.23、Domestic-Direct_Process v1.0.7、Domestic-Direct_IP v2.5.10 | 3,246 | 主流国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内主流厂商全量产品线，以及物流、家电、游戏、媒体、金融等国内行业头部服务（分组名单见该集 README） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.24、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,268 | 主流国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内主流厂商全量产品线，以及物流、家电、游戏、媒体、金融等国内行业头部服务（分组名单见该集 README） |
 
 ## 手动接入：rule-provider
 
