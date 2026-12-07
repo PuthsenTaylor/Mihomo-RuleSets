@@ -1,4 +1,4 @@
-# 版本 v2.5.7 · 日期 2026-12-06 · 时间 12:15 · 共 204 条
+# 版本 v2.5.8 · 日期 2026-12-07 · 时间 09:14 · 共 210 条
 # 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务
 payload:
   - DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
@@ -125,6 +125,7 @@ payload:
   - DOMAIN-SUFFIX,huluitaly.com
   - DOMAIN-SUFFIX,huluspain.com
   - DOMAIN-SUFFIX,lucasfilm.com
+  - DOMAIN-SUFFIX,ilm.com
   - DOMAIN-SUFFIX,watchespn.com
   - DOMAIN-SUFFIX,callhulu.com
   - DOMAIN-SUFFIX,disney.co.il
@@ -144,6 +145,7 @@ payload:
   - DOMAIN-SUFFIX,huluplus.com
   - DOMAIN-SUFFIX,huluteam.com
   - DOMAIN-SUFFIX,natgeotv.com
+  - DOMAIN-SUFFIX,skywalkersound.com
   - DOMAIN-SUFFIX,starwars.com
   - DOMAIN-SUFFIX,abcnews.com
   - DOMAIN-SUFFIX,bamgrid.com
@@ -198,6 +200,10 @@ payload:
   - DOMAIN-SUFFIX,pixar.com
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,espn.net
+  - DOMAIN-SUFFIX,espn.com.au
+  - DOMAIN-SUFFIX,espn.com.br
+  - DOMAIN-SUFFIX,espn.com.mx
+  - DOMAIN-SUFFIX,espn.in
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,ngeo.com
   - DOMAIN-SUFFIX,abc.com

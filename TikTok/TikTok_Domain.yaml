@@ -1,4 +1,4 @@
-# 版本 v2.5.6 · 日期 2026-12-07 · 时间 08:58 · 共 263 条
+# 版本 v2.5.7 · 日期 2026-12-07 · 时间 09:14 · 共 265 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施
 payload:
   - DOMAIN,i18n-pglstatp.com
@@ -230,6 +230,8 @@ payload:
   - DOMAIN-SUFFIX,larkvc.com
   - DOMAIN-SUFFIX,muscdn.com
   - DOMAIN-SUFFIX,musical.ly
+  - DOMAIN-SUFFIX,pangle-ads.com
+  - DOMAIN-SUFFIX,pangle.io
   - DOMAIN-SUFFIX,picovr.com
   - DOMAIN-SUFFIX,picoxr.com
   - DOMAIN-SUFFIX,snssdk.com

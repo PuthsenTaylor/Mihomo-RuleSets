@@ -1,4 +1,4 @@
-# 版本 v2.5.12 · 日期 2026-12-05 · 时间 12:02 · 共 884 条
+# 版本 v2.5.13 · 日期 2026-12-07 · 时间 09:14 · 共 885 条
 # 内容：iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务
 payload:
   - DOMAIN,apple-events.akamaized.net
@@ -622,6 +622,7 @@ payload:
   - DOMAIN-SUFFIX,buyaple.com
   - DOMAIN-SUFFIX,carekit.org
   - DOMAIN-SUFFIX,catalina.hk
+  - DOMAIN-SUFFIX,claris.com
   - DOMAIN-SUFFIX,drebyby.com
   - DOMAIN-SUFFIX,firewire.cl
   - DOMAIN-SUFFIX,firewire.eu

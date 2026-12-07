@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [LAN_Domain.yaml](LAN_Domain.yaml) | 144 | 本地域名、路由器管理域名与反查域名 |
+| [LAN_Domain.yaml](LAN_Domain.yaml) | 153 | 本地域名、路由器管理域名与反查域名 |
 | [LAN_IP.yaml](LAN_IP.yaml) | 29 | 私有、保留、环回、链路本地等 IP 地址段 |
 
 ## 无此层

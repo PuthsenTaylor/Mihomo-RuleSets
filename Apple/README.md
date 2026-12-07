@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Apple_Domain.yaml](Apple_Domain.yaml) | 884 | 苹果全线服务域名 |
+| [Apple_Domain.yaml](Apple_Domain.yaml) | 885 | 苹果全线服务域名 |
 | [Apple_Process.yaml](Apple_Process.yaml) | 19 | 苹果全线应用进程 |
 | [Apple_IP.yaml](Apple_IP.yaml) | 11 | 苹果全球 IP 地址段 |
 

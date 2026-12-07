@@ -1,12 +1,12 @@
 # Spotify
 
-全仓最小的一本：三层加起来 42 条，域名管本体、进程管客户端、IP 只钉了四个单点地址。
+全仓最小的一本：三层加起来 43 条，域名管本体、进程管客户端、IP 只钉了四个单点地址。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 32 | Spotify 相关服务域名 |
+| [Spotify_Domain.yaml](Spotify_Domain.yaml) | 33 | Spotify 相关服务域名 |
 | [Spotify_Process.yaml](Spotify_Process.yaml) | 6 | Spotify 全线应用进程 |
 | [Spotify_IP.yaml](Spotify_IP.yaml) | 4 | Spotify 全球 IP 地址段 |
 

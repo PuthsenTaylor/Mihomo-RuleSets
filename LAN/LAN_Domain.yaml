@@ -1,4 +1,4 @@
-# 版本 v2.5.5 · 日期 2026-12-05 · 时间 03:51 · 共 144 条
+# 版本 v2.5.6 · 日期 2026-12-07 · 时间 09:14 · 共 153 条
 # 内容：局域网本地域名、路由器管理域名、本地服务发现域名、反向解析域名等
 payload:
   - DOMAIN,aterm.me
@@ -7,9 +7,11 @@ payload:
   - DOMAIN,local.adguard.org
   - DOMAIN,localhost.weixin.qq.com
   - DOMAIN,localhost.work.weixin.qq.com
+  - DOMAIN,my.keenetic.net
   - DOMAIN,oasisauth.h3c.com
   - DOMAIN,repeater.asus.com
   - DOMAIN,router.asus.com
+  - DOMAIN,router.synology.com
   - DOMAIN,setmeup.arubanetworks.com
   - DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
   - DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
@@ -109,6 +111,8 @@ payload:
   - DOMAIN-SUFFIX,10.in-addr.arpa
   - DOMAIN-SUFFIX,routerlogin.com
   - DOMAIN-SUFFIX,routerlogin.net
+  - DOMAIN-SUFFIX,orbilogin.com
+  - DOMAIN-SUFFIX,orbilogin.net
   - DOMAIN-SUFFIX,tplinkmodem.net
   - DOMAIN-SUFFIX,8.e.f.ip6.arpa
   - DOMAIN-SUFFIX,9.e.f.ip6.arpa
@@ -130,6 +134,11 @@ payload:
   - DOMAIN-SUFFIX,phicomm.me
   - DOMAIN-SUFFIX,router.ctc
   - DOMAIN-SUFFIX,tplogin.cn
+  - DOMAIN-SUFFIX,fritz.box
+  - DOMAIN-SUFFIX,melogin.cn
+  - DOMAIN-SUFFIX,mwlogin.net
+  - DOMAIN-SUFFIX,myfritz.net
+  - DOMAIN-SUFFIX,tplinkdeco.net
   - DOMAIN-SUFFIX,home.arpa
   - DOMAIN-SUFFIX,localhost
   - DOMAIN-SUFFIX,my.router

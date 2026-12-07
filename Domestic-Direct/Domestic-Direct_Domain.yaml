@@ -1,4 +1,4 @@
-# 版本 v2.6.24 · 日期 2026-12-06 · 时间 15:25 · 共 3025 条
+# 版本 v2.6.25 · 日期 2026-12-07 · 时间 09:14 · 共 3026 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务域名（伞形全量直连，独立海外品牌除外）
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -842,6 +842,7 @@ payload:
   - DOMAIN-SUFFIX,gaapqcloud.com
   - DOMAIN-SUFFIX,gcloudsvcs.com
   - DOMAIN-SUFFIX,hailuoai.video
+  - DOMAIN-SUFFIX,hellobike.com
   - DOMAIN-SUFFIX,heytapcloud.cn
   - DOMAIN-SUFFIX,heytapmobi.com
   - DOMAIN-SUFFIX,hihonorcdn.com

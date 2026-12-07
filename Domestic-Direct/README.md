@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 3,025 | 国内厂商与服务域名 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 3,026 | 国内厂商与服务域名 |
 | [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 144 | 国内头部应用进程 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | 99 | 国内厂商源 IP 地址段 |
 

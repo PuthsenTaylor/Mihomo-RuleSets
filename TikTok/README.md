@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 263 | 字节海外服务域名及全球共用基础设施 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 265 | 字节海外服务域名及全球共用基础设施 |
 | [TikTok_Process.yaml](TikTok_Process.yaml) | 11 | TikTok 系海外应用进程 |
 
 ## 无此层

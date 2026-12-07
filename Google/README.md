@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Google_Domain.yaml](Google_Domain.yaml) | 863 | 谷歌全线服务域名（全量主本） |
+| [Google_Domain.yaml](Google_Domain.yaml) | 867 | 谷歌全线服务域名（全量主本） |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 175 | YouTube 独立集域名 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 51 | Gemini 独立集域名 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 1 | YouTube Music 独立集域名 |
