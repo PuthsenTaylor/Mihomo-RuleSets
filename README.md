@@ -18,7 +18,7 @@
 
 - **按公司归属分流**：谷歌走谷歌、苹果走苹果，有总公司归属的服务只进总公司集，不按地理名单混编。
 - **国外全代理、国内全直连**：海外服务第一命中落自家代理策略组；国内服务一律直连，在服务商眼中始终是国内 IP，风控画像连贯。国内厂商旗下海外面随伞直连（直连不通属正常结果）；TikTok、Temu、AliExpress 等独立海外品牌归代理侧、不入直连集。
-- **宁可漏、不可误杀**：多租户共用平台的整段域名不入集，宁可让个别域名走兜底，也不劫持无关流量。
+- **宁可漏、不可误杀**：多租户共用平台的整段域名不入集，宁可让个别域名走兜底，也不劫持无关流量。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。
 - **零自建**：每条规则均有公开作者出处；拿不准归属的不入集。极少数无出处但经实证确认的，按点名破例登记保留。
 - **字节跳动三分离**：海外字节（TikTok、CapCut、Lark 海外版、BytePlus 等）与全球共用基础设施归 TikTok 集走代理；国内字节（抖音、头条、飞书、火山引擎等）归国内直连集，两边不混。
 
@@ -76,7 +76,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份文件，共 15,196 条，按服务分为 14 个文件夹。
+全仓 52 份规则文件，共 15,196 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -102,6 +102,8 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 ## 手动接入：rule-provider
 
 也可以在 Mihomo 配置中以 rule-provider 逐个引入，按需选用，不必全套照搬：
+
+手动引用多集时，建议按三件套的规则顺序引用，先命中者为准。
 
 ```yaml
 rule-providers:
@@ -169,7 +171,19 @@ rules:
 
 ## 许可与版权
 
-- 规则数据的版权归各原始作者所有，使用与再分发须遵守各来源项目自己的许可协议（见「数据来源与致谢」）。
+- 规则数据的版权归各原始作者所有，使用与再分发须遵守各来源项目自己的许可协议（见「数据来源与致谢」）。各来源的许可逐家列明如下（2026-12-07 按各项目仓库现行许可文件核对）：
+
+| 来源 | 许可 | 许可文本 |
+| --- | --- | --- |
+| v2fly/domain-list-community | MIT License | [LICENSE](https://github.com/v2fly/domain-list-community/blob/HEAD/LICENSE) |
+| MetaCubeX/meta-rules-dat | GNU GPL v3 | [LICENSE](https://github.com/MetaCubeX/meta-rules-dat/blob/HEAD/LICENSE) |
+| ddranic/ios-proxy-rules | MIT License | [LICENSE](https://github.com/ddranic/ios-proxy-rules/blob/HEAD/LICENSE) |
+| ACL4SSR/ACL4SSR | CC BY-SA 4.0 | [LICENCE](https://github.com/ACL4SSR/ACL4SSR/blob/HEAD/LICENCE) |
+| DustinWin/ruleset_geodata | GNU GPL v3 | [LICENSE](https://github.com/DustinWin/ruleset_geodata/blob/HEAD/LICENSE) |
+| Loyalsoldier/geoip | CC BY-SA 4.0 | [LICENSE](https://github.com/Loyalsoldier/geoip/blob/HEAD/LICENSE) |
+| Aethersailor/Custom_OpenClash_Rules | CC BY-SA 4.0 | [LICENCE](https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/HEAD/LICENCE) |
+| MagicRule（magical404） | MIT License | [LICENSE](https://github.com/magical404/MagicRule/blob/HEAD/LICENSE) |
+
 - 本仓库的整理、审计与编排部分以 CC BY-SA 4.0 发布，全文见根目录 LICENSE；转载或再分发请注明出处，改编须以相同许可共享。
 
 ## 反馈方式
