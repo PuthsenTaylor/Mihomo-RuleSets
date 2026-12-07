@@ -1,6 +1,6 @@
 # Apple
 
-苹果全线服务集，命中落 Apple 组。
+苹果全家桶一本收齐：iCloud、App Store、Music、TV 与 Beats 的流量都落到 Apple 组。
 
 ## 文件
 
@@ -42,11 +42,11 @@ rules:
   - RULE-SET,Apple_IP,Apple
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+给本集 IP 文件配 no-resolve 与否，答案写在根 README「手动接入」的口径段里。
 
 ## 注意
 
-- 子服务多为 apple.com、icloud.com 的子域，不另设独立集。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- IP 名单里躺着 17.0.0.0/8——那是苹果登记在自己名下的整段地址，所以整段收录、不逐段拆。
+- 进程名单一份同时管三端：Android 包名、macOS 与 Windows 进程名并排收，开启方式见根 README「进程规则怎么生效」，且 find-process-mode 不能是 off。
 
-返回 [仓库总目录](../README.md)。
+从苹果这本返回，去 [仓库总目录](../README.md) 看其余分类。

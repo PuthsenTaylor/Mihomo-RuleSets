@@ -1,6 +1,6 @@
 # Disney
 
-迪士尼家族服务集，命中落 Disney 组。
+迪士尼家族的流媒体与频道资产打包一本：Disney+、Hulu、ESPN、ABC 们的流量归 Disney 组。
 
 ## 文件
 
@@ -11,7 +11,7 @@
 
 ## 无此层
 
-不设 IP 集：投递走共享 CDN、无专属宣告段。
+这一集缺 IP 层：家族投递大量借共享 CDN 完成、拿不出自有宣告段，硬凑地址段只会误伤邻居。
 
 ## 引用示例
 
@@ -37,10 +37,11 @@ rules:
   - RULE-SET,Disney_Domain,Disney
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Disney 两份文件引用时 no-resolve 怎么处理，根 README「手动接入」已经定好口径。
 
 ## 注意
 
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 家族里没有谁值得单拆独立集，204 条域名平铺一本就是这本的用法。
+- 想让那 5 条进程条目干活，去根 README「进程规则怎么生效」确认前置条件，别让 find-process-mode 停在 off。
 
-返回 [仓库总目录](../README.md)。
+迪士尼看完打道回府：[仓库总目录](../README.md)。

@@ -1,6 +1,6 @@
 # AI
 
-没有总公司集的海外 AI 服务全量集，命中落 AI 组。
+收拢没有母公司规则集可归的独立 AI 服务：ChatGPT、Claude、Perplexity 们在这里集合，命中统一送 AI 组。
 
 ## 文件
 
@@ -42,11 +42,11 @@ rules:
   - RULE-SET,AI_IP,AI
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+本集三个文件要不要带 no-resolve，照根 README「手动接入」里那段专门口径办。
 
 ## 注意
 
-- 有总公司集的 AI 服务归各自公司集（Gemini 归 Google、Grok 归 Twitter、Copilot 归 Github、Meta AI 归 Meta），不入本集。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 凡是能归回母公司的 AI 产品都不进这本：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Meta AI 在 Meta 集。
+- 这本的进程名单想生效，先去根 README 看「进程规则怎么生效」那节，并确认 find-process-mode 没被关成 off。
 
-返回 [仓库总目录](../README.md)。
+AI 这本看完，回 [仓库总目录](../README.md) 挑下一集。

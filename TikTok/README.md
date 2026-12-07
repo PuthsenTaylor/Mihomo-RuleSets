@@ -1,6 +1,6 @@
 # TikTok
 
-字节跳动海外服务集，命中落 TikTok 组；国内字节归 DD 集，两边不混。
+全仓防漏等级最高的一本：TikTok 系列宁可整段全抓，也不许有一条漏去直连。
 
 ## 文件
 
@@ -11,7 +11,7 @@
 
 ## 无此层
 
-不设 IP 集：IP 覆盖由配套配置的 ASN 直达行与 GEOIP 兜底承担。
+IP 层不在这本里建：它的海外流量靠配套配置的 ASN 直达行与 GEOIP 在后面接应。
 
 ## 引用示例
 
@@ -37,11 +37,11 @@ rules:
   - RULE-SET,TikTok_Domain,TikTok
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+TikTok 两份文件引用时 no-resolve 如何处理，根 README「手动接入」已有定论。
 
 ## 注意
 
-- 进程集末尾有一条 AND 复合规则：仅 TikTok 本体进程访问 pstatp.com 时命中。
-- 进程条目一律全包名、无通配；生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 与 DD 共用的根域两边都写：这本先用区域限定与精确条目挑走海外份，剩下的国内份才轮到 DD 的整段接住，顺序就是分工本身。
+- 进程名单收尾藏着一条 AND 复合规则，只认 TikTok 本体进程访问 pstatp.com 这一种组合；进程集的生效条件见根 README「进程规则怎么生效」，find-process-mode 切勿设成 off。
 
-返回 [仓库总目录](../README.md)。
+TikTok 这本责任最重，看完回 [仓库总目录](../README.md)。

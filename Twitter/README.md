@@ -1,6 +1,6 @@
 # Twitter
 
-X 全量主本与 Grok 独立集，命中落 Twitter 组，Grok 可单独分流。
+X 的全量主本带着一本 Grok 提取集：社交本体走 Twitter 组，xAI 的那份可以单拎出去。
 
 ## 文件
 
@@ -14,7 +14,7 @@ X 全量主本与 Grok 独立集，命中落 Twitter 组，Grok 可单独分流�
 
 ## 无此层
 
-Grok 不设 IP 集：无专属宣告，其 IP 流量由 Twitter_IP 承载。
+Grok 缺 IP 层：它没有自家宣告段，它的地址流量暂时寄在 Twitter_IP 名下。
 
 ## 引用示例
 
@@ -64,11 +64,11 @@ rules:
   - RULE-SET,Twitter_IP,Twitter
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Twitter 与 Grok 各文件的 no-resolve 细节，根 README「手动接入」口径段有统一说法。
 
 ## 注意
 
-- Grok 独立集可自行改指 AI 组。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- Grok 是按用户点名单独立成集的，想把它送去 AI 组，改它那行规则的落点便是。
+- 进程名单只有寥寥几条，它们的生效办法在根 README「进程规则怎么生效」，find-process-mode 记得不要拨到 off。
 
-返回 [仓库总目录](../README.md)。
+X 这本合上，去 [仓库总目录](../README.md) 找下一本。

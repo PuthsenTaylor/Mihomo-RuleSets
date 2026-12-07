@@ -1,6 +1,6 @@
 # Meta
 
-Meta 全量主本与 Instagram、WhatsApp、Muse 独立集，命中落 Meta 组，独立集可单独分流。
+Meta 的全家账一本记清：主本装下 Facebook 系全部服务，Instagram、WhatsApp 与 Meta AI 的 Muse 各有一本提取集陪跑。
 
 ## 文件
 
@@ -18,7 +18,7 @@ Meta 全量主本与 Instagram、WhatsApp、Muse 独立集，命中落 Meta 组�
 
 ## 无此层
 
-子服务不设 IP 集：共用全家 IP 宣告，由 Meta_IP 承载。
+三家提取集都不单设 IP 文件：全家共用同一批 IP 宣告，123 条 Meta_IP 就是四家共同的地址名单。
 
 ## 引用示例
 
@@ -100,11 +100,11 @@ rules:
   - RULE-SET,Meta_IP,Meta
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Meta 五份加提取集各文件的 no-resolve 规则，根 README「手动接入」那段口径一并管了。
 
 ## 注意
 
-- Muse 独立集可自行改指 AI 组；独立集单独分流时引用顺序已按先命中排好。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- fbcdn 这类全家共用的基础设施只待在主本里，哪个提取集都不重复装它。
+- Muse 想转投 AI 组的人，把它那行规则落点改过去即可；进程集的点火条件在根 README「进程规则怎么生效」，find-process-mode 避开 off。
 
-返回 [仓库总目录](../README.md)。
+Meta 这本翻完，[仓库总目录](../README.md) 里挑下一本。

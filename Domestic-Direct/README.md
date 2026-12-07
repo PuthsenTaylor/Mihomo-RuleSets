@@ -1,6 +1,6 @@
 # Domestic-Direct
 
-国内主流厂商与行业头部服务集，命中走直连。
+全仓体量第二大的直连集：国内点名服务与各行业主流厂商在同一把伞下整厂直连，海外独立品牌不跟这把伞。
 
 ## 文件
 
@@ -42,11 +42,11 @@ rules:
   - RULE-SET,Domestic-Direct_IP,DIRECT
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+DD 的 IP 文件同样受根 README「手动接入」那段 no-resolve 口径约束，照那段配。
 
 ## 注意
 
-- 收录口径为国内主流 + 点名；非主流长尾不收，由 GEOSITE,cn / GEOIP,CN 兜底直连。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 进这本的门槛只有两条：被点过名，或者是应用商店分类榜单的头部；榜外的长尾一律不收，靠 GEOSITE,cn 与 GEOIP,CN 在后面兜底直连。
+- 进程名单按整应用直连设计，144 条全是包名级精确名；启用前先读根 README「进程规则怎么生效」，并保证 find-process-mode 不为 off。
 
-返回 [仓库总目录](../README.md)。
+直连集交代完毕，[仓库总目录](../README.md) 里还有十三本等着挑。

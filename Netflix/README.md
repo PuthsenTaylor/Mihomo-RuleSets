@@ -1,6 +1,6 @@
 # Netflix
 
-奈飞服务集，命中落 Netflix 组。
+一本倒挂的集：域名只有 23 条、进程只有 3 条，真正的分量全在 1,121 条 IP 上。
 
 ## 文件
 
@@ -42,10 +42,11 @@ rules:
   - RULE-SET,Netflix_IP,Netflix
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Netflix 的 IP 文件是这本的主角，它的 no-resolve 配法在根 README「手动接入」口径段里写明了。
 
 ## 注意
 
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 奈飞的投递流量大多只剩 IP 可抓，所以这本靠地址段干活、域名名单只管本体与测速站那几个入口。
+- 那仅有的 3 条进程条目要生效，照根 README「进程规则怎么生效」备好前置，find-process-mode 不要落在 off。
 
-返回 [仓库总目录](../README.md)。
+奈飞这本虽薄，回 [仓库总目录](../README.md) 还有更多集可选。

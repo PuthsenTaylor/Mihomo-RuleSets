@@ -1,6 +1,6 @@
 # Github
 
-GitHub 全量主本与 Copilot 独立集，命中落 Github 组。
+GitHub 的代码托管、Pages、镜像与企业云收成一本主本，外加一本从主本里单拎出来的 Copilot。
 
 ## 文件
 
@@ -12,7 +12,7 @@ GitHub 全量主本与 Copilot 独立集，命中落 Github 组。
 
 ## 无此层
 
-本集不设 IP 集：IP 段与云厂商共享。Copilot 不设进程集：其 CLI 进程名与微软 Copilot 同名不可区分，流量由宿主进程与 Copilot_Domain 覆盖。
+这本有两处留白：主本不建 IP 层，因为它的地址与云厂商大段交叠、拆不出干净边界；Copilot 不建进程层，因为它的 CLI 进程名与微软 Copilot 撞名、分不出彼此。
 
 ## 引用示例
 
@@ -46,11 +46,11 @@ rules:
   - RULE-SET,Github_Domain,Github
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Github 各文件带不带 no-resolve，统一听根 README「手动接入」口径段的安排。
 
 ## 注意
 
-- Copilot 单独分流时，可把其规则行落点改指 AI 组。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- github.io 是 GitHub 自家的托管平台，整段按平台归属留在域名名单里，这是它和多租户共用平台的区别所在。
+- Copilot 若想改道 AI 组，把示例里它那行规则的落点换过去就行；其余进程条目的生效门道在根 README「进程规则怎么生效」，find-process-mode 别设 off。
 
-返回 [仓库总目录](../README.md)。
+GitHub 这本合上，[仓库总目录](../README.md) 见。

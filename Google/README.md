@@ -1,6 +1,6 @@
 # Google
 
-谷歌全量主本与 YouTube、Gemini、YouTube Music 独立集，命中落 Google 组，独立集可单独分流。
+全仓的半壁江山在这一本：谷歌全线服务装进全量主本，YouTube、Gemini、YouTube Music 三家另立门户做了提取集。
 
 ## 文件
 
@@ -18,7 +18,7 @@
 
 ## 无此层
 
-子服务不设 IP 集：全家共用 Google_IP，前缀同属全家 ASN、不可按服务拆分。
+提取集三家共用一本 Google_IP：6,810 条地址同属全家 ASN 宣告、物理上分不到单个服务头上，所以 IP 层只此一本、不随提取集拆分。
 
 ## 引用示例
 
@@ -100,11 +100,11 @@ rules:
   - RULE-SET,Google_IP,Google
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Google 这九份文件的 no-resolve 取舍，根 README「手动接入」有专门一段交代。
 
 ## 注意
 
-- 独立集单独分流时，把其规则行落点改成各自的策略组；引用顺序已按先命中排好。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 只想给某个子服务单独分流时，引对应的提取集即可，主本与提取集条目重合是设计内安排、不是重复收录。
+- 九份里四份是进程集，它们的生效前提写在根 README「进程规则怎么生效」，find-process-mode 保持别动 off 那档。
 
-返回 [仓库总目录](../README.md)。
+谷歌这本最厚，翻完回 [仓库总目录](../README.md) 歇口气。

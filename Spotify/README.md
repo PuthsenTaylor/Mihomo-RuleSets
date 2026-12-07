@@ -1,6 +1,6 @@
 # Spotify
 
-Spotify 服务集，命中落 Spotify 组。
+全仓最小的一本：三层加起来 42 条，域名管本体、进程管客户端、IP 只钉了四个单点地址。
 
 ## 文件
 
@@ -42,11 +42,11 @@ rules:
   - RULE-SET,Spotify_IP,Spotify
 ```
 
-引用时的 no-resolve 口径见根 README「手动接入」一节。
+Spotify 的 IP 文件只有四个 /32，它的 no-resolve 写法仍以根 README「手动接入」口径为准。
 
 ## 注意
 
-- Spotify for Creators 的进程条目沿用其原应用包名 fm.anchor.android。
-- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
+- 四个 /32 全是托管在 Google Cloud 上的单点地址，所以这本在规则顺序里排在 Google 集前面先命中，免得被大段吞掉。
+- 进程名单里留着 fm.anchor.android 这个老包名，那是 Spotify for Creators 改名前的身份；进程集点火方法见根 README「进程规则怎么生效」，find-process-mode 别用 off。
 
-返回 [仓库总目录](../README.md)。
+最小的一本看完，[仓库总目录](../README.md) 里还有大部头。
