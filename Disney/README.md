@@ -1,6 +1,6 @@
 # Disney
 
-迪士尼家族的流媒体与频道资产打包一本：Disney+、Hulu、ESPN、ABC 们的流量归 Disney 组。
+这一集装的不是一家，是一整个家族。Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务，218 条域名平铺在一份里；进程 5 条，都是安卓包名。IP 层这一集没有：家族投递大量借共享 CDN，拿不出自有宣告段。两份文件，223 条，都落到 Disney 组。
 
 ## 文件
 
@@ -44,4 +44,4 @@ Disney 两份文件引用时 no-resolve 怎么处理，根 README「手动接入
 - 家族里没有谁值得单拆独立集，218 条域名平铺一本就是这本的用法。
 - 想让那 5 条进程条目干活，去根 README「进程规则怎么生效」确认前置条件，别让 find-process-mode 停在 off。
 
-迪士尼看完打道回府：[仓库总目录](../README.md)。
+迪士尼看完打道回府：[仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Emby](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Emby) — 全仓最小的一集，两份文件一共 19 条，收的还不只是官方，连 Infuse、VidHub 等第三方客户端也一并在里面。
