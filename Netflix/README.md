@@ -1,12 +1,12 @@
 # Netflix
 
-一本倒挂的集：域名只有 23 条、进程只有 3 条，真正的分量全在 1,121 条 IP 上。
+一本倒挂的集：域名只有 33 条、进程只有 3 条，真正的分量全在 1,121 条 IP 上。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Netflix_Domain.yaml](Netflix_Domain.yaml) | 23 | Netflix、Fast.com 等服务域名 |
+| [Netflix_Domain.yaml](Netflix_Domain.yaml) | 33 | Netflix、Fast.com 等服务域名 |
 | [Netflix_Process.yaml](Netflix_Process.yaml) | 3 | 奈飞全线应用进程 |
 | [Netflix_IP.yaml](Netflix_IP.yaml) | 1,121 | 奈飞全球 IP 地址段 |
 

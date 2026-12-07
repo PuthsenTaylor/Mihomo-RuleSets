@@ -1,4 +1,4 @@
-# 版本 v2.5.2 · 日期 2026-12-05 · 时间 12:09 · 共 23 条
+# 版本 v2.5.3 · 日期 2026-12-07 · 时间 09:22 · 共 33 条
 # 内容：Netflix、Fast.com 等奈飞服务域名
 payload:
   - DOMAIN,e13252.dscg.akamaiedge.net
@@ -8,7 +8,12 @@ payload:
   - DOMAIN-SUFFIX,netflixtechblog.com
   - DOMAIN-SUFFIX,netflixstudios.com
   - DOMAIN-SUFFIX,netflix.com.au
+  - DOMAIN-SUFFIX,netflix.com.br
+  - DOMAIN-SUFFIX,netflix.com.mx
   - DOMAIN-SUFFIX,nflxsearch.net
+  - DOMAIN-SUFFIX,netflix.co.jp
+  - DOMAIN-SUFFIX,netflix.co.nz
+  - DOMAIN-SUFFIX,netflix.co.uk
   - DOMAIN-SUFFIX,nflxvideo.net
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,netflix.net
@@ -17,6 +22,11 @@ payload:
   - DOMAIN-SUFFIX,nflximg.net
   - DOMAIN-SUFFIX,flxvpn.net
   - DOMAIN-SUFFIX,netflix.ca
+  - DOMAIN-SUFFIX,netflix.de
+  - DOMAIN-SUFFIX,netflix.es
+  - DOMAIN-SUFFIX,netflix.in
+  - DOMAIN-SUFFIX,netflix.nl
+  - DOMAIN-SUFFIX,netflix.pt
   - DOMAIN-SUFFIX,nflxso.net
   - DOMAIN-SUFFIX,fast.com
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-

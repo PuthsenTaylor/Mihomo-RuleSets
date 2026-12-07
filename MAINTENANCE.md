@@ -45,7 +45,7 @@
 3. **存活**：域名没注销、没停放、没易主，现行仍在提供服务或由厂商持有。
 4. **宣告**：IP 段确实由这家厂商的 AS 宣告，不是别家宣告的地址段。
 5. **进程名**：应用包名逐字核实、现行在架，不用通配猜测。
-6. **误杀**：不会捞错无关流量，多租户共用平台整段、过宽后缀一律不收。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。
+6. **误杀**：不会捞错无关流量，多租户共用平台整段、过宽后缀一律不收。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。**平台整段裁定登记（2026-12-07）**：web.app、run.app 系面向任意第三方的公共托管后缀，整段流量并非按定义归 Google，裁定不收整段、既有「平台整段不带回」红线维持；与 appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com 相区别——后四根有 v2fly firebase 清单的官方形态背书，按厂商自有平台整段收录。此二域后续再被缺口反查报出时，按本裁定直接销项、不再上报。
 7. **关键词捕获面**：DOMAIN-KEYWORD 条目不会抢先捕获不相干的站点，尤其是国内站。
 8. **冗余**：不重复收录，不被更宽的条目盖住；遮蔽按实际命中顺序算。
 9. **跨集**：与其他集不重复、不互相遮蔽、分流方向不冲突。
@@ -71,6 +71,7 @@
 22. **存量证据复核**：已收录条目的证据一时不可复现的，登记待复核，不以单轮查无为由删除；取得反证后再按裁定处置。（2026-12-06 增补）
 23. **清单外缺口反查**：定期以厂商实体全集（实体数据库、追踪器库、官方资产清单）与在册集做差集，专挖上游与 geosite 均未收录的在用基础设施根；差集候选须多源证据闭环才可入集，证据不足只登记。（2026-12-07 增补；首例：pglstatp.com 旗下 i18n-pglstatp.com 等 Pangle 海外遥测主机，经 Tracker Radar 与 AppGoblin 实测互证后以精确域名补入 TikTok 集。）
 24. **跨集接口配对检查**：跨集共享的根域须双侧在册、条目形态与分工明确，并按配套配置的规则顺序做命中模拟，验分工无串道——一侧的海外面不得被另一侧误抓直连，国内面不得被海外集误抓。（2026-12-07 增补；首例范本：TikTok 与 Domestic-Direct 配对专项，共享根 volces.com、pstatp.com、akamaized.net 经顺序模拟无串道。）
+**缺口抉择执行登记（2026-12-07）**：内容 23 首跑待裁项经裁定后落地——Netflix 地域根 10 个（netflix.co.uk、netflix.de、netflix.es、netflix.nl、netflix.pt、netflix.in、netflix.co.jp、netflix.co.nz、netflix.com.br、netflix.com.mx）逐条实证为 Netflix 官方国家站（现行均跳转 netflix.com），成套并入 Netflix_Domain v2.5.3；AI 集按服务实质收 deepl.com（DeepL）、replika.com 与 replika.ai（Replika）、janitorai.com（JanitorAI），并入 AI_Domain v2.5.19，canva.com 实质为设计平台、AI 仅为其功能之一，裁定不入 AI 集，上游带回不自动并入；得到 dedao.cn、igetget.com 按 DD 分类头部口径并入 Domestic-Direct_Domain v2.6.26；ABC 地方台 8 域逐域核实均为 ABC Owned Television Stations 自有台（abc7ny.com、abc7.com、abc7chicago.com、6abc.com、abc7news.com、abc13.com、abc11.com、abc30.com），全数并入 Disney_Domain v2.5.9，非自有加盟台不在此列；changdunovel.com 实证为字节国内阅读产品常读小说的现行站点（页面资产走今日头条 CDN、注册存续），并入 Domestic-Direct_Domain；cjsplatform.com 经核为新注册的停放域名（NS 指向停放服务、无在用服务），与在册穿山甲 csjplatform.com 无关，登记「已核、无此物」结案不收。
 
 ## 三、形式检查（19 项）
 

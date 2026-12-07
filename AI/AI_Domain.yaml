@@ -1,4 +1,4 @@
-# 版本 v2.5.18 · 日期 2026-12-06 · 时间 12:25 · 共 199 条
+# 版本 v2.5.19 · 日期 2026-12-07 · 时间 09:22 · 共 203 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务域名
 payload:
   - DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -71,6 +71,7 @@ payload:
   - DOMAIN-SUFFIX,grammarly.com
   - DOMAIN-SUFFIX,higgsfield.ai
   - DOMAIN-SUFFIX,inflection.ai
+  - DOMAIN-SUFFIX,janitorai.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,lpsnmedia.net
   - DOMAIN-SUFFIX,oaistatic.com
@@ -117,6 +118,7 @@ payload:
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,replika.com
   - DOMAIN-SUFFIX,tabnine.com
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,typesafe.ai
@@ -141,6 +143,7 @@ payload:
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,recraft.ai
+  - DOMAIN-SUFFIX,replika.ai
   - DOMAIN-SUFFIX,replit.com
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,tavily.com
@@ -151,6 +154,7 @@ payload:
   - DOMAIN-SUFFIX,cline.bot
   - DOMAIN-SUFFIX,cohere.ai
   - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,gamma.app
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,jasper.ai
