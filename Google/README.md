@@ -107,4 +107,4 @@ Google 这九份文件的 no-resolve 取舍，根 README「手动接入」有专
 - 只想给某个子服务单独分流时，引对应的提取集即可，主本与提取集条目重合是设计内安排、不是重复收录。
 - 九份里四份是进程集，它们的生效前提写在根 README「进程规则怎么生效」，find-process-mode 保持别动 off 那档。
 
-谷歌这本最厚，翻完回 [仓库总目录](../README.md) 歇口气。
+谷歌这本最厚，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 歇口气。歇完气，要不要顺道看一下 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)？那一本只有三份文件，IP 仅 11 条，却装着一整个 17.0.0.0/8。
