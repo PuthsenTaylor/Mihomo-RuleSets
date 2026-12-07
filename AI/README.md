@@ -1,6 +1,6 @@
 # AI
 
-这一集只收没有总公司集可归的 AI 服务。能归回母公司的都不在这里：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Meta AI 在 Meta 集。留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务，域名 203 条；进程 14 条，都是安卓包名，含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等；IP 只有 2 条。三份文件，219 条，都落到 AI 组。
+这一集只收没有总公司集可归的 AI 服务。能归回母公司的都不在这里：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Muse 在 Meta 集。留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务，域名 203 条；进程 14 条，都是安卓包名，含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等；IP 只有 2 条。三份文件，219 条，都落到 AI 组。
 
 ## 文件
 
