@@ -84,6 +84,7 @@ payload:
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
   - DOMAIN-SUFFIX,adwordsexpress.com
   - DOMAIN-SUFFIX,chronicle.security
+  - DOMAIN-SUFFIX,cloudfunctions.net
   - DOMAIN-SUFFIX,dataliberation.org
   - DOMAIN-SUFFIX,doubleclick-cn.net
   - DOMAIN-SUFFIX,gongyichuangyi.net
@@ -101,7 +102,6 @@ payload:
   - DOMAIN-SUFFIX,baselinestudy.com
   - DOMAIN-SUFFIX,baselinestudy.org
   - DOMAIN-SUFFIX,beatthatquote.com
-  - DOMAIN-SUFFIX,cloudfunctions.net
   - DOMAIN-SUFFIX,cloudrobotics.com
   - DOMAIN-SUFFIX,cookiechoices.org
   - DOMAIN-SUFFIX,dartsearch-cn.net
@@ -161,6 +161,7 @@ payload:
   - DOMAIN-SUFFIX,devsitetest.how
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,firebaseapp.com
   - DOMAIN-SUFFIX,google.ventures
   - DOMAIN-SUFFIX,googlecnapps.cn
   - DOMAIN-SUFFIX,googledrive.com
@@ -207,6 +208,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,fastlane.tools
   - DOMAIN-SUFFIX,feedburner.com
+  - DOMAIN-SUFFIX,firebaseio.com
   - DOMAIN-SUFFIX,flutterapp.com
   - DOMAIN-SUFFIX,getbumptop.com
   - DOMAIN-SUFFIX,getoutline.org
@@ -389,7 +391,6 @@ payload:
   - DOMAIN-SUFFIX,appbridge.ca
   - DOMAIN-SUFFIX,appbridge.io
   - DOMAIN-SUFFIX,appbridge.it
-  - DOMAIN-SUFFIX,appspot.com
   - DOMAIN-SUFFIX,autodraw.com
   - DOMAIN-SUFFIX,bandpage.com
   - DOMAIN-SUFFIX,blogblog.com
@@ -450,6 +451,7 @@ payload:
   - DOMAIN-SUFFIX,adsense.com
   - DOMAIN-SUFFIX,adwords.com
   - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,appspot.com
   - DOMAIN-SUFFIX,area120.com
   - DOMAIN-SUFFIX,bazel.build
   - DOMAIN-SUFFIX,blogger.com
@@ -511,8 +513,6 @@ payload:
   - DOMAIN-SUFFIX,dartpad.dev
   - DOMAIN-SUFFIX,fastlane.ci
   - DOMAIN-SUFFIX,firebase.io
-  - DOMAIN-SUFFIX,firebaseapp.com
-  - DOMAIN-SUFFIX,firebaseio.com
   - DOMAIN-SUFFIX,flutter.dev
   - DOMAIN-SUFFIX,froogle.com
   - DOMAIN-SUFFIX,fuchsia.dev

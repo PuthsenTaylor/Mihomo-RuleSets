@@ -843,7 +843,6 @@ payload:
   - DOMAIN-SUFFIX,gaapqcloud.com
   - DOMAIN-SUFFIX,gcloudsvcs.com
   - DOMAIN-SUFFIX,hailuoai.video
-  - DOMAIN-SUFFIX,hellobike.com
   - DOMAIN-SUFFIX,heytapcloud.cn
   - DOMAIN-SUFFIX,heytapmobi.com
   - DOMAIN-SUFFIX,hihonorcdn.com
@@ -1126,6 +1125,7 @@ payload:
   - DOMAIN-SUFFIX,haosou.com.cn
   - DOMAIN-SUFFIX,hapipixia.com
   - DOMAIN-SUFFIX,harmonyos.com
+  - DOMAIN-SUFFIX,hellobike.com
   - DOMAIN-SUFFIX,heytapugc.com
   - DOMAIN-SUFFIX,hikvision.com
   - DOMAIN-SUFFIX,hisensekf.com

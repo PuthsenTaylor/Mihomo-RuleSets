@@ -111,6 +111,7 @@ payload:
   - DOMAIN-SUFFIX,edge-byted.com
   - DOMAIN-SUFFIX,larkoffice.com
   - DOMAIN-SUFFIX,lemon8-app.com
+  - DOMAIN-SUFFIX,pangle-ads.com
   - DOMAIN-SUFFIX,tik-tokapi.com
   - DOMAIN-SUFFIX,tiktok-row.net
   - DOMAIN-SUFFIX,tiktokminis.us
@@ -230,8 +231,6 @@ payload:
   - DOMAIN-SUFFIX,larkvc.com
   - DOMAIN-SUFFIX,muscdn.com
   - DOMAIN-SUFFIX,musical.ly
-  - DOMAIN-SUFFIX,pangle-ads.com
-  - DOMAIN-SUFFIX,pangle.io
   - DOMAIN-SUFFIX,picovr.com
   - DOMAIN-SUFFIX,picoxr.com
   - DOMAIN-SUFFIX,snssdk.com
@@ -250,6 +249,7 @@ payload:
   - DOMAIN-SUFFIX,fizzo.org
   - DOMAIN-SUFFIX,gauth.com
   - DOMAIN-SUFFIX,hypic.com
+  - DOMAIN-SUFFIX,pangle.io
   - DOMAIN-SUFFIX,trae.guru
   - DOMAIN-SUFFIX,cici.com
   - DOMAIN-SUFFIX,coze.com

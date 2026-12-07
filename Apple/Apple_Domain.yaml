@@ -622,7 +622,6 @@ payload:
   - DOMAIN-SUFFIX,buyaple.com
   - DOMAIN-SUFFIX,carekit.org
   - DOMAIN-SUFFIX,catalina.hk
-  - DOMAIN-SUFFIX,claris.com
   - DOMAIN-SUFFIX,drebyby.com
   - DOMAIN-SUFFIX,firewire.cl
   - DOMAIN-SUFFIX,firewire.eu
@@ -682,6 +681,7 @@ payload:
   - DOMAIN-SUFFIX,applle.com
   - DOMAIN-SUFFIX,appule.com
   - DOMAIN-SUFFIX,carbon.com
+  - DOMAIN-SUFFIX,claris.com
   - DOMAIN-SUFFIX,coreml.net
   - DOMAIN-SUFFIX,dot-mac.de
   - DOMAIN-SUFFIX,earpod.net

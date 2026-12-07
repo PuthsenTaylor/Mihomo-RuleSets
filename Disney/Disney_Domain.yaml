@@ -71,6 +71,7 @@ payload:
   - DOMAIN-SUFFIX,hulu.sc.omtrdc.net
   - DOMAIN-SUFFIX,marvelsuperwar.com
   - DOMAIN-SUFFIX,moviesanywhere.com
+  - DOMAIN-SUFFIX,skywalkersound.com
   - DOMAIN-SUFFIX,sorcerersarena.com
   - DOMAIN-SUFFIX,disney-studio.com
   - DOMAIN-SUFFIX,disney-studio.net
@@ -126,15 +127,8 @@ payload:
   - DOMAIN-SUFFIX,huluitaly.com
   - DOMAIN-SUFFIX,huluspain.com
   - DOMAIN-SUFFIX,lucasfilm.com
-  - DOMAIN-SUFFIX,abc7news.com
-  - DOMAIN-SUFFIX,abc7ny.com
-  - DOMAIN-SUFFIX,abc11.com
-  - DOMAIN-SUFFIX,abc13.com
-  - DOMAIN-SUFFIX,abc30.com
-  - DOMAIN-SUFFIX,6abc.com
-  - DOMAIN-SUFFIX,abc7.com
-  - DOMAIN-SUFFIX,ilm.com
   - DOMAIN-SUFFIX,watchespn.com
+  - DOMAIN-SUFFIX,abc7news.com
   - DOMAIN-SUFFIX,callhulu.com
   - DOMAIN-SUFFIX,disney.co.il
   - DOMAIN-SUFFIX,disney.co.jp
@@ -153,19 +147,22 @@ payload:
   - DOMAIN-SUFFIX,huluplus.com
   - DOMAIN-SUFFIX,huluteam.com
   - DOMAIN-SUFFIX,natgeotv.com
-  - DOMAIN-SUFFIX,skywalkersound.com
   - DOMAIN-SUFFIX,starwars.com
   - DOMAIN-SUFFIX,abcnews.com
   - DOMAIN-SUFFIX,bamgrid.com
   - DOMAIN-SUFFIX,bamtech.net
   - DOMAIN-SUFFIX,disney.asia
   - DOMAIN-SUFFIX,dssedge.com
+  - DOMAIN-SUFFIX,espn.com.au
+  - DOMAIN-SUFFIX,espn.com.br
+  - DOMAIN-SUFFIX,espn.com.mx
   - DOMAIN-SUFFIX,espncdn.com
   - DOMAIN-SUFFIX,huluapp.com
   - DOMAIN-SUFFIX,hulunet.com
   - DOMAIN-SUFFIX,huluusa.com
   - DOMAIN-SUFFIX,payhulu.com
   - DOMAIN-SUFFIX,starott.com
+  - DOMAIN-SUFFIX,abc7ny.com
   - DOMAIN-SUFFIX,dilcdn.com
   - DOMAIN-SUFFIX,disney.com
   - DOMAIN-SUFFIX,dssott.com
@@ -178,6 +175,9 @@ payload:
   - DOMAIN-SUFFIX,hulutv.com
   - DOMAIN-SUFFIX,marvel.com
   - DOMAIN-SUFFIX,myhulu.com
+  - DOMAIN-SUFFIX,abc11.com
+  - DOMAIN-SUFFIX,abc13.com
+  - DOMAIN-SUFFIX,abc30.com
   - DOMAIN-SUFFIX,disney.be
   - DOMAIN-SUFFIX,disney.bg
   - DOMAIN-SUFFIX,disney.ca
@@ -206,16 +206,16 @@ payload:
   - DOMAIN-SUFFIX,disney.sg
   - DOMAIN-SUFFIX,mickey.tv
   - DOMAIN-SUFFIX,pixar.com
+  - DOMAIN-SUFFIX,6abc.com
+  - DOMAIN-SUFFIX,abc7.com
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,espn.net
-  - DOMAIN-SUFFIX,espn.com.au
-  - DOMAIN-SUFFIX,espn.com.br
-  - DOMAIN-SUFFIX,espn.com.mx
-  - DOMAIN-SUFFIX,espn.in
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,ngeo.com
   - DOMAIN-SUFFIX,abc.com
   - DOMAIN-SUFFIX,dtci.co
+  - DOMAIN-SUFFIX,espn.in
   - DOMAIN-SUFFIX,hulu.tv
   - DOMAIN-SUFFIX,hulu.us
+  - DOMAIN-SUFFIX,ilm.com
   - DOMAIN-SUFFIX,go.com

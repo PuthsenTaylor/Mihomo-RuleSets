@@ -111,16 +111,17 @@ payload:
   - DOMAIN-SUFFIX,10.in-addr.arpa
   - DOMAIN-SUFFIX,routerlogin.com
   - DOMAIN-SUFFIX,routerlogin.net
-  - DOMAIN-SUFFIX,orbilogin.com
-  - DOMAIN-SUFFIX,orbilogin.net
   - DOMAIN-SUFFIX,tplinkmodem.net
   - DOMAIN-SUFFIX,8.e.f.ip6.arpa
   - DOMAIN-SUFFIX,9.e.f.ip6.arpa
   - DOMAIN-SUFFIX,a.e.f.ip6.arpa
   - DOMAIN-SUFFIX,asusrouter.com
   - DOMAIN-SUFFIX,b.e.f.ip6.arpa
+  - DOMAIN-SUFFIX,tplinkdeco.net
   - DOMAIN-SUFFIX,tplinkwifi.net
   - DOMAIN-SUFFIX,ip6-localhost
+  - DOMAIN-SUFFIX,orbilogin.com
+  - DOMAIN-SUFFIX,orbilogin.net
   - DOMAIN-SUFFIX,tendawifi.com
   - DOMAIN-SUFFIX,c.f.ip6.arpa
   - DOMAIN-SUFFIX,d.f.ip6.arpa
@@ -128,17 +129,16 @@ payload:
   - DOMAIN-SUFFIX,peiluyou.com
   - DOMAIN-SUFFIX,tplinkap.net
   - DOMAIN-SUFFIX,localdomain
+  - DOMAIN-SUFFIX,mwlogin.net
+  - DOMAIN-SUFFIX,myfritz.net
   - DOMAIN-SUFFIX,plex.direct
   - DOMAIN-SUFFIX,hiwifi.com
+  - DOMAIN-SUFFIX,melogin.cn
   - DOMAIN-SUFFIX,miwifi.com
   - DOMAIN-SUFFIX,phicomm.me
   - DOMAIN-SUFFIX,router.ctc
   - DOMAIN-SUFFIX,tplogin.cn
   - DOMAIN-SUFFIX,fritz.box
-  - DOMAIN-SUFFIX,melogin.cn
-  - DOMAIN-SUFFIX,mwlogin.net
-  - DOMAIN-SUFFIX,myfritz.net
-  - DOMAIN-SUFFIX,tplinkdeco.net
   - DOMAIN-SUFFIX,home.arpa
   - DOMAIN-SUFFIX,localhost
   - DOMAIN-SUFFIX,my.router
