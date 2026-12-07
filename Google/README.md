@@ -1,26 +1,26 @@
 # Google
 
-本集收录谷歌全线服务，分九份文件：Google_Domain 为全量主本（YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等），YouTube、Gemini、YouTube Music 各有独立集（域名与进程各一份），Google_Process 为进程全量主本，另有全家共用的 Google_IP。
-
-子服务不设 IP 集：IP 流量由全家共用的 Google_IP 承载（前缀同属全家 ASN、不可按服务拆分，「无此层」）。
-
-只需要谷歌整体分流的，引用 Google_Domain 与 Google_IP 即可；YouTube、Gemini、YouTube Music 需要单独走节点的，再加引各自的独立集并排在 Google_Domain 之前（先命中先行；YouTube Music 的集再排在 YouTube 的集之前）。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
+谷歌全量主本与 YouTube、Gemini、YouTube Music 独立集，命中落 Google 组，独立集可单独分流。
 
 ## 文件
 
-| 文件 | 类型 | 版本 | 条数 |
-|---|---|---|---|
-| [Google_Domain.yaml](Google_Domain.yaml) | 域名 | v2.5.17 | 863 |
-| [YouTube_Domain.yaml](YouTube_Domain.yaml) | 域名 | v1.0.1 | 175 |
-| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 域名 | v1.0.1 | 51 |
-| [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 域名 | v1.0.1 | 1 |
-| [Google_IP.yaml](Google_IP.yaml) | IP | v2.5.4 | 6,810 |
-| [Google_Process.yaml](Google_Process.yaml) | 应用进程 | v1.0.2 | 37 |
-| [YouTube_Process.yaml](YouTube_Process.yaml) | 应用进程 | v1.0.0 | 6 |
-| [Gemini_Process.yaml](Gemini_Process.yaml) | 应用进程 | v1.0.0 | 2 |
-| [YTMusic_Process.yaml](YTMusic_Process.yaml) | 应用进程 | v1.0.0 | 1 |
+| 文件 | 条数 | 说明 |
+| --- | --- | --- |
+| [Google_Domain.yaml](Google_Domain.yaml) | 863 | 谷歌全线服务域名（全量主本） |
+| [YouTube_Domain.yaml](YouTube_Domain.yaml) | 175 | YouTube 独立集域名 |
+| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 51 | Gemini 独立集域名 |
+| [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 1 | YouTube Music 独立集域名 |
+| [Google_IP.yaml](Google_IP.yaml) | 6,810 | 谷歌全家共用 IP 地址段 |
+| [Google_Process.yaml](Google_Process.yaml) | 37 | 谷歌全家应用进程（全量主本） |
+| [YouTube_Process.yaml](YouTube_Process.yaml) | 6 | YouTube 独立集进程 |
+| [Gemini_Process.yaml](Gemini_Process.yaml) | 2 | Gemini 独立集进程 |
+| [YTMusic_Process.yaml](YTMusic_Process.yaml) | 1 | YouTube Music 独立集进程 |
 
-## 接入（Mihomo rule-provider）
+## 无此层
+
+子服务不设 IP 集：全家共用 Google_IP，前缀同属全家 ASN、不可按服务拆分。
+
+## 引用示例
 
 ```yaml
 rule-providers:
@@ -87,19 +87,24 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
     path: ./ruleset/Google_IP.yaml
     interval: 86400
-```
 
-引用顺序（rules 示例，先命中先行，进程集排在域名集之前）：
-
-```yaml
 rules:
+  - RULE-SET,YTMusic_Process,Google
+  - RULE-SET,YTMusic_Domain,Google
+  - RULE-SET,YouTube_Process,Google
+  - RULE-SET,YouTube_Domain,Google
+  - RULE-SET,Gemini_Process,Google
+  - RULE-SET,Gemini_Domain,Google
   - RULE-SET,Google_Process,Google
   - RULE-SET,Google_Domain,Google
   - RULE-SET,Google_IP,Google
 ```
 
-YouTube、Gemini、YouTube Music 单独分流时，把各自的 _Process 与 _Domain 两行按接入示例的顺序插在 Google_Process 之前，落点改成各自的策略组即可。
-
 引用时的 no-resolve 口径见根 README「手动接入」一节。
+
+## 注意
+
+- 独立集单独分流时，把其规则行落点改成各自的策略组；引用顺序已按先命中排好。
+- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
 
 返回 [仓库总目录](../README.md)。

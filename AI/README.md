@@ -1,20 +1,16 @@
 # AI
 
-本集收录没有总公司集的海外 AI 服务：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot、Manus 等服务域名，相关 IP 地址段，以及全线官方应用进程，全量收录。
-
-有总公司集的 AI 服务归各自公司集（Gemini 归 Google 集、Grok 归 Twitter 集、GitHub Copilot 归 Github 集、Meta AI 归 Meta 集、Grok Build（原 Cursor）归 Twitter 集），不入本集。命中本集的流量落 AI 策略组。
-
-引用 AI_Domain 与 AI_IP 两份即可整集分流；应用进程另有一份 AI_Process，按应用进程分流。进程集的生效条件见根 README「进程规则怎么生效」：find-process-mode 保持默认 strict 即可，不要设为 off。
+没有总公司集的海外 AI 服务全量集，命中落 AI 组。
 
 ## 文件
 
-| 文件 | 类型 | 版本 | 条数 |
-|---|---|---|---|
-| [AI_Domain.yaml](AI_Domain.yaml) | 域名 | v2.5.18 | 199 |
-| [AI_Process.yaml](AI_Process.yaml) | 应用进程 | v1.0.4 | 14 |
-| [AI_IP.yaml](AI_IP.yaml) | IP | v2.5.1 | 2 |
+| 文件 | 条数 | 说明 |
+| --- | --- | --- |
+| [AI_Domain.yaml](AI_Domain.yaml) | 199 | 海外 AI 服务域名 |
+| [AI_Process.yaml](AI_Process.yaml) | 14 | 全线官方应用进程 |
+| [AI_IP.yaml](AI_IP.yaml) | 2 | 相关 IP 地址段 |
 
-## 接入（Mihomo rule-provider）
+## 引用示例
 
 ```yaml
 rule-providers:
@@ -39,11 +35,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_IP.yaml
     path: ./ruleset/AI_IP.yaml
     interval: 86400
-```
 
-引用顺序（rules 示例，先命中先行，进程集排在域名集之前）：
-
-```yaml
 rules:
   - RULE-SET,AI_Process,AI
   - RULE-SET,AI_Domain,AI
@@ -51,5 +43,10 @@ rules:
 ```
 
 引用时的 no-resolve 口径见根 README「手动接入」一节。
+
+## 注意
+
+- 有总公司集的 AI 服务归各自公司集（Gemini 归 Google、Grok 归 Twitter、Copilot 归 Github、Meta AI 归 Meta），不入本集。
+- 进程集生效条件见根 README「进程规则怎么生效」，find-process-mode 不要设为 off。
 
 返回 [仓库总目录](../README.md)。

@@ -17,8 +17,10 @@
 ## 分流理念
 
 - **按公司归属分流**：谷歌走谷歌、苹果走苹果，有总公司归属的服务只进总公司集，不按地理名单混编。
-- **国外全代理、国内全直连**：海外服务第一命中落自家代理策略组；国内服务一律直连，在服务商眼中始终是国内 IP，风控画像连贯。国内厂商旗下海外面随伞直连（直连不通属正常结果）；TikTok、Temu、AliExpress 等独立海外品牌归代理侧、不入直连集。
-- **宁可漏、不可误杀**：多租户共用平台的整段域名不入集，宁可让个别域名走兜底，也不劫持无关流量。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。
+- **国外全代理、国内全直连**：海外服务第一命中落自家代理策略组；国内服务一律直连，在服务商眼中始终是国内 IP，风控画像连贯。
+- 国内厂商旗下海外面随伞直连（直连不通属正常结果）；TikTok、Temu、AliExpress 等独立海外品牌归代理侧、不入直连集。
+- **宁可漏、不可误杀**：多租户共用平台的整段域名不入集，宁可让个别域名走兜底，也不劫持无关流量。
+- 上条例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不在此限；上条针对的是多家无关厂商共用的第三方平台。
 - **零自建**：每条规则均有公开作者出处；拿不准归属的不入集。极少数无出处但经实证确认的，按点名破例登记保留。
 - **字节跳动三分离**：海外字节（TikTok、CapCut、Lark 海外版、BytePlus 等）与全球共用基础设施归 TikTok 集走代理；国内字节（抖音、头条、飞书、火山引擎等）归国内直连集，两边不混。
 
@@ -58,13 +60,14 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
 - **国内直连伞形制**
-  国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。主要厂商有腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米、华为等，及运营商、物流、家电、游戏、媒体、证券、教育等行业头部服务（完整分组见该集 README）。TikTok、Temu、AliExpress、Lazada、Poizon 海外版等独立海外品牌除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
+  国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
+  独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
 - **AI 集范围**
-  AI 集只收没有总公司集的海外 AI 服务（ChatGPT、Claude、Perplexity、Mistral、Midjourney、Runway、Suno、微软 Copilot、JetBrains AI 等）。有总公司集的归各自公司集：Gemini 入 Google 集、Grok 与 Grok Build（原 Cursor）入 Twitter 集、Meta AI 入 Meta 集、GitHub Copilot 入 Github 集。非 AI 服务不寄放本集。
+  AI 集只收没有总公司集的海外 AI 服务。有总公司集的归各自公司集：Gemini 入 Google 集、Grok 与 Grok Build（原 Cursor）入 Twitter 集、Meta AI 入 Meta 集、GitHub Copilot 入 Github 集。非 AI 服务不寄放本集。
 
 ## 进程规则怎么生效
 
-_Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-process-mode 决定要不要为一条连接查找它由哪个应用/程序发起：
+_Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-process-mode 决定要不要为一条连接查找它由哪个应用/程序发起：
 
 - **strict（默认，推荐）**：按需查找——只有规则走到进程规则时才查，平时不查、开销小，进程规则照常命中。保持默认即可，不需要特意去开什么开关。
 - **always**：始终查找——每条连接一进入就先查进程，命中最稳，但开销最大，只在 strict 下仍有个别进程规则漏命中时才用。
@@ -85,7 +88,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.5、LAN_IP v2.5.1 | 173 | 局域网本地域名与私有、保留等 IP 地址段 |
-| [Google](Google/) | Google_Domain v2.5.17、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全线服务全量主本（YouTube、Gmail、Gemini 等全在内），YouTube、Gemini、YouTube Music 另有独立集可单独分流，谷歌全球 IP 地址段，以及全家应用进程集（YouTube、Gemini、YouTube Music 另有独立进程集） |
+| [Google](Google/) | Google_Domain v2.5.17、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,946 | 谷歌全量主本与全家共用 IP 段；YouTube、Gemini、YouTube Music 另有独立集（域名与进程）可单独分流 |
 | [Apple](Apple/) | Apple_Domain v2.5.12、Apple_Process v1.0.1、Apple_IP v2.5.1 | 914 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.7、Disney_Process v1.0.0 | 209 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
@@ -95,9 +98,9 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.9、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.3、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
-| [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页与官方博客，及 GitHub Copilot、npm、Actions 制品存储等自家子服务），Copilot 另有独立集可单独分流或改指 AI 组，应用进程另有全量进程集（Copilot 无独立进程集） |
+| [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本与全量进程集；Copilot 另有独立集可单独分流或改指 AI 组（Copilot 无独立进程集） |
 | [AI](AI/) | AI_Domain v2.5.18、AI_Process v1.0.4、AI_IP v2.5.1 | 215 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.24、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,268 | 主流国内直连：腾讯、阿里、京东、百度、字节国内、美团、网易、快手、小米、华为等国内主流厂商全量产品线，以及物流、家电、游戏、媒体、金融等国内行业头部服务（分组名单见该集 README） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.24、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,268 | 国内主流厂商全量产品线与各行业头部服务的直连集 |
 
 ## 手动接入：rule-provider
 
