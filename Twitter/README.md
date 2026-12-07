@@ -1,6 +1,6 @@
 # Twitter
 
-X 的全量主本带着一本 Grok 提取集：社交本体走 Twitter 组，xAI 的那份可以单拎出去。
+这一集是 X 的主场，Grok 寄住在里面。X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务域名 32 条、进程 3 条、IP 17 条，是全量主本；Grok 按点名另提了一份独立集，域名 5 条、进程 1 条，想送去 AI 组改一行落点即可。它没有自家 IP 名单，地址流量暂时寄在 Twitter_IP 名下。五份文件，58 条，都落到 Twitter 组。
 
 ## 文件
 
@@ -71,4 +71,4 @@ Twitter 与 Grok 各文件的 no-resolve 细节，根 README「手动接入」�
 - Grok 是按用户点名单独立成集的，想把它送去 AI 组，改它那行规则的落点便是。
 - 进程名单只有寥寥几条，它们的生效办法在根 README「进程规则怎么生效」，find-process-mode 记得不要拨到 off。
 
-X 这本合上，去 [仓库总目录](../README.md) 找下一本。
+X 这本合上，去 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 找下一本。下一本是 [Github](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Github) — 70 条域名装下 GitHub 全量服务，Copilot 还单有一份 15 条的独立集。
