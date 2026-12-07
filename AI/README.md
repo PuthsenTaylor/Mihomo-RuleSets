@@ -1,6 +1,6 @@
 # AI
 
-收拢没有母公司规则集可归的独立 AI 服务：ChatGPT、Claude、Perplexity 们在这里集合，命中统一送 AI 组。
+这一集只收没有总公司集可归的 AI 服务。能归回母公司的都不在这里：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Meta AI 在 Meta 集。留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务，域名 203 条；进程 14 条，都是安卓包名，含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等；IP 只有 2 条。三份文件，219 条，都落到 AI 组。
 
 ## 文件
 
@@ -49,4 +49,4 @@ rules:
 - 凡是能归回母公司的 AI 产品都不进这本：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Meta AI 在 Meta 集。
 - 这本的进程名单想生效，先去根 README 看「进程规则怎么生效」那节，并确认 find-process-mode 没被关成 off。
 
-AI 这本看完，回 [仓库总目录](../README.md) 挑下一集。
+AI 这本看完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一集。下一本是最后一本 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct) — 3,272 条，全是国内直连，域名一份就装了 3,029 条。
