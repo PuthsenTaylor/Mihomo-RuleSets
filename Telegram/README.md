@@ -1,6 +1,6 @@
 # Telegram
 
-Telegram 的本体、桌面端与一众第三方客户端同住一本，流量齐落 Telegram 组。
+域名 28 条，收 Telegram、Telegra.ph、Fragment、TON 等服务；进程 12 条，官方客户端与第三方客户端的安卓包名、桌面端进程名并收，其中大半是第三方客户端；IP 15 条，是全球地址段。三份文件，55 条，都落到 Telegram 组。
 
 ## 文件
 
@@ -49,4 +49,4 @@ Telegram 三份文件的 no-resolve 安排，根 README「手动接入」的口�
 - 进程名单的 12 条里大半是第三方客户端的包名与进程名——用非官方客户端的人，流量一样能被这本接住。
 - 想让进程名单上岗，先满足根 README「进程规则怎么生效」的前置，并确认 find-process-mode 不在 off。
 
-Telegram 这本结束，[仓库总目录](../README.md) 继续。
+Telegram 这本结束，[仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta) — 九份文件、790 条，Instagram、WhatsApp 与 Meta AI 三家还各有独立集。
