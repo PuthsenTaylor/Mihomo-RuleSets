@@ -1,6 +1,6 @@
 # Netflix
 
-一本倒挂的集：域名只有 33 条、进程只有 3 条，真正的分量全在 1,121 条 IP 上。
+这一集是倒着长的：域名只有 33 条，进程只有 3 条，分量几乎全压在 IP 上 — 1,121 条全球地址段。域名名单里是 Netflix 与 Fast.com 等入口，进程名单只有安卓与安卓电视客户端三条；奈飞的投递流量大多只剩 IP 可抓，所以这一集靠地址段干活。三份文件，1,157 条，都落到 Netflix 组。
 
 ## 文件
 
@@ -49,4 +49,4 @@ Netflix 的 IP 文件是这本的主角，它的 no-resolve 配法在根 README�
 - 奈飞的投递流量大多只剩 IP 可抓，所以这本靠地址段干活、域名名单只管本体与测速站那几个入口。
 - 那仅有的 3 条进程条目要生效，照根 README「进程规则怎么生效」备好前置，find-process-mode 不要落在 off。
 
-奈飞这本虽薄，回 [仓库总目录](../README.md) 还有更多集可选。
+奈飞这本虽薄，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 还有更多集可选。下一本是 [Disney](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Disney) — 218 条域名装下整个迪士尼家族，Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理全在里面，而且它连一份 IP 名单都没有。
