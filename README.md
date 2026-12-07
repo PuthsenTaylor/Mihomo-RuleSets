@@ -76,7 +76,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份规则文件，共 15,196 条，按服务分为 14 个文件夹。
+全仓 52 份规则文件，共 15,198 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -90,7 +90,7 @@ _Process 文件里是 PROCESS-NAME 进程规则，Mihomo 靠配置项 find-proce
 | [Netflix](Netflix/) | Netflix_Domain v2.5.2、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,147 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
 | [Disney](Disney/) | Disney_Domain v2.5.7、Disney_Process v1.0.0 | 209 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
 | [Emby](Emby/) | Emby_Domain v2.5.6、Emby_Process v1.0.2 | 19 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
-| [TikTok](TikTok/) | TikTok_Domain v2.5.5、TikTok_Process v1.0.1 | 272 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
+| [TikTok](TikTok/) | TikTok_Domain v2.5.6、TikTok_Process v1.0.1 | 274 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
 | [Spotify](Spotify/) | Spotify_Domain v2.5.4、Spotify_Process v1.0.2、Spotify_IP v2.5.1 | 42 | Spotify、Spotify for Creators（原 Anchor）等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
 | [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与 Telegram 全球 IP 地址段 |
 | [Meta](Meta/) | Meta_Domain v2.5.9、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.3、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |

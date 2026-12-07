@@ -1,11 +1,13 @@
-# 版本 v2.5.5 · 日期 2026-12-05 · 时间 12:30 · 共 261 条
+# 版本 v2.5.6 · 日期 2026-12-07 · 时间 08:58 · 共 263 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施
 payload:
+  - DOMAIN,i18n-pglstatp.com
   - DOMAIN,p16-tiktokcdn-com.akamaized.net
   - DOMAIN,pull-f5-mus.pstatp.com
   - DOMAIN,pull-flv-l1-mus.pstatp.com
   - DOMAIN,pull-hls-l1-mus.pstatp.com
   - DOMAIN,pull-rtmp-l1-mus.pstatp.com
+  - DOMAIN,sf16-static.i18n-pglstatp.com
   - DOMAIN,sf3-ttcdn-tos.pstatp.com
   - DOMAIN,trae-api-sg.mchost.guru
   - DOMAIN-SUFFIX,dataleap-johor-ap-southeast-1.cr.volces.com

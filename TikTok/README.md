@@ -12,7 +12,7 @@
 
 | 文件 | 类型 | 版本 | 条数 |
 |---|---|---|---|
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.5 | 261 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 域名 | v2.5.6 | 263 |
 | [TikTok_Process.yaml](TikTok_Process.yaml) | 应用进程 | v1.0.1 | 11 |
 
 ## 接入（Mihomo rule-provider）
