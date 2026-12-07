@@ -1,6 +1,6 @@
 # Google
 
-全仓的半壁江山在这一本：谷歌全线服务装进全量主本，YouTube、Gemini、YouTube Music 三家另立门户做了提取集。
+这一本，是谷歌全家。YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等全线服务，都收在域名主本里，共 867 条。YouTube、Gemini 与 YouTube Music 三家再从主本里各自成篇，另设独立集，可单独分流。IP 不分篇：6,810 条全家共用一份，拆不到任何一家头上。九份文件，7,950 条，都落到 Google 组。
 
 ## 文件
 
