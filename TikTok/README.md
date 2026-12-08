@@ -26,6 +26,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Process.yaml
     path: ./ruleset/TikTok_Process.yaml
     interval: 86400
+    size-limit: 2000
   TikTok_Domain:
     type: http
     behavior: classical
@@ -33,6 +34,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Domain.yaml
     path: ./ruleset/TikTok_Domain.yaml
     interval: 86400
+    size-limit: 19000
 
 rules:
   - RULE-SET,TikTok_Process,TikTok

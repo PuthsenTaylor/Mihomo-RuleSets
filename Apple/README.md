@@ -23,6 +23,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_Process.yaml
     path: ./ruleset/Apple_Process.yaml
     interval: 86400
+    size-limit: 2000
   Apple_Domain:
     type: http
     behavior: classical
@@ -30,6 +31,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_Domain.yaml
     path: ./ruleset/Apple_Domain.yaml
     interval: 86400
+    size-limit: 60000
   Apple_IP:
     type: http
     behavior: classical
@@ -37,6 +39,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_IP.yaml
     path: ./ruleset/Apple_IP.yaml
     interval: 86400
+    size-limit: 1000
 
 rules:
   - RULE-SET,Apple_Process,Apple

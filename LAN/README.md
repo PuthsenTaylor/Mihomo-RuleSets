@@ -26,6 +26,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_Domain.yaml
     path: ./ruleset/LAN_Domain.yaml
     interval: 86400
+    size-limit: 12000
   LAN_IP:
     type: http
     behavior: classical
@@ -33,6 +34,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_IP.yaml
     path: ./ruleset/LAN_IP.yaml
     interval: 86400
+    size-limit: 2000
 
 rules:
   - RULE-SET,LAN_Domain,DIRECT

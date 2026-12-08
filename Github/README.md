@@ -27,6 +27,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Copilot_Domain.yaml
     path: ./ruleset/Copilot_Domain.yaml
     interval: 86400
+    size-limit: 2000
   Github_Process:
     type: http
     behavior: classical
@@ -34,6 +35,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Github_Process.yaml
     path: ./ruleset/Github_Process.yaml
     interval: 86400
+    size-limit: 1000
   Github_Domain:
     type: http
     behavior: classical
@@ -41,6 +43,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Github_Domain.yaml
     path: ./ruleset/Github_Domain.yaml
     interval: 86400
+    size-limit: 7000
 
 rules:
   - RULE-SET,Github_Process,Github

@@ -26,6 +26,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Disney/Disney_Process.yaml
     path: ./ruleset/Disney_Process.yaml
     interval: 86400
+    size-limit: 1000
   Disney_Domain:
     type: http
     behavior: classical
@@ -33,6 +34,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Disney/Disney_Domain.yaml
     path: ./ruleset/Disney_Domain.yaml
     interval: 86400
+    size-limit: 16000
 
 rules:
   - RULE-SET,Disney_Process,Disney

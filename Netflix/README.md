@@ -23,6 +23,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Process.yaml
     path: ./ruleset/Netflix_Process.yaml
     interval: 86400
+    size-limit: 1000
   Netflix_Domain:
     type: http
     behavior: classical
@@ -30,6 +31,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Domain.yaml
     path: ./ruleset/Netflix_Domain.yaml
     interval: 86400
+    size-limit: 3000
   Netflix_IP:
     type: http
     behavior: classical
@@ -37,6 +39,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_IP.yaml
     path: ./ruleset/Netflix_IP.yaml
     interval: 86400
+    size-limit: 63000
 
 rules:
   - RULE-SET,Netflix_Process,Netflix

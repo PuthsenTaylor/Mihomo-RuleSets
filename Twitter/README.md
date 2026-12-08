@@ -29,6 +29,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Grok_Process.yaml
     path: ./ruleset/Grok_Process.yaml
     interval: 86400
+    size-limit: 1000
   Grok_Domain:
     type: http
     behavior: classical
@@ -36,6 +37,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Grok_Domain.yaml
     path: ./ruleset/Grok_Domain.yaml
     interval: 86400
+    size-limit: 1000
   Twitter_Process:
     type: http
     behavior: classical
@@ -43,6 +45,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_Process.yaml
     path: ./ruleset/Twitter_Process.yaml
     interval: 86400
+    size-limit: 1000
   Twitter_Domain:
     type: http
     behavior: classical
@@ -50,6 +53,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_Domain.yaml
     path: ./ruleset/Twitter_Domain.yaml
     interval: 86400
+    size-limit: 3000
   Twitter_IP:
     type: http
     behavior: classical
@@ -57,6 +61,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_IP.yaml
     path: ./ruleset/Twitter_IP.yaml
     interval: 86400
+    size-limit: 2000
 
 rules:
   - RULE-SET,Grok_Process,Twitter

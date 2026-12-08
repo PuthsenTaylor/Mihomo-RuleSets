@@ -33,6 +33,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Muse_Process.yaml
     path: ./ruleset/Muse_Process.yaml
     interval: 86400
+    size-limit: 1000
   Muse_Domain:
     type: http
     behavior: classical
@@ -40,6 +41,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Muse_Domain.yaml
     path: ./ruleset/Muse_Domain.yaml
     interval: 86400
+    size-limit: 1000
   Instagram_Process:
     type: http
     behavior: classical
@@ -47,6 +49,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Instagram_Process.yaml
     path: ./ruleset/Instagram_Process.yaml
     interval: 86400
+    size-limit: 1000
   Instagram_Domain:
     type: http
     behavior: classical
@@ -54,6 +57,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Instagram_Domain.yaml
     path: ./ruleset/Instagram_Domain.yaml
     interval: 86400
+    size-limit: 6000
   WhatsApp_Process:
     type: http
     behavior: classical
@@ -61,6 +65,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/WhatsApp_Process.yaml
     path: ./ruleset/WhatsApp_Process.yaml
     interval: 86400
+    size-limit: 1000
   WhatsApp_Domain:
     type: http
     behavior: classical
@@ -68,6 +73,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/WhatsApp_Domain.yaml
     path: ./ruleset/WhatsApp_Domain.yaml
     interval: 86400
+    size-limit: 1000
   Meta_Process:
     type: http
     behavior: classical
@@ -75,6 +81,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Process.yaml
     path: ./ruleset/Meta_Process.yaml
     interval: 86400
+    size-limit: 2000
   Meta_Domain:
     type: http
     behavior: classical
@@ -82,6 +89,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Domain.yaml
     path: ./ruleset/Meta_Domain.yaml
     interval: 86400
+    size-limit: 38000
   Meta_IP:
     type: http
     behavior: classical
@@ -89,6 +97,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_IP.yaml
     path: ./ruleset/Meta_IP.yaml
     interval: 86400
+    size-limit: 8000
 
 rules:
   - RULE-SET,Muse_Process,Meta

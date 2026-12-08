@@ -62,7 +62,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
 - **IP 集的来源与时效**
-  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。
+  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。单点条目另行登记：全仓 IPv4 /32 单点共 266 条（Google_IP 205 条、Domestic-Direct_IP 39 条、Netflix_IP 15 条、Spotify_IP 4 条、AI_IP 2 条、Telegram_IP 1 条；IPv6 /128 单点为 0 条），单点地址时效最脆，整批复核到期日定为 2027-03-09，到期未复核的进观察名单。
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
   独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
@@ -82,6 +82,8 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 本设置只影响 _Process 文件，_Domain 与 _IP 永远照常生效。Android 上进程名即应用包名，桌面端为程序进程名。
 
 各集进程条目的平台构成（2026-12-08 逐份实数：20 份 _Process 文件、293 条——292 条 PROCESS-NAME 与 TikTok_Process 中 1 条 AND 复合规则，后者含 PROCESS-NAME 条件）：绝大多数是移动端应用包名。桌面与系统端进程名只在少数集里：Apple 19 条中，Android 包名 7 条，苹果系统端与 Windows 进程名 12 条；Emby 7 条中，Windows 进程名 2 条；Github 3 条中，桌面进程名 2 条；Google 主本 37 条中，Windows 进程名 1 条；Telegram 12 条中，桌面进程名 2 条；Domestic-Direct 144 条中，Windows 进程名 2 条（Binance.exe、OKX.exe）。其余各集，全是移动端包名。条目与所在平台对不上时不会报错，只是不命中：跨平台整套引用的人，须知道自己平台之外的那部分是静默失效的，整应用命中还会连带该应用的广告、遥测与第三方域名一并命中，这也是进程层代价。
+
+_Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，到期未复核的包名进观察名单。
 
 ## 文件清单
 
@@ -132,6 +134,7 @@ rule-providers:
     url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml"
     path: ./ruleset/Google_Process.yaml
     interval: 86400
+    size-limit: 4000
   Google_Domain:
     type: http
     behavior: classical
@@ -139,6 +142,7 @@ rule-providers:
     url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml"
     path: ./ruleset/Google_Domain.yaml
     interval: 86400
+    size-limit: 56000
   Google_IP:
     type: http
     behavior: classical
@@ -146,6 +150,7 @@ rule-providers:
     url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml"
     path: ./ruleset/Google_IP.yaml
     interval: 86400
+    size-limit: 443000
 
 rules:
   - RULE-SET,Google_Process,Google
@@ -155,6 +160,8 @@ rules:
   - GEOSITE,google,Google
   - GEOIP,google,Google,no-resolve
 ```
+
+示例里每份 rule-provider 都带了 `size-limit`：按该文件现行大小向上留约一倍余量取整，是防下载异常膨胀的上限，不是文件大小本身；文件随每日巡检长大后，引用方需同步调高。各集引用示例同此口径。
 
 引用时的 `no-resolve` 口径：
 
@@ -183,7 +190,7 @@ rules:
 2. 与预期不一致时，先核对配套配置的策略组与兜底设置，再判断是规则问题还是配置问题。
 3. 引用请用 raw 直链并保留自动更新间隔；下载后静态使用跟不上持续修订。
 4. 各集可独立取舍；只用几份时，GEOSITE / GEOIP 兜底按自己的配置习惯补齐。
-5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：示例的 rule-provider 未设 size-limit，全套全引的体量就是 52 份文件、15,251 条，引用方按需自行加限。
+5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 52 份文件、15,251 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
 
 ## 免责声明
 

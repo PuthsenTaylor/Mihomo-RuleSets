@@ -26,6 +26,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Process.yaml
     path: ./ruleset/Emby_Process.yaml
     interval: 86400
+    size-limit: 1000
   Emby_Domain:
     type: http
     behavior: classical
@@ -33,6 +34,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Domain.yaml
     path: ./ruleset/Emby_Domain.yaml
     interval: 86400
+    size-limit: 2000
 
 rules:
   - RULE-SET,Emby_Process,Emby

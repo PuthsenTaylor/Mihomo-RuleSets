@@ -23,6 +23,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Process.yaml
     path: ./ruleset/Domestic-Direct_Process.yaml
     interval: 86400
+    size-limit: 12000
   Domestic-Direct_Domain:
     type: http
     behavior: classical
@@ -30,6 +31,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Domain.yaml
     path: ./ruleset/Domestic-Direct_Domain.yaml
     interval: 86400
+    size-limit: 191000
   Domestic-Direct_IP:
     type: http
     behavior: classical
@@ -37,6 +39,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_IP.yaml
     path: ./ruleset/Domestic-Direct_IP.yaml
     interval: 86400
+    size-limit: 6000
 
 rules:
   - RULE-SET,Domestic-Direct_Process,DIRECT

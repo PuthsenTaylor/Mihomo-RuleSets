@@ -23,6 +23,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Process.yaml
     path: ./ruleset/Telegram_Process.yaml
     interval: 86400
+    size-limit: 2000
   Telegram_Domain:
     type: http
     behavior: classical
@@ -30,6 +31,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Domain.yaml
     path: ./ruleset/Telegram_Domain.yaml
     interval: 86400
+    size-limit: 2000
   Telegram_IP:
     type: http
     behavior: classical
@@ -37,6 +39,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_IP.yaml
     path: ./ruleset/Telegram_IP.yaml
     interval: 86400
+    size-limit: 2000
 
 rules:
   - RULE-SET,Telegram_Process,Telegram

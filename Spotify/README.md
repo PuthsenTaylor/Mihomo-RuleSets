@@ -23,6 +23,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Process.yaml
     path: ./ruleset/Spotify_Process.yaml
     interval: 86400
+    size-limit: 1000
   Spotify_Domain:
     type: http
     behavior: classical
@@ -30,6 +31,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Domain.yaml
     path: ./ruleset/Spotify_Domain.yaml
     interval: 86400
+    size-limit: 3000
   Spotify_IP:
     type: http
     behavior: classical
@@ -37,6 +39,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_IP.yaml
     path: ./ruleset/Spotify_IP.yaml
     interval: 86400
+    size-limit: 1000
 
 rules:
   - RULE-SET,Spotify_Process,Spotify

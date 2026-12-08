@@ -1,0 +1,5 @@
+# 版本 v0.0.0 · 日期 2026-12-09 · 共 2 条
+# 负例（CI 自测专用）：第二条用 Tab 缩进，YAML 结构损坏，validate.py 须判 FAIL。
+payload:
+  - DOMAIN,example.com
+	- DOMAIN-SUFFIX,example.org

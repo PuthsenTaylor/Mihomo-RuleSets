@@ -33,6 +33,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Process.yaml
     path: ./ruleset/YTMusic_Process.yaml
     interval: 86400
+    size-limit: 1000
   YTMusic_Domain:
     type: http
     behavior: classical
@@ -40,6 +41,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Domain.yaml
     path: ./ruleset/YTMusic_Domain.yaml
     interval: 86400
+    size-limit: 1000
   YouTube_Process:
     type: http
     behavior: classical
@@ -47,6 +49,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YouTube_Process.yaml
     path: ./ruleset/YouTube_Process.yaml
     interval: 86400
+    size-limit: 2000
   YouTube_Domain:
     type: http
     behavior: classical
@@ -54,6 +57,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YouTube_Domain.yaml
     path: ./ruleset/YouTube_Domain.yaml
     interval: 86400
+    size-limit: 12000
   Gemini_Process:
     type: http
     behavior: classical
@@ -61,6 +65,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Process.yaml
     path: ./ruleset/Gemini_Process.yaml
     interval: 86400
+    size-limit: 1000
   Gemini_Domain:
     type: http
     behavior: classical
@@ -68,6 +73,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Domain.yaml
     path: ./ruleset/Gemini_Domain.yaml
     interval: 86400
+    size-limit: 5000
   Google_Process:
     type: http
     behavior: classical
@@ -75,6 +81,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml
     path: ./ruleset/Google_Process.yaml
     interval: 86400
+    size-limit: 4000
   Google_Domain:
     type: http
     behavior: classical
@@ -82,6 +89,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
     path: ./ruleset/Google_Domain.yaml
     interval: 86400
+    size-limit: 56000
   Google_IP:
     type: http
     behavior: classical
@@ -89,6 +97,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
     path: ./ruleset/Google_IP.yaml
     interval: 86400
+    size-limit: 443000
 
 rules:
   - RULE-SET,YTMusic_Process,Google

@@ -4,6 +4,7 @@
 
 ## 2026-12-09
 
+- 第四轮工程项（按评价方最终细节建议）：各引用示例的 rule-provider 按各文件现行大小留约一倍余量补 size-limit（根 README 与 14 份分类 README，共 55 处；取值口径注明于根 README「手动接入」示例后，使用须知原「未设 size-limit」表述同步改准）。根 README 补两处复核登记：IP 集单点条目（IPv4 /32 共 266 条，逐集计数见「IP 集的来源与时效」段）与 _Process 条目整批复核到期日均定为 2027-03-09，到期未复核的进观察名单。新增 scripts/requirements-ci.txt（PyYAML 6.0.4 钉版并钉全部发行文件哈希，本地以 --require-hashes 实装通过）与 tests/ 负例自测（坏 YAML、坏 CIDR、未登记跨集遮蔽三类负例加正例，本地实跑全过）。以上已入仓。工作流两处改动（改走 requirements 哈希安装、新增负例自测步）因 GitHub App 无 workflows 权限，备稿待经网页端提交后生效；稳定版 tag v2026.12.09 待在本轮最终 HEAD 上补打。评价方第 1、3 项（宽关键词与大段云 IP 拆可选严格版、IP 按置信分层）经裁定不做，维持现行结构。规则条目未动。
 - 透明度补记（按评价方第三次复看）：根 README 为主本与独立集补记全引重复成本——15,251 条中唯一条目 14,955 条，重复出现 296 条（涉及 295 个条目，其中 YouTube Music 进程名一条同见于 Google、YouTube、YouTube Music 三份进程文件、重复多计一次），父集与子集全引时重复匹配、只引一边则无此重复；使用须知补记 main 默认与完整 SHA 的取舍（默认引 main 为跟上每日巡检更新，完整 SHA 锁定可复现、代价是不再自动跟进修订），并注明示例 rule-provider 未设 size-limit、全套全引体量为 52 份 / 15,251 条。规则条目未动。
 - 落地记录（补记）：CI 钉版工作流已由提交 cb17da0 经网页端提交入仓，Actions validate #6 成功；第二轮的 CI 工作流（Actions 完整 SHA 与内核实载步）已由提交 038e446 经网页端提交入仓，Actions validate #4 成功。本文件第二轮、第三轮条目中「待经网页端提交后生效」的表述，以本条为准。规则条目未动。
 - 第三轮收尾（按评价方第二次复看）：校验脚本 scripts/validate.py 新增域名遮蔽检查——DOMAIN-SUFFIX 对跨目录条目的后缀覆盖与 DOMAIN-KEYWORD 关键词遮蔽，设计内放行登记六项（DD 的 pstatp.com、volces.com 覆盖 TikTok 集，DD 的 qq.com 覆盖 LAN，Github 的 github.io 覆盖 DD，TikTok 进程 AND 内层条件覆盖 DD，Telegram 关键词覆盖 Meta 的 instanttelegram.com），同目录内覆盖属提取集模型设计内；全仓实测跨目录遮蔽 20 对全有登记依据、无真冲突。CI 工作流余下三处浮动版本钉死（PyYAML 6.0.4、Python 3.13.18、运行镜像 ubuntu-24.04）的备稿已备妥，工作流文件因 GitHub App 无 workflows 权限，待经网页端提交后生效。规则条目未动。
