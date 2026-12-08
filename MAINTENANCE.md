@@ -40,38 +40,95 @@
 
 每条候选规则逐项过以下检查，任何一项不过就不收：
 
-1. **归属**：是不是这家厂商、这个服务的，有官方证据，不是凭域名长相猜。**运营方变更专项（2026-12-06 裁定）**：Star India 于 2024-11 并入 Reliance 控股的 JioStar（Disney 仅余 36.84% 少数股权与内容授权），其运营的服务不再归 Disney——已自 Disney 集删除并登记防回潮的共 16 域：hotstar.com、hotstar-cdn.net、hotstar-labs.com、hotstarext.com、starplus.com、disneyinternationalhd.com（以上运营方已变更为 JioStar），star-brasil.com（Star Channel 巴西信号 2025-03-01 停运），以及 Hotstar 的投递主机 hses.akamaized.net、hses1.akamaized.net、hses2.akamaized.net、hses3.akamaized.net、hses4.akamaized.net、hses5.akamaized.net、hses6.akamaized.net、hses7.akamaized.net、hsprepack.akamaized.net（上游 v2fly 的 hotstar 类别原文条目，随 Hotstar 一并删除）；上游带回也不得自动并入。
+1. **归属**：是不是这家厂商、这个服务的，有官方证据，不是凭域名长相猜。**运营方变更专项（2026-12-06 裁定）**：
+  - Star India 于 2024-11 并入 Reliance 控股的 JioStar，Disney 仅余 36.84% 少数股权与内容授权；其运营的服务不再归 Disney。
+  - 已自 Disney 集删除并登记防回潮的共 16 域：
+    - 运营方已变更为 JioStar 的 6 域：hotstar.com、hotstar-cdn.net、hotstar-labs.com、hotstarext.com、starplus.com、disneyinternationalhd.com。
+    - star-brasil.com：Star Channel 巴西信号 2025-03-01 停运。
+    - Hotstar 的投递主机 9 个：hses.akamaized.net、hses1.akamaized.net、hses2.akamaized.net、hses3.akamaized.net、hses4.akamaized.net、hses5.akamaized.net、hses6.akamaized.net、hses7.akamaized.net、hsprepack.akamaized.net（上游 v2fly 的 hotstar 类别原文条目，随 Hotstar 一并删除）。
+  - 上游带回也不得自动并入。
 2. **出处**：有公开作者来源、非自建；极少数无出处但经实证确认的条目，点名破例单独登记。
 3. **存活**：域名没注销、没停放、没易主，现行仍在提供服务或由厂商持有。
 4. **宣告**：IP 段确实由这家厂商的 AS 宣告，不是别家宣告的地址段。
 5. **进程名**：应用包名逐字核实、现行在架，不用通配猜测。
-6. **误杀**：不会捞错无关流量，多租户共用平台整段、过宽后缀一律不收。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。**平台整段裁定登记（2026-12-07）**：web.app、run.app 系面向任意第三方的公共托管后缀，整段流量并非按定义归 Google，裁定不收整段、既有「平台整段不带回」红线维持；与 appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com 相区别——后四根有 v2fly firebase 清单的官方形态背书，按厂商自有平台整段收录。此二域后续再被缺口反查报出时，按本裁定直接销项、不再上报。
+6. **误杀**：不会捞错无关流量，多租户共用平台整段、过宽后缀一律不收。例外：整段本身即为集内厂商自有平台或自有云基础设施的（如 github.io、blogspot、aliyuncs.com、myqcloud.com），流量按定义即归该厂商，不适用本条「多租户共用平台整段不收」；本条针对的是多家无关厂商共用的第三方平台。**平台整段裁定登记（2026-12-07）**：
+  - web.app、run.app 系面向任意第三方的公共托管后缀，整段流量并非按定义归 Google：裁定不收整段，既有「平台整段不带回」红线维持。
+  - 与 appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com 相区别：后四根有 v2fly firebase 清单的官方形态背书，按厂商自有平台整段收录。
+  - 此二域后续再被缺口反查报出时，按本裁定直接销项、不再上报。
 7. **关键词捕获面**：DOMAIN-KEYWORD 条目不会抢先捕获不相干的站点，尤其是国内站。
 8. **冗余**：不重复收录，不被更宽的条目盖住；遮蔽按实际命中顺序算。
 9. **跨集**：与其他集不重复、不互相遮蔽、分流方向不冲突。
 10. **方向**：国内厂商全直连、国外厂商全代理，两个生态不串道；TikTok 等海外品牌绝不漏到直连。
 11. **纯度**：每个集只收本分服务，不以厂商从属为由寄放不相干的服务。
-12. **回潮**：已删除的条目不被上游重新带回，已裁定的条目不被反向操作。**抖音进程改裁登记（2026-12-06）**：抖音本体与极速版进程（com.ss.android.ugc.aweme、com.ss.android.ugc.aweme.lite）原裁定不收录，用户 2026-12-06 改裁收录于 Domestic-Direct_Process——进程名精确匹配、与 TikTok 集进程零交集，不构成方向冲突；不得再按旧裁定回退删除。（标注：本项两分句与比对来源「本仓库自己的规矩」两条为同一规矩，本项系其在内容面的执行登记，不另立新规。）
+12. **回潮**：已删除的条目不被上游重新带回，已裁定的条目不被反向操作。**抖音进程改裁登记（2026-12-06）**：
+  - 抖音本体与极速版进程（com.ss.android.ugc.aweme、com.ss.android.ugc.aweme.lite）原裁定不收录，用户 2026-12-06 改裁收录于 Domestic-Direct_Process。
+  - 进程名精确匹配、与 TikTok 集进程零交集，不构成方向冲突；不得再按旧裁定回退删除。
+  - （标注：本项两分句与比对来源「本仓库自己的规矩」两条为同一规矩，本项系其在内容面的执行登记，不另立新规。）
 13. **完整性**：应收未收的缺口反向排查；未收录的服务应落到兜底，不得被任何集误捞。
-**国内补全登记（2026-12-06）**：按国内应用商店分类榜头部系统扫查，Domestic-Direct_Process 新增 48 条双源核实包名（腾讯系微信读书、QQ 浏览器、腾讯地图、全民 K 歌、腾讯会议、QQ 邮箱、QQ 阅读，阿里系夸克、UC 浏览器、1688、千牛、飞猪、书旗小说，字节国内西瓜视频、懂车帝、今日头条极速版，百度极速版、百度翻译，及豆瓣、掌阅、BOSS 直聘、网易严选、有道词典、芒果 TV、央视频、咪咕视频、喜马拉雅、起点读书、陌陌、Soul、墨迹天气、学习强国、交管 12123、个人所得税、铁路 12306、贝壳找房、汽车之家、58 同城、同程旅行、去哪儿、当当、唯品会、什么值得买、薄荷健康、Keep、下厨房、安居客、斗鱼），Domestic-Direct_Domain 新增 12306.cn（中国铁路官方售票站）与 zhangyue.com（掌阅科技官网）2 条；IP 层本轮无新增（无新段同时过厂商自有宣告实证与同代理集零冲突两闸，字节系段照旧不碰）。挂起登记已于 2026-12-06 逐项核实销项，见下条登记。
+**国内补全登记（2026-12-06）**：
+- 按国内应用商店分类榜头部系统扫查。
+- Domestic-Direct_Process 新增 48 条双源核实包名：
+  - 腾讯系：微信读书、QQ 浏览器、腾讯地图、全民 K 歌、腾讯会议、QQ 邮箱、QQ 阅读。
+  - 阿里系：夸克、UC 浏览器、1688、千牛、飞猪、书旗小说。
+  - 字节国内：西瓜视频、懂车帝、今日头条极速版。
+  - 百度：极速版、百度翻译。
+  - 其余：豆瓣、掌阅、BOSS 直聘、网易严选、有道词典、芒果 TV、央视频、咪咕视频、喜马拉雅、起点读书、陌陌、Soul、墨迹天气、学习强国、交管 12123、个人所得税、铁路 12306、贝壳找房、汽车之家、58 同城、同程旅行、去哪儿、当当、唯品会、什么值得买、薄荷健康、Keep、下厨房、安居客、斗鱼。
+- Domestic-Direct_Domain 新增 2 条：12306.cn（中国铁路官方售票站）、zhangyue.com（掌阅科技官网）。
+- IP 层本轮无新增：无新段同时过厂商自有宣告实证与同代理集零冲突两闸，字节系段照旧不碰。
+- 挂起登记已于 2026-12-06 逐项核实销项，见下条登记。
 
-**挂起池核实销项登记（2026-12-06）**：上条挂起 27 项按用户指示逐项赴应用商店与全网核实。进程 19 项双源闭环（商店在架页 URL 逐字或页面明示 + 独立第二源，开发商与 ICP 备案一致）并入 Domestic-Direct_Process v1.0.8：虎牙直播 com.duowan.kiwi（应用宝在架页逐字 + 多站现行版同包名同 MD5 互证，广州虎牙、粤ICP备16120983号-10A；旧包 com.huya.kiwi 为停更线，不收）、斗鱼极速版 com.douyu.rush、苏宁易购 com.suning.mobile.ebuy、美团优选 com.sankuai.youxuan（流传候选 com.meituan.iyouxuan 经核为误传）、学信网 cn.com.chsi.chsiapp、顺丰速运 com.sf.activity、搜狐新闻 com.sohu.newsclient、美颜相机 com.meitu.meiyancamera、脉脉 com.taou.maimai、民生银行 cn.com.cmbc.newmbank、买单吧 com.bankcomm.maidanba、点淘 com.taobao.live、叮咚买菜 com.yaya.zone、迅雷 com.xunlei.downloadprovider、酷安 com.coolapk.market、探探 com.p1.mobile.putong、艺龙旅行 com.dp.android.elong、途牛旅游 com.tuniu.app.ui、醒图 com.xt.retouch。域名 3 项归属硬证据闭环并入 Domestic-Direct_Domain v2.6.24：tongcheng.com（同程 2011 年购回品牌双拼域名有公开记载；销项核实时 NS 委托至同程艺龙自有 GSLB 节点 tcylgslb.com，其后 NS 已迁至 DNSPod，属托管变更、归属无反证）、vipshop.com（HTTPS 跳转唯品会主域 vip.com + 自有 NS ns*.vipshop.com）、ireader.com（掌阅官方应用 Google Play 上架页指名官网 www.ireader.com 与 support@ireader.com、站内即掌阅书城，非凭相似名带入）。仍挂起 4 项（证据未闭环、不得自动带入）：beike.com（贝壳官方域名为 ke.com，本域归属无硬证据）、yanxuan.com（网易严选官方域名为 you.163.com，仅第三方博客提及，无备案、跳转或 NS 硬证据）、wemeet.com（腾讯会议官方域名为 meeting.tencent.com 与 voovmeeting.com，本域现为无关展会平台站，无腾讯会议归属证据）、zhunaer.com（NS 指向虚拟主机商停放页，无去哪儿归属证据）。误传包名 cn.12306.rails12306 维持弃置（铁路 12306 官方包名为已在册的 com.MobileTicket）。
+**挂起池核实销项登记（2026-12-06）**：
+- 上条挂起 27 项按用户指示逐项赴应用商店与全网核实。
+- 进程 19 项双源闭环（商店在架页 URL 逐字或页面明示 + 独立第二源，开发商与 ICP 备案一致），并入 Domestic-Direct_Process v1.0.8，名单如下：
+  - 虎牙直播 com.duowan.kiwi（应用宝在架页逐字 + 多站现行版同包名同 MD5 互证，广州虎牙、粤ICP备16120983号-10A；旧包 com.huya.kiwi 为停更线，不收）、斗鱼极速版 com.douyu.rush、苏宁易购 com.suning.mobile.ebuy、美团优选 com.sankuai.youxuan（流传候选 com.meituan.iyouxuan 经核为误传）、学信网 cn.com.chsi.chsiapp、顺丰速运 com.sf.activity、搜狐新闻 com.sohu.newsclient、美颜相机 com.meitu.meiyancamera、脉脉 com.taou.maimai、民生银行 cn.com.cmbc.newmbank、买单吧 com.bankcomm.maidanba、点淘 com.taobao.live、叮咚买菜 com.yaya.zone、迅雷 com.xunlei.downloadprovider、酷安 com.coolapk.market、探探 com.p1.mobile.putong、艺龙旅行 com.dp.android.elong、途牛旅游 com.tuniu.app.ui、醒图 com.xt.retouch。
+- 域名 3 项归属硬证据闭环，并入 Domestic-Direct_Domain v2.6.24：
+  - tongcheng.com：同程 2011 年购回品牌双拼域名有公开记载；销项核实时 NS 委托至同程艺龙自有 GSLB 节点 tcylgslb.com，其后 NS 已迁至 DNSPod，属托管变更、归属无反证。
+  - vipshop.com：HTTPS 跳转唯品会主域 vip.com + 自有 NS ns*.vipshop.com。
+  - ireader.com：掌阅官方应用 Google Play 上架页指名官网 www.ireader.com 与 support@ireader.com、站内即掌阅书城，非凭相似名带入。
+- 仍挂起 4 项（证据未闭环、不得自动带入）：
+  - beike.com：贝壳官方域名为 ke.com，本域归属无硬证据。
+  - yanxuan.com：网易严选官方域名为 you.163.com，仅第三方博客提及，无备案、跳转或 NS 硬证据。
+  - wemeet.com：腾讯会议官方域名为 meeting.tencent.com 与 voovmeeting.com，本域现为无关展会平台站，无腾讯会议归属证据。
+  - zhunaer.com：NS 指向虚拟主机商停放页，无去哪儿归属证据。
+- 误传包名 cn.12306.rails12306 维持弃置（铁路 12306 官方包名为已在册的 com.MobileTicket）。
 
-**DD 收录口径定版（2026-12-06 用户裁定，终版）**：Domestic-Direct 只收两类——按应用商店分类（社交、购物、视频、音乐、出行、金融、办公、游戏、教育、健康、生活服务等）逐类榜单头部的主流应用及其厂商域名、IP 段（伞内厂商整包保留）；用户点名过的应用、域名、IP（不受主流与否限制）。非主流一律不收，其流量由配置的 GEOSITE,cn / GEOIP,CN 兜底直连。存量已于 2026-12-06 按此标准全量清理（见下清出登记），不合标准者已删、不回头。此口径管 DD 集的新增并入与存量维持，其余集不受影响。
-**按口径清出登记（2026-12-06）**：Domestic-Direct_Domain 按上述口径逐条归类，清出非主流长尾 4,152 条（v2.6.22 / 7,174 条 → v2.6.23 / 3,022 条）；清出构成以地方与行业中小站点、地方媒体与政务站点、各地地铁与交通卡、B2B 服务商（云厂商、SDK 与数据服务、客服营销类 SaaS）、中小游戏与内容站点、单一商家与连锁品牌、已停服产品为主，逐条归类表存审计档案（dd-prune-2026-12-06/classification-domain.csv，含保留 3,022 条的类别标注）。Domestic-Direct_Process 125 条与 Domestic-Direct_IP 99 条逐条同标准核查，全部属分类头部、点名或头注名单内厂商段，无清出。每日巡检从上游比对带回上述清出条目时，不得以「上游在发」为由自动并入 DD；有主流归属或用户点名的新证据时，单独报告等裁定。
+**DD 收录口径定版（2026-12-06 用户裁定，终版）**：
+- Domestic-Direct 只收两类：一是按应用商店分类（社交、购物、视频、音乐、出行、金融、办公、游戏、教育、健康、生活服务等）逐类榜单头部的主流应用及其厂商域名、IP 段（伞内厂商整包保留）；二是用户点名过的应用、域名、IP（不受主流与否限制）。
+- 非主流一律不收，其流量由配置的 GEOSITE,cn / GEOIP,CN 兜底直连。
+- 存量已于 2026-12-06 按此标准全量清理（见下清出登记），不合标准者已删、不回头。
+- 此口径管 DD 集的新增并入与存量维持，其余集不受影响。
+**按口径清出登记（2026-12-06）**：
+- Domestic-Direct_Domain 按上述口径逐条归类，清出非主流长尾 4,152 条（v2.6.22 / 7,174 条 → v2.6.23 / 3,022 条）。
+- 清出构成：地方与行业中小站点、地方媒体与政务站点、各地地铁与交通卡、B2B 服务商（云厂商、SDK 与数据服务、客服营销类 SaaS）、中小游戏与内容站点、单一商家与连锁品牌、已停服产品。
+- 逐条归类表存审计档案（dd-prune-2026-12-06/classification-domain.csv，含保留 3,022 条的类别标注）。
+- Domestic-Direct_Process 125 条与 Domestic-Direct_IP 99 条逐条同标准核查，全部属分类头部、点名或头注名单内厂商段，无清出。
+- 每日巡检从上游比对带回上述清出条目时，不得以「上游在发」为由自动并入 DD；有主流归属或用户点名的新证据时，单独报告等裁定。
 14. **代理软件禁收**：代理、VPN、翻墙、内网穿透软件的本体、面板、官网、下载与 API 一律不收；仅已在伞内的大厂自有产品随其厂商集例外保留（如 Outline）；字面相似的厂商内部基础设施命名不算代理软件，不误伤。
 15. **品类不一刀切**：特殊品类看真实归属、不看技术形态；如国内游戏加速器按国内直连候选处理，不按品类整簇排除。
 16. **防御性注册识别**：NS 委托指向厂商自有 NS、或由品牌保护注册商（Com Laude、RegistrarSEC）持有并企业锁定的域名，视为厂商本人持有，不按域名形态判非归属。
-17. **工具站实证**：工具类站点须过 ICP 备案与站点内容核验、确认国内归属才收；英文换皮站不收。**IP 检测专项（2026-12-05 裁定）**：本体服务为 IP 检测 / 查询的站点一律不入 DD，也不为此另设任何显式规则——已删除并登记防回潮的共 12 域：ip.cn、ip138.com、ipip.net、ipchaxun.com、ipchaxun.net、ipshudi.com、myip.la、chinaz.com、chinaz.net、aizhan.com、ip.plus，以及更早已删的 ipshu.com；上游带回也不得自动并入。这些站点在具体配置中的最终落点由该配置的其余规则决定，本清单不写死落点。（标注：此句与形式检查第 17 项「落点不写死」同规，系该规则在本登记内的重述。）
+17. **工具站实证**：工具类站点须过 ICP 备案与站点内容核验、确认国内归属才收；英文换皮站不收。**IP 检测专项（2026-12-05 裁定）**：
+  - 本体服务为 IP 检测 / 查询的站点一律不入 DD，也不为此另设任何显式规则。
+  - 已删除并登记防回潮的共 12 域：ip.cn、ip138.com、ipip.net、ipchaxun.com、ipchaxun.net、ipshudi.com、myip.la、chinaz.com、chinaz.net、aizhan.com、ip.plus，以及更早已删的 ipshu.com；上游带回也不得自动并入。
+  - 这些站点在具体配置中的最终落点由该配置的其余规则决定，本清单不写死落点。（标注：此句与形式检查第 17 项「落点不写死」同规，系该规则在本登记内的重述。）
 
-18. **运营方变更复核**：已收录服务的运营或控制方发生收购、合并、合资等变更时，按三项测试复核——控制方是谁（以控股与合并报表方为准，少数持股与内容授权不算归属）、品牌是否仍现行、是否仍是独立服务；任一项不过即迁移或删除并登记防回潮。判定以审结当日现行状态为准；收购完成后又被撤销、剥离、回购的交易，按撤销后的状态判定，交易全程（含后续处置）必须追踪核实。**归属迁移登记（2026-12-06）**：Cursor 已被 SpaceX 收购并更名 Grok Build（2026-08 交割、归 xAI 体系），其域名自 AI 集移入 Twitter 集；上游 AI 清单带回 Cursor 也不得再入 AI 集。**Manus 纠正登记（2026-12-06）**：Manus 已恢复独立运营、归 AI 集；Meta 收购已被撤销（发改委 2026-04 禁止并责令撤销、Meta 2026-08 完成剥离），不得再以该收购为由移入 Meta 集；腾讯系参与回购与后续融资属少数股权投资，按三项测试不构成归属变更。
+18. **运营方变更复核**：已收录服务的运营或控制方发生收购、合并、合资等变更时，按三项测试复核——控制方是谁（以控股与合并报表方为准，少数持股与内容授权不算归属）、品牌是否仍现行、是否仍是独立服务；任一项不过即迁移或删除并登记防回潮。判定以审结当日现行状态为准；收购完成后又被撤销、剥离、回购的交易，按撤销后的状态判定，交易全程（含后续处置）必须追踪核实。**归属迁移登记（2026-12-06）**：
+  - Cursor 已被 SpaceX 收购并更名 Grok Build（2026-08 交割、归 xAI 体系），其域名自 AI 集移入 Twitter 集；上游 AI 清单带回 Cursor 也不得再入 AI 集。
+**Manus 纠正登记（2026-12-06）**：
+  - Manus 已恢复独立运营、归 AI 集；Meta 收购已被撤销（发改委 2026-04 禁止并责令撤销、Meta 2026-08 完成剥离），不得再以该收购为由移入 Meta 集；腾讯系参与回购与后续融资属少数股权投资，按三项测试不构成归属变更。
 19. **相似名不作证据**：名称相近、同前缀、同缩写不得作为归属证据——删除与排除一侧同样适用；凭名称怀疑的条目，须先取得运营方实证再动（如 starott.com 经实证为 Disney Streaming 后端域、未删）。
 20. **解析异常处置**：域名 NXDOMAIN 或解析为空不单独构成注销证据，须结合 RDAP 注册存续与厂商持有证据判定；证据未闭环的登记存活观察、不自动删除，待证据闭环后再按裁定处置。（2026-12-06 增补）
 21. **宣告核查方法**：大集 IP 段以厂商 AS 宣告全集做包含判定，逐条须落在厂商宣告内或有登记依据；未宣告的厂商登记空间与由他 AS 宣告的条目逐项登记观察；数据源查询失败经重试仍无果的记为查询失败，不作归属异常。（2026-12-06 增补）
 22. **存量证据复核**：已收录条目的证据一时不可复现的，登记待复核，不以单轮查无为由删除；取得反证后再按裁定处置。（2026-12-06 增补）
 23. **清单外缺口反查**：定期以厂商实体全集（实体数据库、追踪器库、官方资产清单）与在册集做差集，专挖上游与 geosite 均未收录的在用基础设施根；差集候选须多源证据闭环才可入集，证据不足只登记。（2026-12-07 增补；首例：pglstatp.com 旗下 i18n-pglstatp.com 等 Pangle 海外遥测主机，经 Tracker Radar 与 AppGoblin 实测互证后以精确域名补入 TikTok 集。）
 24. **跨集接口配对检查**：跨集共享的根域须双侧在册、条目形态与分工明确，并按配套配置的规则顺序做命中模拟，验分工无串道——一侧的海外面不得被另一侧误抓直连，国内面不得被海外集误抓。（2026-12-07 增补；首例范本：TikTok 与 Domestic-Direct 配对专项，共享根 volces.com、pstatp.com、akamaized.net 经顺序模拟无串道。）
-**缺口抉择执行登记（2026-12-07）**：内容 23 首跑待裁项经裁定后落地——Netflix 地域根 10 个（netflix.co.uk、netflix.de、netflix.es、netflix.nl、netflix.pt、netflix.in、netflix.co.jp、netflix.co.nz、netflix.com.br、netflix.com.mx）逐条实证为 Netflix 官方国家站（现行均跳转 netflix.com），成套并入 Netflix_Domain v2.5.3；AI 集按服务实质收 deepl.com（DeepL）、replika.com 与 replika.ai（Replika）、janitorai.com（JanitorAI），并入 AI_Domain v2.5.19，canva.com 实质为设计平台、AI 仅为其功能之一，裁定不入 AI 集，上游带回不自动并入；得到 dedao.cn、igetget.com 按 DD 分类头部口径并入 Domestic-Direct_Domain v2.6.26；ABC 地方台 8 域逐域核实均为 ABC Owned Television Stations 自有台（abc7ny.com、abc7.com、abc7chicago.com、6abc.com、abc7news.com、abc13.com、abc11.com、abc30.com），全数并入 Disney_Domain v2.5.9，非自有加盟台不在此列；changdunovel.com 实证为字节国内阅读产品常读小说的现行站点（页面资产走今日头条 CDN、注册存续），并入 Domestic-Direct_Domain；cjsplatform.com 经核为新注册的停放域名（NS 指向停放服务、无在用服务），与在册穿山甲 csjplatform.com 无关，登记「已核、无此物」结案不收。
+**缺口抉择执行登记（2026-12-07）**：
+- 内容 23 首跑待裁项经裁定后落地。
+- Netflix 地域根 10 个（netflix.co.uk、netflix.de、netflix.es、netflix.nl、netflix.pt、netflix.in、netflix.co.jp、netflix.co.nz、netflix.com.br、netflix.com.mx）逐条实证为 Netflix 官方国家站（现行均跳转 netflix.com），成套并入 Netflix_Domain v2.5.3。
+- AI 集按服务实质收 deepl.com（DeepL）、replika.com 与 replika.ai（Replika）、janitorai.com（JanitorAI），并入 AI_Domain v2.5.19；canva.com 实质为设计平台、AI 仅为其功能之一，裁定不入 AI 集，上游带回不自动并入。
+- 得到 dedao.cn、igetget.com 按 DD 分类头部口径并入 Domestic-Direct_Domain v2.6.26。
+- ABC 地方台 8 域逐域核实均为 ABC Owned Television Stations 自有台（abc7ny.com、abc7.com、abc7chicago.com、6abc.com、abc7news.com、abc13.com、abc11.com、abc30.com），全数并入 Disney_Domain v2.5.9，非自有加盟台不在此列。
+- changdunovel.com 实证为字节国内阅读产品常读小说的现行站点（页面资产走今日头条 CDN、注册存续），并入 Domestic-Direct_Domain。
+- cjsplatform.com 经核为新注册的停放域名（NS 指向停放服务、无在用服务），与在册穿山甲 csjplatform.com 无关，登记「已核、无此物」结案不收。
 
 ## 三、形式检查（19 项）
 
@@ -106,5 +163,12 @@
 2. **过闸才推送**：候选条目过完内容与形式两轮检查、且落在既定原则覆盖范围内的，自动并入推送；原则覆盖不了的只登记、等人工裁定。
 3. **推送后逐字节回读**：回读远端与备好版本逐字节比对，一致才算落库。
 4. **状态与记录留档**：每轮水位、并入与裁定结果留档，下一轮接着查。
-5. **配置联动回归**：独立集是否被三件套引用以维护者裁定为准（现行已接入主本级域名集与进程集、不引用独立集，维持叶子组结构）；引用变化时覆写脚本须实跑回归（含链式代理），引用序为独立集在前、主本在后。**脚本回归用例细则（2026-12-07 增补，不单独计数）**：覆写脚本改动须实跑以下用例——同名不同服务器节点全部保留（第二台按最终名改名、不丢弃）、proxy-provider 的 override.dialer-proxy 引用在节点改名时同步改指、节点名与保留名碰撞时改名不错位、链式中转被改名时链不断且中转不进策略组、引用全环时回退全节点进组防空组、无同名输入时产物与上一版逐字段一致（用例基线：MihomoOverride.js v1.3.44 修复时的 6 组实跑用例）。
+5. **配置联动回归**：独立集是否被三件套引用以维护者裁定为准（现行已接入主本级域名集与进程集、不引用独立集，维持叶子组结构）；引用变化时覆写脚本须实跑回归（含链式代理），引用序为独立集在前、主本在后。**脚本回归用例细则（2026-12-07 增补，不单独计数）**：覆写脚本改动须实跑以下用例——
+  - 同名不同服务器节点全部保留（第二台按最终名改名、不丢弃）；
+  - proxy-provider 的 override.dialer-proxy 引用在节点改名时同步改指；
+  - 节点名与保留名碰撞时改名不错位；
+  - 链式中转被改名时链不断且中转不进策略组；
+  - 引用全环时回退全节点进组防空组；
+  - 无同名输入时产物与上一版逐字段一致。
+  - 用例基线：MihomoOverride.js v1.3.44 修复时的 6 组实跑用例。
 6. **受阻来源处置**：来源暂时取不到数据的，只登记监控、不强行突破；取不到不等于作者不活跃、也不等于没有更新。（标注：「取不到不等于不活跃」与形式检查第 13 项共用同一判据，对象不同，不重复立规。）
