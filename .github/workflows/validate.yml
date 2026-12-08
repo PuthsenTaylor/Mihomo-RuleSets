@@ -16,8 +16,8 @@ jobs:
         run: pip install --require-hashes -r scripts/requirements-ci.txt
       - name: 全量校验（头注条数 / 结构 / CIDR / 跨集冲突）
         run: python3 scripts/validate.py
-              - name: 负例自测（坏 YAML / 坏 CIDR / 未登记遮蔽须判 FAIL）
-                      run: python3 tests/selftest.py
+      - name: 负例自测（坏 YAML / 坏 CIDR / 未登记遮蔽须判 FAIL）
+        run: python3 tests/selftest.py
       - name: 内核实载（Mihomo v1.19.34，运行时计数对账）
         run: |
           curl -sL -o /tmp/mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz
