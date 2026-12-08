@@ -1,21 +1,59 @@
 #!/usr/bin/env python3
-"""Mihomo-RuleSets 公开校验脚本（标准库，无第三方依赖）。
+"""Mihomo-RuleSets 公开校验脚本。
 
 在仓库检出目录运行：
-    python3 scripts/validate.py              # 头注条数 vs payload 实数 + 集内查重
+    python3 scripts/validate.py              # 全量校验（见下）
     python3 scripts/validate.py --checksums  # 逐文件输出 SHA-256 校验和
 
-校验口径：每份规则文件头注写明的「共 N 条」，必须与 payload 段的条目行数
-逐一相等；同一文件内不得有完全重复的条目行。任一不过，退出码为 1。
+校验内容：
+  1. 头注条数：每份文件头注写明的「共 N 条」与 payload 实数逐一相等。
+  2. 集内查重：同一文件内不得有完全重复的条目。
+  3. YAML 结构：文件须能被 YAML 解析，顶层为含 payload 列表的映射，
+     每条为字符串且规则类型在白名单内。无 PyYAML 时降级为严格行格式
+     校验并明确提示（不静默跳过）；CI 会安装 PyYAML 做真解析。
+  4. 条目合法性：IP-CIDR 须为规范网络地址（ipaddress 严格解析，
+     含 IPv6），其余类型值不得为空或含空白（PROCESS-NAME 的桌面
+     进程名可含空格，如 GitHub Desktop）。
+  5. 跨集冲突：跨文件精确重复与 IP 段跨文件包含关系默认判失败，
+     仅下述「设计内重合登记」放行。
+
+设计内重合登记（放行依据，新增登记须有设计依据并注明）：
+  A. 同一厂商目录内的精确重复：提取集模型下，厂商父集与其自家提取
+     子集同目录并存、条目重合属设计内（如 Google 与 YouTube/Gemini/
+     YTMusic、Meta 与 Instagram/WhatsApp/Muse、Twitter 与 Grok、
+     Github 与 Copilot）。跨厂商目录的精确重复不放行。
+  B. IP 包含唯一登记：Spotify_IP 的条目落在 Google_IP 段内
+     （Spotify 的 4 条 /32 托管于 Google Cloud，已实证；配置中
+     Spotify 块先行命中）。其余跨文件 IP 包含/相等一律不放行。
+
+任一校验不过，退出码为 1。
 """
 import argparse
 import hashlib
+import ipaddress
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
 
+try:
+    import yaml
+except ImportError:
+    yaml = None
+
 HEADER_COUNT = re.compile(r"共\s*(\d+)\s*条")
-ENTRY = re.compile(r"^\s+-\s+\S")
+ENTRY_LINE = re.compile(r"^\s+-\s+(\S.*)$")
+
+# 仓内规则文件实际出现的规则类型（2026-12-09 全仓实读归纳）。
+# IP-ASN / PROCESS-PATH 不入 classical 集（IP-ASN 入集会整集加载为零），
+# 故不在白名单内：文件中出现即判失败。
+RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR",
+              "PROCESS-NAME", "AND"}
+
+# 登记 B：(被包含文件, 包含文件)
+CONTAINMENT_ALLOWANCES = {
+    ("Spotify/Spotify_IP.yaml", "Google/Google_IP.yaml"),
+}
 
 
 def rule_files(root: Path):
@@ -24,6 +62,39 @@ def rule_files(root: Path):
         if p.name.endswith(("_Domain.yaml", "_Process.yaml", "_IP.yaml")):
             files.append(p)
     return files
+
+
+def line_entries(text: str):
+    return [m.group(1).strip() for line in text.splitlines()
+            if (m := ENTRY_LINE.match(line))]
+
+
+def check_entry(entry: str):
+    """返回错误字符串或 None。"""
+    if entry.startswith("AND,"):
+        if not re.fullmatch(r"AND,\(\(.+\)\)", entry):
+            return "AND 复合规则格式不合法"
+        inner = re.findall(r"\(([A-Z-]+),", entry)
+        bad = [t for t in inner if t not in RULE_TYPES and t != "AND"]
+        if bad:
+            return f"AND 内层规则类型不在白名单：{bad}"
+        return None
+    if "," not in entry:
+        return "条目缺少类型分隔符"
+    rtype, value = entry.split(",", 1)
+    if rtype not in RULE_TYPES:
+        return f"规则类型不在白名单：{rtype}"
+    if not value:
+        return "条目值为空"
+    # PROCESS-NAME 的桌面进程名可含空格（如 GitHub Desktop），其余类型不许
+    if rtype != "PROCESS-NAME" and any(c.isspace() for c in value):
+        return "条目值含空白"
+    if rtype == "IP-CIDR":
+        try:
+            ipaddress.ip_network(value)  # 严格：主机位须为零
+        except ValueError as e:
+            return f"IP-CIDR 非法或非规范网络地址：{e}"
+    return None
 
 
 def main() -> int:
@@ -41,24 +112,101 @@ def main() -> int:
             digest = hashlib.sha256(p.read_bytes()).hexdigest()
             print(f"{digest}  {p.relative_to(root)}")
         return 0
+
+    if yaml is None:
+        print("提示：未安装 PyYAML，YAML 结构校验降级为严格行格式校验；"
+              "其余校验照常执行。", file=sys.stderr)
+
     failures = 0
     total = 0
+    all_entries = {}   # rel -> [entry, ...]
+    nets = []          # (rel, ip_network, raw)
     for p in files:
+        rel = str(p.relative_to(root))
         text = p.read_text(encoding="utf-8")
-        lines = text.splitlines()
+        errors = []
         header_n = None
-        for line in lines[:5]:
+        for line in text.splitlines()[:5]:
             m = HEADER_COUNT.search(line)
             if m:
                 header_n = int(m.group(1))
                 break
-        entries = [l.strip() for l in lines if ENTRY.match(l)]
+        entries = line_entries(text)
+        # 3. YAML 结构
+        if yaml is not None:
+            try:
+                doc = yaml.safe_load(text)
+            except yaml.YAMLError as e:
+                errors.append(f"YAML 解析失败：{e}")
+                doc = None
+            if doc is not None:
+                if not isinstance(doc, dict) or not isinstance(doc.get("payload"), list):
+                    errors.append("顶层结构不是含 payload 列表的映射")
+                elif [str(x) for x in doc["payload"]] != entries:
+                    errors.append("YAML payload 与行格式条目不一致")
+        else:
+            if "payload:" not in text:
+                errors.append("缺少 payload: 段（降级行格式校验）")
+        # 1. 头注条数
+        if header_n != len(entries):
+            errors.append(f"头注 {header_n} != 实数 {len(entries)}")
+        # 2. 集内查重
         dup = len(entries) - len(set(entries))
+        if dup:
+            errors.append(f"集内重复 {dup} 条")
+        # 4. 条目合法性
+        for e in entries:
+            err = check_entry(e)
+            if err:
+                errors.append(f"{e}：{err}")
+            if e.startswith("IP-CIDR,"):
+                try:
+                    nets.append((rel, ipaddress.ip_network(e.split(",", 1)[1]), e))
+                except ValueError:
+                    pass  # 已在上方报错
+        all_entries[rel] = entries
         total += len(entries)
-        ok = header_n == len(entries) and dup == 0
-        if not ok:
+        if errors:
             failures += 1
-        print(f"{'OK ' if ok else 'FAIL'} {p.relative_to(root)}: 头注 {header_n} / 实数 {len(entries)} / 重复 {dup}")
+            print(f"FAIL {rel}:")
+            for err in errors:
+                print(f"  - {err}")
+        else:
+            print(f"OK  {rel}: 头注 {header_n} / 实数 {len(entries)} / 重复 0")
+
+    # 5. 跨集冲突
+    cross_errors = []
+    occ = defaultdict(set)
+    for rel, entries in all_entries.items():
+        for e in set(entries):
+            occ[e].add(rel)
+    for e, fs in sorted(occ.items()):
+        if len(fs) > 1 and len({f.split("/")[0] for f in fs}) > 1:
+            cross_errors.append(f"跨厂商目录精确重复：{e} 出现在 {sorted(fs)}")
+    # IP 包含：按 (版本, 起始地址) 排序后线性扫描包含关系
+    nets_sorted = sorted(nets, key=lambda x: (x[1].version,
+                                               int(x[1].network_address),
+                                               -x[1].prefixlen))
+    for i, (f1, n1, r1) in enumerate(nets_sorted):
+        for f2, n2, r2 in nets_sorted[i + 1:]:
+            if n2.version != n1.version or int(n2.network_address) > int(n1.broadcast_address):
+                break
+            if f1 == f2:
+                continue
+            if n2.subnet_of(n1):
+                pair = (f2, f1)  # (被包含文件, 包含文件)
+                if n1 == n2:
+                    # 跨文件相等：同目录按登记 A 处理，其余按包含登记
+                    if f1.split("/")[0] == f2.split("/")[0]:
+                        continue
+                if pair not in CONTAINMENT_ALLOWANCES:
+                    cross_errors.append(
+                        f"未登记的跨文件 IP 包含：{r2}（{f2}）落在 {r1}（{f1}）内")
+    for err in cross_errors:
+        print(f"FAIL 跨集冲突: {err}")
+    if cross_errors:
+        failures += 1
+
     print(f"共 {len(files)} 份文件、{total} 条；失败 {failures} 份。")
     return 1 if failures else 0
 

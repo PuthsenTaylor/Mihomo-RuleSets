@@ -13,7 +13,7 @@
 - **双闸过滤**：进门有两道闸。误杀闸拦下多租户共用平台的整段与泛关键词，免得伤及无辜；无用闸拦下被宽条目遮蔽的冗余，和早已关停的服务留下的死条目。
 - **每日巡检**：每天 08:00（CST），巡检各来源作者的更新，方式见「更新与维护机制」。
 - **方法公开**：这座城怎么建、怎么守，不藏着。完整的维护方法与检查清单，都在 [MAINTENANCE.md](MAINTENANCE.md) 里，任人翻看。
-- **可复现校验**：条数与头注的对账脚本在 [scripts/validate.py](scripts/validate.py)，公开可跑；版本演变记在 [CHANGELOG.md](CHANGELOG.md) 里。
+- **可复现校验**：校验脚本在 [scripts/validate.py](scripts/validate.py)，公开可跑，查头注条数、YAML 结构、CIDR 合法性与跨集冲突；CI 另跑内核实载对账运行时计数。版本演变记在 [CHANGELOG.md](CHANGELOG.md) 里。
 
 ## 分流理念
 
@@ -115,7 +115,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 手动引用多集时，顺序照下面写死，先命中者为准，错序即错结果。这就是配套三件套现行 72 条的骨架：
 
 1. LAN 前置：LAN_Domain、LAN_IP 先行，落 DIRECT。
-2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部顺序固定：_Process → 父集 _Domain → 子集 _Domain（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）→ _IP → 该集的 IP-ASN / GEOSITE / GEOIP（各集按现行配置原序）。子集不在三件套 72 条内（72 条只含父集），手动引用时子集 _Domain 插在父集 _Domain 之后。
+2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部，父集顺序固定：_Process → _Domain → _IP → 该集的 IP-ASN / GEOSITE / GEOIP（各集按现行配置原序）。子集（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）不在三件套 72 条内（72 条只含父集）；手动引用时，子集要走与父集不同的出口，须整组排在父集之前（与各集示例「独立集在前、主本在后」一致），否则会被父集先命中；子集与父集同出口时，顺序不影响结果。
 3. TikTok 块必须在国内直连块之前：两边共用的字节根域，先由 TikTok 按区域限定与精确条目挑走海外的份，剩下的才归国内直连。
 4. 国内直连块：DD_Process → DD_Domain → DD_IP → IP-ASN,132203 → GEOSITE,cn → GEOIP,CN。
 5. Github 块排在国内直连块之后，保 bybit-exchange.github.io 等条目先落直连。
