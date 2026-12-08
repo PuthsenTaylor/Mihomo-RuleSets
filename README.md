@@ -3,7 +3,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/PuthsenTaylor/Mihomo-RuleSets)](https://github.com/PuthsenTaylor/Mihomo-RuleSets/commits/main)
 ![Format](https://img.shields.io/badge/Mihomo-classical%20rule--provider-blue)
 
-这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，没有一条是凭空自建的。52 份文件，15,249 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
+这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，没有一条是凭空自建的。52 份文件，15,251 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
 
 文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`
 
@@ -79,7 +79,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 ## 文件清单
 
-全仓 52 份规则文件，共 15,249 条，按服务分为 14 个文件夹。
+全仓 52 份规则文件，共 15,251 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -100,7 +100,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 | [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全量主本与 X 全球 IP 地址段；Grok 另有独立集可单独分流，想送去 AI 组改一行落点即可 |
 | [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（域名与进程，无 IP 层）；Copilot 另有独立集可单独分流或改指 AI 组，其 CLI 进程名与微软 Copilot 撞名故无进程层 |
 | [AI](AI/) | AI_Domain v2.5.20、AI_Process v1.0.4、AI_IP v2.5.1 | 220 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.27、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,273 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.28、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,275 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
 
 ## 手动接入：rule-provider
 
