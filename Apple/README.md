@@ -1,6 +1,6 @@
 # Apple
 
-苹果的世界自成一体。iCloud、App Store、Apple Music、Apple TV、Beats 等全线服务，域名 885 条收在一份里；进程 19 条，一份名单同时管 Android、macOS 与 Windows 三端；IP 只有 11 条，其中一条就是整个 17.0.0.0/8。三份文件，915 条，都落到 Apple 组。
+如果说谷歌是一片海，苹果就是一块地，有墙，有界，寸土都登记在同一个名下。这一集只有三份文件，915 条。域名 885 条，iCloud、App Store、Apple Music、Apple TV、Beats 等全线服务都在墙内，自成一个世界，不与外人混居。进程 19 条，一份名单管三个平台：Android 的包名、macOS 与 Windows 的进程名并排写着，像同一户人家的三种口音。IP 最耐人寻味，只有 11 条。其中一条，是整个 17.0.0.0/8，一千六百多万个地址，整段登记在苹果名下，一张地契，圈起一整块领地。所以这一集的 IP 不必多，11 条就够了：地是整块的，界碑自然稀少。三份文件，915 条，最后都归到 Apple 组。
 
 ## 文件
 
@@ -11,6 +11,8 @@
 | [Apple_IP.yaml](Apple_IP.yaml) | 11 | 苹果全球 IP 地址段 |
 
 ## 引用示例
+
+三份文件全引的写法如下。进程在前，域名次之，IP 殿后，是分流的先后，照抄即可。
 
 ```yaml
 rule-providers:
@@ -42,11 +44,11 @@ rules:
   - RULE-SET,Apple_IP,Apple
 ```
 
-给本集 IP 文件配 no-resolve 与否，答案写在根 README「手动接入」的口径段里。
+本集 IP 文件配不配 no-resolve，根 README「手动接入」的口径段里写得明白，如律例在册，照那段办。
 
 ## 注意
 
-- IP 名单里躺着 17.0.0.0/8——那是苹果登记在自己名下的整段地址，所以整段收录、不逐段拆。
-- 进程名单一份同时管三端：Android 包名、macOS 与 Windows 进程名并排收，开启方式见根 README「进程规则怎么生效」，且 find-process-mode 不能是 off。
+- IP 名单里躺着整个 17.0.0.0/8。那是苹果登记在自己名下的整段地址，一张地契圈起来的地，所以整段收录，不逐段拆分，拆了反而失了真。
+- 进程名单一份管三端：Android 包名、macOS 与 Windows 进程名并排收着。生效的前提写在根 README「进程规则怎么生效」，find-process-mode 不能停在 off 那一档。
 
-从苹果这本返回，去 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 看其余分类。还想接着翻？下一本是 [Netflix](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Netflix) — 域名只有 33 条，IP 却有 1,121 条，还收着 Fast.com 的测速。
+从这块有墙的地里出来，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 看看全貌。下一本是 [Netflix](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Netflix)，又是一种活法：域名只有 33 条，IP 却有 1,121 条，还收着 Fast.com 的测速。那一集的天下，大半不在台面上，而在水底下。
