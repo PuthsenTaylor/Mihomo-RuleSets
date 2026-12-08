@@ -87,20 +87,20 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
-| [LAN](LAN/) | LAN_Domain v2.5.6、LAN_IP v2.5.1 | 182 | 局域网本地域名与私有、保留等 IP 地址段 |
+| [LAN](LAN/) | LAN_Domain v2.5.6、LAN_IP v2.5.1 | 182 | 局域网本地域名、路由器管理域名、本地服务发现与反向解析域名，及私有、保留、环回、链路本地等地址段，全指向 DIRECT |
 | [Google](Google/) | Google_Domain v2.5.18、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,950 | 谷歌全量主本与全家共用 IP 段；YouTube、Gemini、YouTube Music 另有独立集（域名与进程）可单独分流 |
-| [Apple](Apple/) | Apple_Domain v2.5.13、Apple_Process v1.0.1、Apple_IP v2.5.1 | 915 | iCloud、App Store、Apple Music 等苹果全线服务与苹果全球 IP 地址段 |
-| [Netflix](Netflix/) | Netflix_Domain v2.5.3、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,157 | Netflix、Fast.com 等奈飞服务、奈飞全线应用进程与奈飞全球 IP 地址段 |
-| [Disney](Disney/) | Disney_Domain v2.5.9、Disney_Process v1.0.0 | 223 | Disney+、Hulu、ESPN、Marvel 等迪士尼家族服务与迪士尼全线应用进程 |
-| [Emby](Emby/) | Emby_Domain v2.5.6、Emby_Process v1.0.2 | 19 | Emby 官方服务与 Infuse、VidHub 等第三方客户端服务域名及应用进程 |
-| [TikTok](TikTok/) | TikTok_Domain v2.5.7、TikTok_Process v1.0.1 | 276 | TikTok、CapCut、BytePlus 等字节跳动海外服务及全球共用基础设施 |
-| [Spotify](Spotify/) | Spotify_Domain v2.5.5、Spotify_Process v1.0.2、Spotify_IP v2.5.1 | 43 | Spotify、Spotify for Creators（原 Anchor）等服务、Spotify 全线应用进程与 Spotify 全球 IP 地址段 |
-| [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与 Telegram 全球 IP 地址段 |
-| [Meta](Meta/) | Meta_Domain v2.5.9、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.3、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Meta 全线服务全量主本，Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流，以及 Meta 全球 IP 地址段 |
-| [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter 全量主本，Grok（xAI）另有独立集可单独分流或改指 AI 组，X 与 Grok 全线应用进程，以及 X 全球 IP 地址段 |
-| [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本与全量进程集；Copilot 另有独立集可单独分流或改指 AI 组（Copilot 无独立进程集） |
-| [AI](AI/) | AI_Domain v2.5.19、AI_Process v1.0.4、AI_IP v2.5.1 | 219 | ChatGPT、Claude、Perplexity 等无总公司集的海外 AI 服务（全量收录）与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.26、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,272 | 国内主流厂商全量产品线与各行业头部服务的直连集 |
+| [Apple](Apple/) | Apple_Domain v2.5.13、Apple_Process v1.0.1、Apple_IP v2.5.1 | 915 | iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务与苹果全球 IP 地址段（含整个 17.0.0.0/8） |
+| [Netflix](Netflix/) | Netflix_Domain v2.5.3、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,157 | Netflix、Fast.com 等奈飞服务与全线应用进程，投递流量主要靠 1,121 条全球 IP 地址段承载 |
+| [Disney](Disney/) | Disney_Domain v2.5.9、Disney_Process v1.0.0 | 223 | Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务与全线应用进程（无 IP 层，投递多借共享 CDN） |
+| [Emby](Emby/) | Emby_Domain v2.5.6、Emby_Process v1.0.2 | 19 | Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端的服务域名及应用进程（全仓最小，分流主力是进程） |
+| [TikTok](TikTok/) | TikTok_Domain v2.5.7、TikTok_Process v1.0.1 | 276 | TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施（防漏等级全仓最高；无 IP 层，由 ASN 直达行与 GEOIP 接应） |
+| [Spotify](Spotify/) | Spotify_Domain v2.5.5、Spotify_Process v1.0.2、Spotify_IP v2.5.1 | 43 | Spotify、Spotify for Creators（原 Anchor）等服务、全线应用进程与 4 条全球 IP 地址段（三层齐全的集里最小） |
+| [Telegram](Telegram/) | Telegram_Domain v2.5.2、Telegram_Process v1.0.0、Telegram_IP v2.5.7 | 55 | Telegram、Telegra.ph、Fragment、TON 等服务与全球 IP 地址段，进程以第三方客户端为主 |
+| [Meta](Meta/) | Meta_Domain v2.5.9、Instagram_Domain v1.0.0、WhatsApp_Domain v1.0.0、Muse_Domain v1.0.0、Meta_IP v2.5.7、Meta_Process v1.0.3、Instagram_Process v1.0.0、WhatsApp_Process v1.0.0、Muse_Process v1.0.0 | 790 | Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全线服务全量主本与全家共用 IP 段；Instagram、WhatsApp、Muse（Meta AI）另有独立集可单独分流 |
+| [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全量主本与 X 全球 IP 地址段；Grok 另有独立集可单独分流，想送去 AI 组改一行落点即可 |
+| [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（域名与进程，无 IP 层）；Copilot 另有独立集可单独分流或改指 AI 组，其 CLI 进程名与微软 Copilot 撞名故无进程层 |
+| [AI](AI/) | AI_Domain v2.5.19、AI_Process v1.0.4、AI_IP v2.5.1 | 219 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务与全线官方应用进程 |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.26、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,272 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
 
 ## 手动接入：rule-provider
 
