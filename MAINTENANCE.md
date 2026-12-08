@@ -86,11 +86,11 @@
   - tongcheng.com：同程 2011 年购回品牌双拼域名有公开记载；销项核实时 NS 委托至同程艺龙自有 GSLB 节点 tcylgslb.com，其后 NS 已迁至 DNSPod，属托管变更、归属无反证。
   - vipshop.com：HTTPS 跳转唯品会主域 vip.com + 自有 NS ns*.vipshop.com。
   - ireader.com：掌阅官方应用 Google Play 上架页指名官网 www.ireader.com 与 support@ireader.com、站内即掌阅书城，非凭相似名带入。
-- 仍挂起 4 项（证据未闭环、不得自动带入）：
-  - beike.com：贝壳官方域名为 ke.com，本域归属无硬证据。
-  - yanxuan.com：网易严选官方域名为 you.163.com，仅第三方博客提及，无备案、跳转或 NS 硬证据。
-  - wemeet.com：腾讯会议官方域名为 meeting.tencent.com 与 voovmeeting.com，本域现为无关展会平台站，无腾讯会议归属证据。
-  - zhunaer.com：NS 指向虚拟主机商停放页，无去哪儿归属证据。
+- 原挂起 4 项已于 2026-12-08 逐项深挖结案，全部不收（上游带回也不得自动并入）：
+  - beike.com：站点实取为北京市北科数字医疗技术有限公司官网（京ICP备13016870号-1），与贝壳找房无关、仅名称相近；贝壳官方域名为 ke.com。不收。
+  - yanxuan.com：网易严选官方域名为 you.163.com（应用商店在架页明示）；本域现行无解析、无 NS 委托，无网易归属证据。不收。
+  - wemeet.com：腾讯会议官方域名为 meeting.tencent.com 与 voovmeeting.com；本域现行站点为 WEMEET PTE. LTD.（新加坡）的会议 AI 翻译平台，与腾讯会议无关。不收。
+  - zhunaer.com：现行 CNAME 至虚拟主机商共享主机（vhostgo），属停放状态，无去哪儿归属证据。不收。
 - 误传包名 cn.12306.rails12306 维持弃置（铁路 12306 官方包名为已在册的 com.MobileTicket）。
 
 **DD 收录口径定版（2026-12-06 用户裁定，终版）**：
