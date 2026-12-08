@@ -1,6 +1,6 @@
 # Twitter
 
-这一集是 X 的主场，Grok 寄住在里面。X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务域名 32 条、进程 3 条、IP 17 条，是全量主本；Grok 按点名另提了一份独立集，域名 5 条、进程 1 条，想送去 AI 组改一行落点即可。它没有自家 IP 名单，地址流量暂时寄在 Twitter_IP 名下。五份文件，58 条，都落到 Twitter 组。
+这一集是 X 的主场，Grok 是寄住在里面的客人。五份文件，58 条。主本是全量的：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务，域名 32 条、进程 3 条、IP 17 条，主人的家当，一件不少。客人另有一份自己的行李：Grok 按点名从主本里提了一份独立集，域名 5 条、进程 1 条，想送去 AI 组，改一行落点即可。只是客人没有自己的地址名单，它没有自家宣告段，地址流量暂时寄在 Twitter_IP 名下，如借住的人共用主人的门牌。五份文件，58 条，都落到 Twitter 组。
 
 ## 文件
 
@@ -14,9 +14,11 @@
 
 ## 无此层
 
-Grok 缺 IP 层：它没有自家宣告段，它的地址流量暂时寄在 Twitter_IP 名下。
+Grok 缺的正是 IP 层。它没有自家宣告段，地址流量暂时寄在 Twitter_IP 名下。独立集三层，它只有域名与进程两层，余下一层，借主本的用。
 
 ## 引用示例
+
+五份文件若要全引，写法如下。独立集在前，主本在后，是分流的先后，照抄即可。
 
 ```yaml
 rule-providers:
@@ -64,11 +66,11 @@ rules:
   - RULE-SET,Twitter_IP,Twitter
 ```
 
-Twitter 与 Grok 各文件的 no-resolve 细节，根 README「手动接入」口径段有统一说法。
+这五份文件的 no-resolve 细节，根 README「手动接入」口径段有统一说法，如律例在册，照那段办。
 
 ## 注意
 
-- Grok 是按用户点名单独立成集的，想把它送去 AI 组，改它那行规则的落点便是。
-- 进程名单只有寥寥几条，它们的生效办法在根 README「进程规则怎么生效」，find-process-mode 记得不要拨到 off。
+- Grok 是按点名单独立成集的，想把它送去 AI 组，改它那行规则的落点便是。
+- 进程名单只有寥寥几条，生效办法在根 README「进程规则怎么生效」，find-process-mode 不要拨到 off 那一档。
 
-X 这本合上，去 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 找下一本。下一本是 [Github](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Github) — 70 条域名装下 GitHub 全量服务，Copilot 还单有一份 15 条的独立集。
+X 这一本合上，去 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 找下一本。下一本是 [Github](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Github)：域名主本 70 条，装着代码托管与 API、GitHub Pages、容器镜像、企业云、状态页等全量服务，Copilot 还单有一份 15 条的独立集，同样可以改指 AI 组。
