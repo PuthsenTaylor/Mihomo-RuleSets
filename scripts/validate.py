@@ -14,8 +14,8 @@
   4. 条目合法性：IP-CIDR 须为规范网络地址（ipaddress 严格解析，
      含 IPv6），其余类型值不得为空或含空白（PROCESS-NAME 的桌面
      进程名可含空格，如 GitHub Desktop）。
-  5. 跨集冲突：跨文件精确重复与 IP 段跨文件包含关系默认判失败，
-     仅下述「设计内重合登记」放行。
+  5. 跨集冲突：跨文件精确重复、IP 段跨文件包含、域名后缀/关键词
+     跨目录遮蔽默认判失败，仅下述「设计内重合登记」放行。
 
 设计内重合登记（放行依据，新增登记须有设计依据并注明）：
   A. 同一厂商目录内的精确重复：提取集模型下，厂商父集与其自家提取
@@ -25,6 +25,21 @@
   B. IP 包含唯一登记：Spotify_IP 的条目落在 Google_IP 段内
      （Spotify 的 4 条 /32 托管于 Google Cloud，已实证；配置中
      Spotify 块先行命中）。其余跨文件 IP 包含/相等一律不放行。
+  C. 域名遮蔽登记（后缀/关键词跨目录覆盖，同目录内属提取集模型
+     设计内、直接放行）：
+     - DD 的 pstatp.com、volces.com 后缀覆盖 TikTok 集条目：TikTok
+       块在配置中排在 DD 块之前先命中，遮蔽不生效（字节共享基础
+       设施条目）。
+     - DD 的 qq.com 后缀覆盖 LAN 的 localhost.*.qq.com 条目：LAN
+       与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。
+     - Github 的 github.io 后缀覆盖 DD 的 bybit-exchange.github.io：
+       DD 块排在 Github 块之前先命中，遮蔽不生效。
+     - TikTok_Process 的 AND 内层 pstatp.com 条件覆盖 DD 的
+       pstatp.com 后缀：该条件只对 TikTok 应用进程生效，属防漏
+       口径（TikTok 流量不得直连），DD 后缀对其余流量照常生效。
+     - Telegram 的 telegram 关键词覆盖 Meta 的 instanttelegram.com：
+       该域名属 Meta 防御注册、留 Meta 集，关键词抢先为已登记的
+       知悉格局。
 
 任一校验不过，退出码为 1。
 """
@@ -53,6 +68,25 @@ RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR",
 # 登记 B：(被包含文件, 包含文件)
 CONTAINMENT_ALLOWANCES = {
     ("Spotify/Spotify_IP.yaml", "Google/Google_IP.yaml"),
+}
+
+INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
+
+# 登记 C：域名遮蔽放行，键为 (覆盖文件, 覆盖条目, 被覆盖顶层目录)。
+# 依据见文件头注登记 C，新增登记须逐项注明依据。
+SHADOW_ALLOWANCES = {
+    ("Domestic-Direct/Domestic-Direct_Domain.yaml",
+     "DOMAIN-SUFFIX,pstatp.com", "TikTok"),
+    ("Domestic-Direct/Domestic-Direct_Domain.yaml",
+     "DOMAIN-SUFFIX,volces.com", "TikTok"),
+    ("Domestic-Direct/Domestic-Direct_Domain.yaml",
+     "DOMAIN-SUFFIX,qq.com", "LAN"),
+    ("Github/Github_Domain.yaml",
+     "DOMAIN-SUFFIX,github.io", "Domestic-Direct"),
+    ("TikTok/TikTok_Process.yaml",
+     "DOMAIN-SUFFIX,pstatp.com", "Domestic-Direct"),
+    ("Telegram/Telegram_Domain.yaml",
+     "DOMAIN-KEYWORD,telegram", "Meta"),
 }
 
 
@@ -202,6 +236,62 @@ def main() -> int:
                 if pair not in CONTAINMENT_ALLOWANCES:
                     cross_errors.append(
                         f"未登记的跨文件 IP 包含：{r2}（{f2}）落在 {r1}（{f1}）内")
+    # 域名遮蔽：抽取域名条目（含 AND 复合规则的内层域名条件）
+    dom = []  # (rel, 类型, 值, 原条目)
+    for rel, entries in all_entries.items():
+        for e in entries:
+            if e.startswith("AND,"):
+                for t, v in INNER_DOMAIN.findall(e):
+                    if t in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+                        dom.append((rel, t, v, e))
+            elif "," in e:
+                t, v = e.split(",", 1)
+                if t in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+                    dom.append((rel, t, v, e))
+    # 后缀遮蔽：DOMAIN-SUFFIX 覆盖其自身及全部子域名（按祖先后缀查表）
+    suffix_map = defaultdict(list)
+    for rel, t, v, raw in dom:
+        if t == "DOMAIN-SUFFIX":
+            suffix_map[v].append((rel, raw))
+    shadow_seen = set()
+    for rel_b, t_b, v_b, raw_b in dom:
+        if t_b == "DOMAIN-KEYWORD":
+            continue
+        parts = v_b.split(".")
+        for i in range(len(parts)):
+            s = ".".join(parts[i:])
+            for rel_a, raw_a in suffix_map.get(s, []):
+                if rel_a == rel_b or raw_a == raw_b:
+                    continue  # 同文件不查；与覆盖条目完全相同的归精确重复查
+                key = (rel_a, raw_a, rel_b, raw_b)
+                if key in shadow_seen:
+                    continue
+                shadow_seen.add(key)
+                if rel_a.split("/")[0] == rel_b.split("/")[0]:
+                    continue  # 同目录：提取集模型设计内
+                allow = (rel_a, f"DOMAIN-SUFFIX,{s}",
+                         rel_b.split("/")[0])
+                if allow not in SHADOW_ALLOWANCES:
+                    cross_errors.append(
+                        f"未登记的跨集域名后缀遮蔽：DOMAIN-SUFFIX,{s}"
+                        f"（{rel_a}）覆盖 {raw_b}（{rel_b}）")
+    # 关键词遮蔽：DOMAIN-KEYWORD 是被覆盖域名值的子串，单独一类
+    for rel_a, t_a, v_a, raw_a in dom:
+        if t_a != "DOMAIN-KEYWORD":
+            continue
+        for rel_b, t_b, v_b, raw_b in dom:
+            if rel_a == rel_b or t_b == "DOMAIN-KEYWORD":
+                continue
+            if v_a not in v_b:
+                continue
+            if rel_a.split("/")[0] == rel_b.split("/")[0]:
+                continue  # 同目录：提取集模型设计内
+            allow = (rel_a, f"DOMAIN-KEYWORD,{v_a}",
+                     rel_b.split("/")[0])
+            if allow not in SHADOW_ALLOWANCES:
+                cross_errors.append(
+                    f"未登记的跨集关键词遮蔽：DOMAIN-KEYWORD,{v_a}"
+                    f"（{rel_a}）覆盖 {raw_b}（{rel_b}）")
     for err in cross_errors:
         print(f"FAIL 跨集冲突: {err}")
     if cross_errors:

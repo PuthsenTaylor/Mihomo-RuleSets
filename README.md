@@ -13,7 +13,7 @@
 - **双闸过滤**：进门有两道闸。误杀闸拦下多租户共用平台的整段与泛关键词，免得伤及无辜；无用闸拦下被宽条目遮蔽的冗余，和早已关停的服务留下的死条目。
 - **每日巡检**：每天 08:00（CST），巡检各来源作者的更新，方式见「更新与维护机制」。
 - **方法公开**：这座城怎么建、怎么守，不藏着。完整的维护方法与检查清单，都在 [MAINTENANCE.md](MAINTENANCE.md) 里，任人翻看。
-- **可复现校验**：校验脚本在 [scripts/validate.py](scripts/validate.py)，公开可跑，查头注条数、YAML 结构、CIDR 合法性与跨集冲突；CI 另跑内核实载对账运行时计数。版本演变记在 [CHANGELOG.md](CHANGELOG.md) 里。
+- **可复现校验**：校验脚本在 [scripts/validate.py](scripts/validate.py)，公开可跑，查头注条数、YAML 结构、CIDR 合法性与跨集冲突（含域名后缀/关键词遮蔽）；CI 另跑内核实载对账运行时计数。版本演变记在 [CHANGELOG.md](CHANGELOG.md) 里。
 
 ## 分流理念
 
