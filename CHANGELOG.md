@@ -4,6 +4,7 @@
 
 ## 2026-12-09
 
+- 落地记录（补记）：CI 钉版工作流已由提交 cb17da0 经网页端提交入仓，Actions validate #6 成功；第二轮的 CI 工作流（Actions 完整 SHA 与内核实载步）已由提交 038e446 经网页端提交入仓，Actions validate #4 成功。本文件第二轮、第三轮条目中「待经网页端提交后生效」的表述，以本条为准。规则条目未动。
 - 第三轮收尾（按评价方第二次复看）：校验脚本 scripts/validate.py 新增域名遮蔽检查——DOMAIN-SUFFIX 对跨目录条目的后缀覆盖与 DOMAIN-KEYWORD 关键词遮蔽，设计内放行登记六项（DD 的 pstatp.com、volces.com 覆盖 TikTok 集，DD 的 qq.com 覆盖 LAN，Github 的 github.io 覆盖 DD，TikTok 进程 AND 内层条件覆盖 DD，Telegram 关键词覆盖 Meta 的 instanttelegram.com），同目录内覆盖属提取集模型设计内；全仓实测跨目录遮蔽 20 对全有登记依据、无真冲突。CI 工作流余下三处浮动版本钉死（PyYAML 6.0.4、Python 3.13.18、运行镜像 ubuntu-24.04）的备稿已备妥，工作流文件因 GitHub App 无 workflows 权限，待经网页端提交后生效。规则条目未动。
 - 第二轮整改（按评价方复看）：根 README 子集引用顺序表述更正——子集要走与父集不同的出口时须排在父集之前（与各集示例「独立集在前、主本在后」一致），同出口时顺序不影响结果；本文件上一条中「插在父集 _Domain 之后」的记述以本条为准。校验脚本 scripts/validate.py 增强：新增 YAML 结构解析、CIDR 合法性与跨集冲突检查（设计内重合登记放行：同厂商目录内父集与提取子集的精确重复、Spotify_IP 落在 Google_IP 段内）。CI 工作流固定 Actions 完整 SHA 并新增内核实载步（Mihomo v1.19.34，运行时计数与文件实数对账）；工作流文件因 GitHub App 无 workflows 权限，待经网页端提交后生效。规则条目未动。
 - 文字精度修订（按独立复核）：根 README 引用顺序块内尾序改准（_IP 之后为 IP-ASN / GEOSITE / GEOIP，各集按现行配置原序），并补注子集不在三件套 72 条内、手动引用时子集 _Domain 插在父集 _Domain 之后；IP 集来源与时效的方法句补回「或有登记依据」但书，与 MAINTENANCE 内容检查第 21 项一致；进程平台构成段为 293 条补注构成（292 条 PROCESS-NAME 与 1 条 AND 复合规则）；本文件 2026-12-08 条目中 CI 未入仓的表述同步更正为已入仓。规则条目未动。
