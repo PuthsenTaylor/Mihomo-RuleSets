@@ -1,12 +1,12 @@
 # AI
 
-这一集像一所专收无家可归者的客栈。三份文件，219 条，住进来的都有一个共同处境：没有总公司集可归。凡是能归回母公司的，都不在这里，Gemini 归 Google 集，Grok 归 Twitter 集，Copilot 归 Github 集，Muse 归 Meta 集，各有各的家门。留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务，域名 203 条；进程 14 条，都是安卓包名，含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等；IP 只有 2 条。客栈不大，规矩却只有一条：无家可归者进，有家可归者不进。三份文件，219 条，最终都归到 AI 组名下。
+这一集像一所专收无家可归者的客栈。三份文件，220 条，住进来的都有一个共同处境：没有总公司集可归。凡是能归回母公司的，都不在这里，Gemini 归 Google 集，Grok 归 Twitter 集，Copilot 归 Github 集，Muse 归 Meta 集，各有各的家门。留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务，域名 203 条；进程 14 条，都是安卓包名，含 ChatGPT、Claude、Perplexity、微软 Copilot、Manus 等；IP 只有 2 条。客栈不大，规矩却只有一条：无家可归者进，有家可归者不进。三份文件，220 条，最终都归到 AI 组名下。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [AI_Domain.yaml](AI_Domain.yaml) | 203 | 海外 AI 服务域名 |
+| [AI_Domain.yaml](AI_Domain.yaml) | 204 | 海外 AI 服务域名 |
 | [AI_Process.yaml](AI_Process.yaml) | 14 | 全线官方应用进程 |
 | [AI_IP.yaml](AI_IP.yaml) | 2 | 相关 IP 地址段 |
 
