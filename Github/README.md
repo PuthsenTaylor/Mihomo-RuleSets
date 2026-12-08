@@ -1,6 +1,6 @@
 # Github
 
-这一集只有域名和进程，没有 IP。GitHub 全量服务域名 70 条 — 代码托管与 API、GitHub Pages、容器镜像、企业云、状态页等都在里面，还含 Copilot、npm、Actions 制品存储等子服务；进程 3 条，是移动应用与 GitHub Desktop。Copilot 从主本里单拎出一份 15 条的独立集，只有域名：它的 CLI 进程名与微软 Copilot 撞名，分不出彼此，所以不建进程层。主本不建 IP 层，是因为它的地址与云厂商大段交叠、拆不出干净边界。三份文件，88 条，都落到 Github 组。
+在所有规则集里，这一集最像一间工坊。三份文件，88 条，做的都是同一件事的周边。域名主本 70 条，代码托管与 API、GitHub Pages、容器镜像、企业云、状态页，皆在其列，还含 Copilot、npm、Actions 制品存储等子服务；进程只有 3 条，是移动应用与 GitHub Desktop，如工坊门口挂着的几块牌子。后来，Copilot 从主本里单拎了出去，另成一份 15 条的独立集，只记域名，不记进程。这一集还有两处从一开始就空着：没有 IP 层，也没有 Copilot 的进程层。空着不是疏漏，是那两处的界实在划不出来。三份文件，88 条，最终都归到 Github 组名下。
 
 ## 文件
 
@@ -12,9 +12,11 @@
 
 ## 无此层
 
-这本有两处留白：主本不建 IP 层，因为它的地址与云厂商大段交叠、拆不出干净边界；Copilot 不建进程层，因为它的 CLI 进程名与微软 Copilot 撞名、分不出彼此。
+有人会问，这两处留白是怎么回事。主本不建 IP 层：GitHub 的地址与云厂商的大段地址彼此交叠，像两家共用一条河道，拆不出干净的边界，硬拆只能拆出假的来。Copilot 不建进程层：它的 CLI 进程名与微软 Copilot 撞了名，两个身影共用一个名字，分不出彼此。分不清的，就不强分，这是这两处留白的道理。
 
 ## 引用示例
+
+三份文件若要全引，写法如下。Copilot 独立集在前，主本在后，这顺序不是排版的讲究，而是分流的先后，照抄即可。
 
 ```yaml
 rule-providers:
@@ -46,11 +48,11 @@ rules:
   - RULE-SET,Github_Domain,Github
 ```
 
-Github 各文件带不带 no-resolve，统一听根 README「手动接入」口径段的安排。
+这三份文件带不带 no-resolve，根 README「手动接入」中有一段总交代，如律例在册，照那段办。
 
 ## 注意
 
-- github.io 是 GitHub 自家的托管平台，整段按平台归属留在域名名单里，这是它和多租户共用平台的区别所在。
-- Copilot 若想改道 AI 组，把示例里它那行规则的落点换过去就行；其余进程条目的生效门道在根 README「进程规则怎么生效」，find-process-mode 别设 off。
+- github.io 是 GitHub 自家的托管平台，整段按平台归属留在域名名单里。这正是它与多租户共用平台的区别所在：共用的平台不整段收，自家的平台整段留。
+- Copilot 若想改道 AI 组，把示例里它那行规则的落点换过去即可。其余进程条目的生效门道，根 README「进程规则怎么生效」中写得明白，find-process-mode 不能停在 off 那一档。
 
-GitHub 这本合上，[仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 见。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI) — 203 条域名收着没有总公司集的海外 AI 服务，IP 名单只有 2 条。
+这一集到此合上。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI)，与这间工坊全然不同：那一集只收没有总公司集可归的海外 AI 服务，域名 203 条，IP 却只有 2 条，薄得像两页附录，却谁也替代不了。
