@@ -62,7 +62,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
 - **IP 集的来源与时效**
-  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，他家宣告的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。
+  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
   独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
@@ -81,7 +81,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 本设置只影响 _Process 文件，_Domain 与 _IP 永远照常生效。Android 上进程名即应用包名，桌面端为程序进程名。
 
-各集进程条目的平台构成（2026-12-08 逐份实数：20 份 _Process 文件、293 条）：绝大多数是移动端应用包名。桌面与系统端进程名只在少数集里：Apple 19 条中，Android 包名 7 条，苹果系统端与 Windows 进程名 12 条；Emby 7 条中，Windows 进程名 2 条；Github 3 条中，桌面进程名 2 条；Google 主本 37 条中，Windows 进程名 1 条；Telegram 12 条中，桌面进程名 2 条；Domestic-Direct 144 条中，Windows 进程名 2 条（Binance.exe、OKX.exe）。其余各集，全是移动端包名。条目与所在平台对不上时不会报错，只是不命中：跨平台整套引用的人，须知道自己平台之外的那部分是静默失效的，整应用命中还会连带该应用的广告、遥测与第三方域名一并命中，这也是进程层代价。
+各集进程条目的平台构成（2026-12-08 逐份实数：20 份 _Process 文件、293 条——292 条 PROCESS-NAME 与 TikTok_Process 中 1 条 AND 复合规则，后者含 PROCESS-NAME 条件）：绝大多数是移动端应用包名。桌面与系统端进程名只在少数集里：Apple 19 条中，Android 包名 7 条，苹果系统端与 Windows 进程名 12 条；Emby 7 条中，Windows 进程名 2 条；Github 3 条中，桌面进程名 2 条；Google 主本 37 条中，Windows 进程名 1 条；Telegram 12 条中，桌面进程名 2 条；Domestic-Direct 144 条中，Windows 进程名 2 条（Binance.exe、OKX.exe）。其余各集，全是移动端包名。条目与所在平台对不上时不会报错，只是不命中：跨平台整套引用的人，须知道自己平台之外的那部分是静默失效的，整应用命中还会连带该应用的广告、遥测与第三方域名一并命中，这也是进程层代价。
 
 ## 文件清单
 
@@ -115,7 +115,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 手动引用多集时，顺序照下面写死，先命中者为准，错序即错结果。这就是配套三件套现行 72 条的骨架：
 
 1. LAN 前置：LAN_Domain、LAN_IP 先行，落 DIRECT。
-2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部顺序固定：_Process → 父集 _Domain → 子集 _Domain（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）→ _IP → 该集的 GEOSITE / GEOIP / IP-ASN。
+2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部顺序固定：_Process → 父集 _Domain → 子集 _Domain（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）→ _IP → 该集的 IP-ASN / GEOSITE / GEOIP（各集按现行配置原序）。子集不在三件套 72 条内（72 条只含父集），手动引用时子集 _Domain 插在父集 _Domain 之后。
 3. TikTok 块必须在国内直连块之前：两边共用的字节根域，先由 TikTok 按区域限定与精确条目挑走海外的份，剩下的才归国内直连。
 4. 国内直连块：DD_Process → DD_Domain → DD_IP → IP-ASN,132203 → GEOSITE,cn → GEOIP,CN。
 5. Github 块排在国内直连块之后，保 bybit-exchange.github.io 等条目先落直连。
