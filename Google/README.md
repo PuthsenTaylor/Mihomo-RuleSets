@@ -1,6 +1,6 @@
 # Google
 
-这一本，是谷歌全家。YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等全线服务，都收在域名主本里，共 867 条。YouTube、Gemini 与 YouTube Music 三家再从主本里各自成篇，另设独立集，可单独分流。IP 不分篇：6,810 条全家共用一份，拆不到任何一家头上。九份文件，7,950 条，都落到 Google 组。
+在所有规则集里，谷歌这一集最像一片海。7,950 条条目，真正写得出名字的只有一千余条。域名主本 867 条，YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos，皆在其列；进程主本 37 条，如船员名册，一一可查。其余 6,810 条没有名字。它们是 IP 地址段，是全家人共用的一整片水域，静默，无言，承载着这个家族全部的往来。你无法指出哪一段水属于 YouTube，哪一段属于 Gmail，正如你无法把海分给某一条船。后来，三家从这片海里分了出去：YouTube，域名 175 条、进程 6 条；Gemini，域名 51 条、进程 2 条；YouTube Music，域名与进程各只一条，单薄得像一封短简，却也自成一家。然而海并未因此变浅，主本仍是 867 条，一页未缺。九份文件，至此齐全。它们各有各的去处，最终却都归到同一个名字下面：Google。
 
 ## 文件
 
@@ -18,9 +18,11 @@
 
 ## 无此层
 
-提取集三家共用一本 Google_IP：6,810 条地址同属全家 ASN 宣告、物理上分不到单个服务头上，所以 IP 层只此一本、不随提取集拆分。
+有人会问，IP 为什么不随三家一同分出去？因为海是分不了的。6,810 条地址同属全家 ASN 宣告，它们生来就是一整片，不属于谁，也就无法判给谁。硬要分割，分出来的只能是假的疆界。所以三家共用 Google_IP 这一本，IP 层只此一本，不随分家而拆。
 
 ## 引用示例
+
+九份文件若要全引，写法如下。独立集在前，主本在后，这顺序不是排版的讲究，而是分流的先后，如河流必先过支流、再入干流，照抄即可。
 
 ```yaml
 rule-providers:
@@ -100,11 +102,11 @@ rules:
   - RULE-SET,Google_IP,Google
 ```
 
-Google 这九份文件的 no-resolve 取舍，根 README「手动接入」有专门一段交代。
+这九份文件的 no-resolve 取舍，根 README「手动接入」中有一段总交代，如律例在册，照那段办。
 
 ## 注意
 
-- 只想给某个子服务单独分流时，引对应的提取集即可，主本与提取集条目重合是设计内安排、不是重复收录。
-- 九份里四份是进程集，它们的生效前提写在根 README「进程规则怎么生效」，find-process-mode 保持别动 off 那档。
+- 只想单独分流某个子服务的，引它那一集即可，不必九份全上。提取集与主本重合的条目，是分家时立下的安排，如两家共用一条路，不是重复收录。
+- 九份里四份是进程集。进程集要生效，find-process-mode 不能停在 off 那一档；三档的分别，根 README「进程规则怎么生效」中写得明白。
 
-谷歌这本最厚，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 歇口气。歇完气，要不要顺道看一下 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)？那一本只有三份文件，IP 仅 11 条，却装着一整个 17.0.0.0/8。
+这一集是全仓最厚的一本。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 11 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。
