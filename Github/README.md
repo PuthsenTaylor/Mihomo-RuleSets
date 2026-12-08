@@ -55,4 +55,4 @@ rules:
 - github.io 是 GitHub 自家的托管平台，整段按平台归属留在域名名单里。这正是它与多租户共用平台的区别所在：共用的平台不整段收，自家的平台整段留。
 - Copilot 若想改道 AI 组，把示例里它那行规则的落点换过去即可。其余进程条目的生效门道，根 README「进程规则怎么生效」中写得明白，find-process-mode 不能停在 off 那一档。
 
-这一集到此合上。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI)，与这间工坊全然不同：那一集只收没有总公司集可归的海外 AI 服务，域名 203 条，IP 却只有 2 条，薄得像两页附录，却谁也替代不了。
+这一集到此合上。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI)，与这间工坊全然不同：那一集只收没有总公司集可归的海外 AI 服务，域名 204 条，IP 却只有 2 条，薄得像两页附录，却谁也替代不了。

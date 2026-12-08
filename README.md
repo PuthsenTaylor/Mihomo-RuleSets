@@ -3,7 +3,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/PuthsenTaylor/Mihomo-RuleSets)](https://github.com/PuthsenTaylor/Mihomo-RuleSets/commits/main)
 ![Format](https://img.shields.io/badge/Mihomo-classical%20rule--provider-blue)
 
-这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，没有一条是凭空自建的。52 份文件，15,251 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
+这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，凭空自建的，一条也没有；极少数无出处却经实证确认的，登记在案，才保留。52 份文件，15,251 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
 
 文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`
 
@@ -13,15 +13,17 @@
 - **双闸过滤**：进门有两道闸。误杀闸拦下多租户共用平台的整段与泛关键词，免得伤及无辜；无用闸拦下被宽条目遮蔽的冗余，和早已关停的服务留下的死条目。
 - **每日巡检**：每天 08:00（CST），巡检各来源作者的更新，方式见「更新与维护机制」。
 - **方法公开**：这座城怎么建、怎么守，不藏着。完整的维护方法与检查清单，都在 [MAINTENANCE.md](MAINTENANCE.md) 里，任人翻看。
+- **可复现校验**：条数与头注的对账脚本在 [scripts/validate.py](scripts/validate.py)，公开可跑，推送与 PR 由 CI 自动执行；版本演变记在 [CHANGELOG.md](CHANGELOG.md) 里。
 
 ## 分流理念
 
+- **先说清定位**：这不是中立的国内外分流库。它按厂商归属取舍，国内厂商的海外面也随伞直连；保的是风控画像前后一致，代价是这部分海外面的可用性。不接受这个代价的，不要整套照搬。
 - **按公司归属分流**：谷歌的归谷歌，苹果的归苹果。有总公司归属的服务，只进总公司的集，不按地理名单混编，如人归其家，书归其架。
 - **国外全代理、国内全直连**：海外服务第一命中，落自家代理策略组；国内服务一律直连。在服务商眼中，这个人始终是一个国内 IP，前后如一，风控的画像因此连贯。
 - 国内厂商旗下的海外面，随伞直连。直连不通，是正常结果，不必惊怪。TikTok、Temu、AliExpress 等独立海外品牌不在此列，归代理一侧，不入直连集。
 - **宁可漏、不可误杀**：多租户共用平台的整段域名，宁可不收，让个别域名走兜底，也不能整段劫持，把无关的流量一并卷进来。
 - 上一条有个例外：整段本身就是集内厂商自有平台或自有云基础设施的，如 github.io、blogspot、aliyuncs.com、myqcloud.com，流量按定义即归该厂商，不在此限。此禁针对的，是多家无关厂商共用的第三方平台。
-- **零自建**：每条规则都有公开作者的出处，拿不准归属的，不入集。极少数无出处却经实证确认的，按点名破例，登记在案，才保留。
+- **零自建为原则**：规则须有公开作者的出处，拿不准归属的，不入集。极少数无出处却经实证确认的，是破例，不是通例，按点名登记在案，才保留。
 - **字节跳动三分离**：海外的字节，TikTok、CapCut、Lark 海外版、BytePlus 等，连同全球共用基础设施，归 TikTok 集，走代理；国内的字节，抖音、头条、飞书、火山引擎等，归国内直连集。两边如楚河汉界，不混。
 
 ## 数据来源与致谢
@@ -56,9 +58,11 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 ## 架构与口径
 
 - **主本与独立集**
-  厂商主本永远全量，不因拆分而瘦身。「独立集」是把某个子服务的条目从主本另行摘出、单独成集供单独分流；与主本的条目重合属设计内，不是重复收录。
+  厂商主本永远全量，不因拆分而瘦身。「独立集」是围绕某个子服务自主体提取、单独成集供单独分流，并非主本条目的严格子集——以 Muse、Grok 两集为例，其条目与主本并不一一对应；与主本重合的部分属设计内，不是重复收录。
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
+- **IP 集的来源与时效**
+  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，他家宣告的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
   独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
@@ -76,6 +80,8 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 图形客户端里叫法不一：strict 常显示为「智能 / 按需」、always 常显示为「总是 / 始终」，认准 always / strict / off 三个值即可。
 
 本设置只影响 _Process 文件，_Domain 与 _IP 永远照常生效。Android 上进程名即应用包名，桌面端为程序进程名。
+
+各集进程条目的平台构成（2026-12-08 逐份实数：20 份 _Process 文件、293 条）：绝大多数是移动端应用包名。桌面与系统端进程名只在少数集里：Apple 19 条中，Android 包名 7 条，苹果系统端与 Windows 进程名 12 条；Emby 7 条中，Windows 进程名 2 条；Github 3 条中，桌面进程名 2 条；Google 主本 37 条中，Windows 进程名 1 条；Telegram 12 条中，桌面进程名 2 条；Domestic-Direct 144 条中，Windows 进程名 2 条（Binance.exe、OKX.exe）。其余各集，全是移动端包名。条目与所在平台对不上时不会报错，只是不命中：跨平台整套引用的人，须知道自己平台之外的那部分是静默失效的，整应用命中还会连带该应用的广告、遥测与第三方域名一并命中，这也是进程层代价。
 
 ## 文件清单
 
@@ -106,7 +112,16 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 也可以在 Mihomo 配置中以 rule-provider 逐个引入，按需选用，不必全套照搬：
 
-手动引用多集时，建议按三件套的规则顺序引用，先命中者为准。
+手动引用多集时，顺序照下面写死，先命中者为准，错序即错结果。这就是配套三件套现行 72 条的骨架：
+
+1. LAN 前置：LAN_Domain、LAN_IP 先行，落 DIRECT。
+2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部顺序固定：_Process → 父集 _Domain → 子集 _Domain（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）→ _IP → 该集的 GEOSITE / GEOIP / IP-ASN。
+3. TikTok 块必须在国内直连块之前：两边共用的字节根域，先由 TikTok 按区域限定与精确条目挑走海外的份，剩下的才归国内直连。
+4. 国内直连块：DD_Process → DD_Domain → DD_IP → IP-ASN,132203 → GEOSITE,cn → GEOIP,CN。
+5. Github 块排在国内直连块之后，保 bybit-exchange.github.io 等条目先落直连。
+6. GEOSITE,category-ai-!cn 尾置补 AI，最后以 MATCH 收尾。
+
+只引单集的，引该集自己的块内顺序即可，写法见各集 README 的引用示例。
 
 ```yaml
 rule-providers:
@@ -149,6 +164,11 @@ rules:
 
 目标本来就是 IP 时，各行均照常命中。
 
+同一口径，两种引用法，按取舍选：
+
+- **覆盖优先（默认，即上面的写法）**：_IP 不带 no-resolve。域名流量先解析、再比对地址段，IP 集接得住域名流量；代价是多一次解析，解析走向由 nameserver-policy 决定。
+- **延迟优先**：给 _IP 的规则行加 no-resolve，省去为 IP 集触发的解析；代价是 IP 集只接得住目标本来就是 IP 的连接，域名流量纵然解析到集内地址段，也不会被它接住，覆盖明显变窄。此法下 _Domain、GEOSITE、GEOIP、IP-ASN 各行写法不变。
+
 ## 更新与维护机制
 
 - **同步节奏**：每天 08:00（CST）巡检上述八家来源的公开更新，逐份比对；无更新的来源不重复处理。
@@ -163,6 +183,7 @@ rules:
 2. 与预期不一致时，先核对配套配置的策略组与兜底设置，再判断是规则问题还是配置问题。
 3. 引用请用 raw 直链并保留自动更新间隔；下载后静态使用跟不上持续修订。
 4. 各集可独立取舍；只用几份时，GEOSITE / GEOIP 兜底按自己的配置习惯补齐。
+5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。
 
 ## 免责声明
 
@@ -174,7 +195,7 @@ rules:
 
 ## 许可与版权
 
-- 规则数据的版权归各原始作者所有，使用与再分发须遵守各来源项目自己的许可协议（见「数据来源与致谢」）。各来源的许可逐家列明如下（2026-12-07 按各项目仓库现行许可文件核对）：
+- 规则数据的版权归各原始作者所有，使用与再分发须遵守各来源项目自己的许可协议（见「数据来源与致谢」）。各来源的许可逐家列明如下（2026-12-07 按各项目仓库现行许可文件核对，blackmatrix7 一行于 2026-12-08 补核）：
 
 | 来源 | 许可 | 许可文本 |
 | --- | --- | --- |
@@ -186,7 +207,9 @@ rules:
 | Loyalsoldier/geoip | CC BY-SA 4.0 | [LICENSE](https://github.com/Loyalsoldier/geoip/blob/HEAD/LICENSE) |
 | Aethersailor/Custom_OpenClash_Rules | CC BY-SA 4.0 | [LICENCE](https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/HEAD/LICENCE) |
 | MagicRule（magical404） | MIT License | [LICENSE](https://github.com/magical404/MagicRule/blob/HEAD/LICENSE) |
+| blackmatrix7/ios_rule_script（存量条目来源，已停更、不再同步） | GNU GPL v2 | [LICENSE](https://github.com/blackmatrix7/ios_rule_script/blob/HEAD/LICENSE) |
 
+- 本仓库没有逐条条目的来源映射表：条目经多源合并、逐条审计后按集编排，单条的原始出处以各来源项目的对应清单为准。再分发时须同时遵守上表各来源的许可，GPL 与 CC BY-SA 来源的条目受其 copyleft 条款约束。
 - 本仓库的整理、审计与编排部分以 CC BY-SA 4.0 发布，全文见根目录 LICENSE；转载或再分发请注明出处，改编须以相同许可共享。
 
 ## 反馈方式
