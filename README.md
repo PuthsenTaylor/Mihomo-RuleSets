@@ -3,7 +3,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/PuthsenTaylor/Mihomo-RuleSets)](https://github.com/PuthsenTaylor/Mihomo-RuleSets/commits/main)
 ![Format](https://img.shields.io/badge/Mihomo-classical%20rule--provider-blue)
 
-这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，凭空自建的，一条也没有；极少数无出处却经实证确认的，登记在案，才保留。52 份文件，15,251 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
+这是一座由许多人写就、又经逐字校订的城。仓库里的每一条规则，最初都出自八位公开作者之手，他们各自维护着自己的清单，如各自守着一段河道。本仓库做的事，是把八段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去，凭空自建的，一条也没有；极少数无出处却经实证确认的，登记在案，才保留。52 份文件，15,262 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经内核实载验证，运行时数出来的条数，与文件里写着的，一条不差。
 
 文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`
 
@@ -58,11 +58,11 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 ## 架构与口径
 
 - **主本与独立集**
-  厂商主本永远全量，不因拆分而瘦身。「独立集」是围绕某个子服务自主体提取、单独成集供单独分流，并非主本条目的严格子集——以 Muse、Grok 两集为例，其条目与主本并不一一对应；与主本重合的部分属设计内，不是重复收录。条数上说清：全仓 15,251 条中，唯一条目 14,955 条，重复出现的 296 条全出于这重合（涉及 295 个条目，其中 YouTube Music 的进程名一条同见于 Google、YouTube、YouTube Music 三份进程文件，重复多计一次）。父集与子集全引时，它们会被重复匹配，这是提取集模型的已知代价；只引一边，就没有这笔重复。
+  厂商主本永远全量，不因拆分而瘦身。「独立集」是围绕某个子服务自主体提取、单独成集供单独分流，并非主本条目的严格子集——以 Muse、Grok 两集为例，其条目与主本并不一一对应；与主本重合的部分属设计内，不是重复收录。条数上说清：全仓 15,262 条中，唯一条目 14,966 条，重复出现的 296 条全出于这重合（涉及 295 个条目，其中 YouTube Music 的进程名一条同见于 Google、YouTube、YouTube Music 三份进程文件，重复多计一次）。父集与子集全引时，它们会被重复匹配，这是提取集模型的已知代价；只引一边，就没有这笔重复。
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集：classical 集混入一条 IP-ASN，整份集会加载为零。字节海外、Telegram、Meta 与腾讯的 ASN 改由配套配置的 IP-ASN 直达行承载，覆写脚本会一并写入。TikTok 因此不设 `_IP` 文件，其 IP 覆盖由 ASN 直达行与 GEOIP 兜底承担。
 - **IP 集的来源与时效**
-  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，2026-12-08 逐文件对账补登如下：Google_IP 6,810 条（2026-12-03，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。单点条目另行登记：全仓 IPv4 /32 单点共 266 条（Google_IP 205 条、Domestic-Direct_IP 39 条、Netflix_IP 15 条、Spotify_IP 4 条、AI_IP 2 条、Telegram_IP 1 条；IPv6 /128 单点为 0 条），单点地址时效最脆，整批复核到期日定为 2027-03-09，到期未复核的进观察名单。
+  _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，逐文件对账如下：Google_IP 6,820 条（2026-12-11，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 17 条（2026-12-03）、Telegram_IP 15 条（2026-12-03）、Apple_IP 11 条（2026-11-26，含整个 17.0.0.0/8）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。单点条目另行登记：全仓 IPv4 /32 单点共 266 条（Google_IP 205 条、Domestic-Direct_IP 39 条、Netflix_IP 15 条、Spotify_IP 4 条、AI_IP 2 条、Telegram_IP 1 条；IPv6 /128 单点为 0 条），单点地址时效最脆，整批复核到期日定为 2027-03-09，到期未复核的进观察名单。
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
   独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
@@ -87,7 +87,7 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 
 ## 文件清单
 
-全仓 52 份规则文件，共 15,251 条，按服务分为 14 个文件夹。
+全仓 52 份规则文件，共 15,262 条，按服务分为 14 个文件夹。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -96,7 +96,7 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.6、LAN_IP v2.5.1 | 182 | 局域网本地域名、路由器管理域名、本地服务发现与反向解析域名，及私有、保留、环回、链路本地等地址段，全指向 DIRECT |
-| [Google](Google/) | Google_Domain v2.5.18、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.4、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,950 | 谷歌全量主本与全家共用 IP 段；YouTube、Gemini、YouTube Music 另有独立集（域名与进程）可单独分流 |
+| [Google](Google/) | Google_Domain v2.5.18、YouTube_Domain v1.0.1、Gemini_Domain v1.0.1、YTMusic_Domain v1.0.1、Google_IP v2.5.5、Google_Process v1.0.2、YouTube_Process v1.0.0、Gemini_Process v1.0.0、YTMusic_Process v1.0.0 | 7,960 | 谷歌全量主本与全家共用 IP 段；YouTube、Gemini、YouTube Music 另有独立集（域名与进程）可单独分流 |
 | [Apple](Apple/) | Apple_Domain v2.5.13、Apple_Process v1.0.1、Apple_IP v2.5.1 | 915 | iCloud、App Store、Apple Music、Apple TV、Beats 等苹果全线服务与苹果全球 IP 地址段（含整个 17.0.0.0/8） |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.3、Netflix_Process v1.0.0、Netflix_IP v2.5.6 | 1,157 | Netflix、Fast.com 等奈飞服务与全线应用进程，投递流量主要靠 1,121 条全球 IP 地址段承载 |
 | [Disney](Disney/) | Disney_Domain v2.5.9、Disney_Process v1.0.0 | 223 | Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务与全线应用进程（无 IP 层，投递多借共享 CDN） |
@@ -108,7 +108,7 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 | [Twitter](Twitter/) | Twitter_Domain v2.5.3、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.4 | 58 | X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全量主本与 X 全球 IP 地址段；Grok 另有独立集可单独分流，想送去 AI 组改一行落点即可 |
 | [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2 | 88 | GitHub 全量主本（域名与进程，无 IP 层）；Copilot 另有独立集可单独分流或改指 AI 组，其 CLI 进程名与微软 Copilot 撞名故无进程层 |
 | [AI](AI/) | AI_Domain v2.5.20、AI_Process v1.0.4、AI_IP v2.5.1 | 220 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.28、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,275 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.29、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,276 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
 
 ## 手动接入：rule-provider
 
@@ -190,7 +190,7 @@ rules:
 2. 与预期不一致时，先核对配套配置的策略组与兜底设置，再判断是规则问题还是配置问题。
 3. 引用请用 raw 直链并保留自动更新间隔；下载后静态使用跟不上持续修订。
 4. 各集可独立取舍；只用几份时，GEOSITE / GEOIP 兜底按自己的配置习惯补齐。
-5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 52 份文件、15,251 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
+5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 52 份文件、15,262 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
 
 ## 免责声明
 

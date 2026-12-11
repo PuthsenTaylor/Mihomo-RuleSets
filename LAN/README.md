@@ -47,4 +47,4 @@ rules:
 
 - 地址名单里除了私有段，还整段收了组播、保留、文档示例等特殊段。它们按定义就不该出现在公网上，如夜里不该出门的人，留在直连这一侧，最稳妥。
 
-本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，7,950 条，占了全仓的一半还多。那是一片海。
+本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，7,960 条，占了全仓的一半还多。那是一片海。

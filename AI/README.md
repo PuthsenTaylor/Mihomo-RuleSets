@@ -54,4 +54,4 @@ rules:
 - 凡是能归回母公司的 AI 产品，都不进这本：Gemini 在 Google 集、Grok 在 Twitter 集、Copilot 在 Github 集、Meta AI 在 Meta 集。客栈只收无家可归的，名册上从不写有家的人。
 - 这本的进程名单要生效，先去根 README 看「进程规则怎么生效」那一节，find-process-mode 不能关成 off。
 
-这一集看完，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是最后一本 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓第二大的一集，3,275 条，域名一份就装了 3,032 条，而且条条不往外走，全指向 DIRECT。那是一把罩住国内主流的大伞。
+这一集看完，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是最后一本 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓第二大的一集，3,276 条，域名一份就装了 3,033 条，而且条条不往外走，全指向 DIRECT。那是一把罩住国内主流的大伞。

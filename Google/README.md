@@ -1,6 +1,6 @@
 # Google
 
-在所有规则集里，谷歌这一集最像一片海。7,950 条条目，真正写得出名字的只有一千余条。域名主本 867 条，YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos，皆在其列；进程主本 37 条，如船员名册，一一可查。其余 6,810 条没有名字。它们是 IP 地址段，是全家人共用的一整片水域，静默，无言，承载着这个家族全部的往来。你无法指出哪一段水属于 YouTube，哪一段属于 Gmail，正如你无法把海分给某一条船。后来，三家从这片海里分了出去：YouTube，域名 175 条、进程 6 条；Gemini，域名 51 条、进程 2 条；YouTube Music，域名与进程各只一条，单薄得像一封短简，却也自成一家。然而海并未因此变浅，主本仍是 867 条，一页未缺。九份文件，至此齐全。它们各有各的去处，最终却都归到同一个名字下面：Google。
+在所有规则集里，谷歌这一集最像一片海。7,960 条条目，真正写得出名字的只有一千余条。域名主本 867 条，YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos，皆在其列；进程主本 37 条，如船员名册，一一可查。其余 6,820 条没有名字。它们是 IP 地址段，是全家人共用的一整片水域，静默，无言，承载着这个家族全部的往来。你无法指出哪一段水属于 YouTube，哪一段属于 Gmail，正如你无法把海分给某一条船。后来，三家从这片海里分了出去：YouTube，域名 175 条、进程 6 条；Gemini，域名 51 条、进程 2 条；YouTube Music，域名与进程各只一条，单薄得像一封短简，却也自成一家。然而海并未因此变浅，主本仍是 867 条，一页未缺。九份文件，至此齐全。它们各有各的去处，最终却都归到同一个名字下面：Google。
 
 ## 文件
 
@@ -10,7 +10,7 @@
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 175 | YouTube 独立集域名 |
 | [Gemini_Domain.yaml](Gemini_Domain.yaml) | 51 | Gemini 独立集域名 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 1 | YouTube Music 独立集域名 |
-| [Google_IP.yaml](Google_IP.yaml) | 6,810 | 谷歌全家共用 IP 地址段 |
+| [Google_IP.yaml](Google_IP.yaml) | 6,820 | 谷歌全家共用 IP 地址段 |
 | [Google_Process.yaml](Google_Process.yaml) | 37 | 谷歌全家应用进程（全量主本） |
 | [YouTube_Process.yaml](YouTube_Process.yaml) | 6 | YouTube 独立集进程 |
 | [Gemini_Process.yaml](Gemini_Process.yaml) | 2 | Gemini 独立集进程 |
@@ -18,7 +18,7 @@
 
 ## 无此层
 
-有人会问，IP 为什么不随三家一同分出去？因为海是分不了的。6,810 条地址同属全家 ASN 宣告，它们生来就是一整片，不属于谁，也就无法判给谁。硬要分割，分出来的只能是假的疆界。所以三家共用 Google_IP 这一本，IP 层只此一本，不随分家而拆。
+有人会问，IP 为什么不随三家一同分出去？因为海是分不了的。6,820 条地址同属全家 ASN 宣告，它们生来就是一整片，不属于谁，也就无法判给谁。硬要分割，分出来的只能是假的疆界。所以三家共用 Google_IP 这一本，IP 层只此一本，不随分家而拆。
 
 ## 引用示例
 
