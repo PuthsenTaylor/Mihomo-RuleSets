@@ -2,6 +2,10 @@
 
 本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。
 
+## 2026-12-13
+
+- 每日巡检同步：Domestic-Direct_Domain v2.6.30 并入 qwen.com（v2fly PR #4450，阿里巴巴 Qwen 国际门户，随 qwen.ai、qwenlm.ai 入国内直连伞）；Gemini_Domain v1.0.2 并入 5 条精确域名（v2fly PR #4444 google-deepmind 新增的 aicode.clients.google.com、aicode.clients6.google.com、alkalicore-pa.clients.google.com、alkalimakersuite-pa.clients.google.com、webchannel-alkalimakersuite-pa.clients.google.com，Google 主本已由 google.com 后缀覆盖、提取集具名补入）。全仓 52 份 / 15,268 条。
+
 ## 2026-12-11
 
 - 每日巡检同步：Domestic-Direct_Domain v2.6.29 并入 qingtingfm.com（v2fly PR #4440，蜻蜓FM 伞内域）；Google_IP v2.5.5 并入 Loyalsoldier 202612100020 新增 10 段（AS396982 宣告 8 段、AS36040 宣告 2 段，RIPEstat 逐段实证）。全仓 52 份 / 15,262 条。
