@@ -118,4 +118,4 @@ rules:
 - 只想单独分流某个子服务的，引它那一集即可，不必九份全上。YouTube Music 是例外：它那一集只有 music.youtube.com 一条，媒体流与 API 域名都在 YouTube 集与 Google 主本里，单独引它接不住，须与 YouTube 集或 Google 主本同引。提取集与主本重合的条目，是分家时立下的安排，如两家共用一条路，不是重复收录。
 - 九份里四份是进程集。进程集要生效，find-process-mode 不能停在 off 那一档；三档的分别，根 README「进程规则怎么生效」中写得明白。
 
-这一集是全仓最厚的一本。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 13 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。
+这一集是全仓最厚的一本。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 14 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。

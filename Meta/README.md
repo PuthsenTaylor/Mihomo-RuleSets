@@ -1,6 +1,6 @@
 # Meta
 
-这一集是一个大户人家的全账。九份文件，790 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全线服务，先全量装进主本：域名 557 条、进程 12 条，一家老小，一个不缺。后来有三家从主本里分了出去，各自立集：Instagram，域名 74 条、进程 4 条；WhatsApp，域名 9 条、进程 2 条；Muse（Meta AI），域名 8 条、进程 1 条，想转投 AI 组，改一行落点即可。分了家，却没有分灶：IP 不另立，123 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，790 条，都落到 Meta 组。
+这一集是一个大户人家的全账。九份文件，791 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全线服务，先全量装进主本：域名 557 条、进程 12 条，一家老小，一个不缺。后来有三家从主本里分了出去，各自立集：Instagram，域名 74 条、进程 4 条；WhatsApp，域名 10 条、进程 2 条；Muse（Meta AI），域名 8 条、进程 1 条，想转投 AI 组，改一行落点即可。分了家，却没有分灶：IP 不另立，123 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，791 条，都落到 Meta 组。
 
 ## 文件
 
@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Meta_Domain.yaml](Meta_Domain.yaml) | 557 | Meta 全线服务域名（全量主本） |
 | [Instagram_Domain.yaml](Instagram_Domain.yaml) | 74 | Instagram 独立集域名 |
-| [WhatsApp_Domain.yaml](WhatsApp_Domain.yaml) | 9 | WhatsApp 独立集域名 |
+| [WhatsApp_Domain.yaml](WhatsApp_Domain.yaml) | 10 | WhatsApp 独立集域名 |
 | [Muse_Domain.yaml](Muse_Domain.yaml) | 8 | Muse（Meta AI）独立集域名 |
 | [Meta_Process.yaml](Meta_Process.yaml) | 12 | Meta 全家应用进程（全量主本） |
 | [Instagram_Process.yaml](Instagram_Process.yaml) | 4 | Instagram 独立集进程 |

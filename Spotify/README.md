@@ -54,4 +54,4 @@ rules:
 - 四个 /32 全是托管在 Google Cloud 上的单点地址，所以这一集在规则顺序里排在 Google 集前面先行命中，免得被大段吞掉。
 - 进程名单里留着 fm.anchor.android，那是 Spotify for Creators 改名前的旧身份。进程集的生效办法在根 README「进程规则怎么生效」，find-process-mode 不能停在 off 那一档。
 
-三层齐全里最小的一本翻完了，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 再挑下一本。下一本是 [Telegram](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Telegram)：域名 28 条，Telegram、Telegra.ph、Fragment、TON 都在里面；进程 12 条里，大半的名额给了第三方客户端。
+三层齐全里最小的一本翻完了，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 再挑下一本。下一本是 [Telegram](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Telegram)：域名 25 条，Telegram、Telegra.ph、Fragment、TON 都在里面；进程 12 条里，大半的名额给了第三方客户端。

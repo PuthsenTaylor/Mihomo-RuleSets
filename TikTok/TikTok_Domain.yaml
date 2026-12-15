@@ -1,12 +1,17 @@
-# 版本 v2.5.7 · 日期 2026-12-07 · 时间 09:14 · 共 265 条
+# 版本 v2.5.8 · 日期 2026-12-15 · 时间 23:06 · 共 270 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施
 payload:
   - DOMAIN,i18n-pglstatp.com
+  - DOMAIN,lf3-ttcdn-tos.pstatp.com
   - DOMAIN,p16-tiktokcdn-com.akamaized.net
+  - DOMAIN,pull-cmaf-f5-mus.pstatp.com
   - DOMAIN,pull-f5-mus.pstatp.com
   - DOMAIN,pull-flv-l1-mus.pstatp.com
   - DOMAIN,pull-hls-l1-mus.pstatp.com
   - DOMAIN,pull-rtmp-l1-mus.pstatp.com
+  - DOMAIN,pull-source-cmaf-f5-mus.pstatp.com
+  - DOMAIN,push-rtmp-f5-mus.pstatp.com
+  - DOMAIN,sf1-ttcdn-tos.pstatp.com
   - DOMAIN,sf16-static.i18n-pglstatp.com
   - DOMAIN,sf3-ttcdn-tos.pstatp.com
   - DOMAIN,trae-api-sg.mchost.guru
@@ -258,6 +263,7 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-KEYWORD,-ap-southeast-1.volces.com
   - DOMAIN-KEYWORD,-ap-southeast-3.volces.com
+  - DOMAIN-KEYWORD,-mus.pstatp.com
   - DOMAIN-KEYWORD,.ap-southeast-1.volces.com
   - DOMAIN-KEYWORD,.ap-southeast-3.volces.com
   - DOMAIN-KEYWORD,ap-southeast-1.cr.volces.com
@@ -265,4 +271,3 @@ payload:
   - DOMAIN-KEYWORD,capcut
   - DOMAIN-KEYWORD,musical.ly
   - DOMAIN-KEYWORD,tiktok
-  - DOMAIN-KEYWORD,ttcdn

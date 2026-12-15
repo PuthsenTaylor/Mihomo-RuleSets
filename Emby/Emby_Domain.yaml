@@ -1,8 +1,7 @@
-# 版本 v2.5.6 · 日期 2026-12-06 · 时间 11:35 · 共 12 条
-# 内容：Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端的服务域名
+# 版本 v2.5.7 · 日期 2026-12-15 · 时间 23:06 · 共 10 条
+# 内容：Emby 官方域名、Flow UHD 点名例外与 Infuse、VidHub、Forward、Fileball、AfuseKt 等客户端工具的官方域名
 payload:
   - DOMAIN-SUFFIX,mediabrowser.tv
-  - DOMAIN-SUFFIX,uhdnow.online
   - DOMAIN-SUFFIX,fileball.app
   - DOMAIN-SUFFIX,firecore.com
   - DOMAIN-SUFFIX,mb3admin.com
@@ -10,6 +9,5 @@ payload:
   - DOMAIN-SUFFIX,afusekt.cn
   - DOMAIN-SUFFIX,emby.media
   - DOMAIN-SUFFIX,uhdnow.com
-  - DOMAIN-SUFFIX,uhdgo.com
   - DOMAIN-SUFFIX,inch.red
   - DOMAIN-SUFFIX,emby.tv

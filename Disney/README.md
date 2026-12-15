@@ -1,12 +1,12 @@
 # Disney
 
-这一集装的不是一家，是一整个家族。Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理，姓氏不同，来历各异，如今都写在同一本名册上：218 条域名，平铺在一份文件里，谁也不单独立册。进程只有 5 条，都是安卓包名，是这个家族在应用那一层的五个名字。这个家族什么都不缺，独独缺一样东西：它没有自己的 IP 名单。两份文件，223 条，最后都归到 Disney 组。
+这一集装的不是一家，是一整个家族。Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理，姓氏不同，来历各异，如今都写在同一本名册上：238 条域名，平铺在一份文件里，谁也不单独立册。进程只有 5 条，都是安卓包名，是这个家族在应用那一层的五个名字。这个家族什么都不缺，独独缺一样东西：它没有自己的 IP 名单。两份文件，243 条，最后都归到 Disney 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Disney_Domain.yaml](Disney_Domain.yaml) | 218 | 迪士尼家族服务域名 |
+| [Disney_Domain.yaml](Disney_Domain.yaml) | 238 | 迪士尼家族服务域名 |
 | [Disney_Process.yaml](Disney_Process.yaml) | 5 | 迪士尼家族应用进程 |
 
 ## 无此层
@@ -45,7 +45,7 @@ rules:
 
 ## 注意
 
-- 家族里没有谁值得单拆独立集，218 条域名平铺一本，就是这本的用法：一家人，不分册。
+- 家族里没有谁值得单拆独立集，238 条域名平铺一本，就是这本的用法：一家人，不分册。
 - 那 5 条进程条目要干活，须去根 README「进程规则怎么生效」确认前置条件，别让 find-process-mode 停在 off。
 
-迪士尼这一本翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Emby](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Emby)，与这个大家族恰成对照：全仓最小的一集，两份文件一共只有 19 条，收的还不只是官方，连 Infuse、VidHub 等第三方客户端也一并在内。那是一本写各家自建服务器的薄册子。
+迪士尼这一本翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Emby](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Emby)，与这个大家族恰成对照：全仓最小的一集，两份文件一共只有 17 条，只收官方与 Flow UHD 例外，Infuse、VidHub 等客户端工具的官方域名也在内。那是一本写各家自建服务器的薄册子。

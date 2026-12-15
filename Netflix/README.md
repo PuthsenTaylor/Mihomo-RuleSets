@@ -54,4 +54,4 @@ rules:
 - 奈飞的投递流量大多只剩 IP 可抓，所以这本靠地址段干活，域名名单只管本体与测速站那几个入口，分量的轻重，不可看错。
 - 那仅有的 3 条进程条目要生效，须照根 README「进程规则怎么生效」备好前置，find-process-mode 不要落在 off。
 
-这一本虽薄，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还有更多集可选。下一本是 [Disney](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Disney)：那不是一家，是一整个家族。218 条域名平铺在一份里，Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理全在其中，而它连一份 IP 名单都没有。
+这一本虽薄，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还有更多集可选。下一本是 [Disney](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Disney)：那不是一家，是一整个家族。238 条域名平铺在一份里，Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理全在其中，而它连一份 IP 名单都没有。

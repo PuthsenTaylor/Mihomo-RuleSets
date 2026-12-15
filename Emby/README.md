@@ -1,12 +1,12 @@
 # Emby
 
-这一集是全仓最小的一本，两份文件，19 条。它管的不是哪一家大公司，而是散落在各处的自建服务器。那些服务器大多没有公网域名可匹配，地址随主人而变，写不成名册。所以域名只有 12 条，收 Emby 官方与 Infuse、VidHub、Forward、Fileball、AfuseKt 等第三方客户端的服务域名；真正的分流主力是 7 条进程，Emby 官方应用与服务器进程，及 VidHub、FinFlow、AfuseKt 等第三方客户端，都在其中。认不出地址的时候，就认人，这是这一集的办法。两份文件，19 条，最后都归到 Emby 组。
+这一集是全仓最小的一本，两份文件，17 条。它管的不是哪一家大公司，而是散落在各处的自建服务器。那些服务器大多没有公网域名可匹配，地址随主人而变，写不成名册。所以域名只有 10 条，只收 Emby 官方域名、Flow UHD 点名例外，与 Infuse、VidHub、Forward、Fileball、AfuseKt 等客户端工具的官方域名；第三方公共服与自建服不收，真正的分流主力是 7 条进程，Emby 官方应用与服务器进程，及 VidHub、FinFlow、AfuseKt 等第三方客户端，都在其中。认不出地址的时候，就认人，这是这一集的办法。两份文件，17 条，最后都归到 Emby 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Emby_Domain.yaml](Emby_Domain.yaml) | 12 | Emby 官方与第三方客户端服务域名 |
+| [Emby_Domain.yaml](Emby_Domain.yaml) | 10 | Emby 官方、Flow UHD 例外与客户端工具官方域名 |
 | [Emby_Process.yaml](Emby_Process.yaml) | 7 | Emby 官方与第三方客户端应用进程 |
 
 ## 无此层
@@ -47,6 +47,6 @@ rules:
 
 - 自建服务器大多没有公网域名可匹配，所以这本的分流主力是那 7 条进程条目，域名集只管官方与客户端的云端服务，主次不可颠倒。
 - 进程名单要起作用，根 README「进程规则怎么生效」是必读前置，find-process-mode 记得避开 off 那一档。
-- iOS 上进程层整层失效，这本只剩 12 条域名，只管官方与客户端的云端服务；自建服务器的地址不在集内，iOS 上抓不住，落点由配置的其余规则决定。
+- iOS 上进程层整层失效，这本只剩 10 条域名，只管官方、Flow UHD 例外与客户端工具的云端服务；第三方公共服与自建服不收、地址不在集内，iOS 上抓不住，用的人自行加自己的服务器域名。GEOSITE 的 category-emby 类装的是第三方公共服清单，不作兜底推荐；GEOIP 没有 Emby 类。
 
-从这一本回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续翻。下一本是 [TikTok](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/TikTok)，分量与性情都陡然一变：265 条域名收 TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施，11 条进程管着各区域版 TikTok。那是全仓防漏等级最高的一本。
+从这一本回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续翻。下一本是 [TikTok](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/TikTok)，分量与性情都陡然一变：270 条域名收 TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施，11 条进程管着各区域版 TikTok。那是全仓防漏等级最高的一本。

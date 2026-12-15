@@ -1,4 +1,4 @@
-# 版本 v2.5.9 · 日期 2026-12-07 · 时间 09:22 · 共 218 条
+# 版本 v2.5.10 · 日期 2026-12-15 · 时间 23:06 · 共 238 条
 # 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务
 payload:
   - DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
@@ -52,24 +52,28 @@ payload:
   - DOMAIN-SUFFIX,disneymagicmoments.it
   - DOMAIN-SUFFIX,disneymagicmoments.pl
   - DOMAIN-SUFFIX,thehulubraintrust.com
+  - DOMAIN-SUFFIX,thestationbymaker.com
   - DOMAIN-SUFFIX,waltdisneystudios.com
   - DOMAIN-SUFFIX,cws-hulu.conviva.com
   - DOMAIN-SUFFIX,disneytermsofuse.com
   - DOMAIN-SUFFIX,disneyturkiye.com.tr
+  - DOMAIN-SUFFIX,go-disneyworldgo.com
   - DOMAIN-SUFFIX,tokyodisneyresort.jp
+  - DOMAIN-SUFFIX,disney-discount.com
   - DOMAIN-SUFFIX,disneyanimation.com
   - DOMAIN-SUFFIX,disneyenconcert.com
   - DOMAIN-SUFFIX,disneylandparis.com
   - DOMAIN-SUFFIX,disneynewseries.com
-  - DOMAIN-SUFFIX,disneyplus.bn5x.net
   - DOMAIN-SUFFIX,disneyredirects.com
   - DOMAIN-SUFFIX,disneystreaming.com
   - DOMAIN-SUFFIX,disneytickets.co.uk
+  - DOMAIN-SUFFIX,streamingdisney.net
   - DOMAIN-SUFFIX,disneyinflight.com
+  - DOMAIN-SUFFIX,disneyworld-go.com
   - DOMAIN-SUFFIX,espn.hb.omtrdc.net
+  - DOMAIN-SUFFIX,findyourlimits.com
   - DOMAIN-SUFFIX,hulu.hb.omtrdc.net
   - DOMAIN-SUFFIX,hulu.sc.omtrdc.net
-  - DOMAIN-SUFFIX,marvelsuperwar.com
   - DOMAIN-SUFFIX,moviesanywhere.com
   - DOMAIN-SUFFIX,skywalkersound.com
   - DOMAIN-SUFFIX,sorcerersarena.com
@@ -82,6 +86,7 @@ payload:
   - DOMAIN-SUFFIX,disneytvajobs.com
   - DOMAIN-SUFFIX,marvelpinball.com
   - DOMAIN-SUFFIX,nomadlandmovie.ch
+  - DOMAIN-SUFFIX,thisispolaris.com
   - DOMAIN-SUFFIX,watchdisneyfe.com
   - DOMAIN-SUFFIX,disney.sentry.io
   - DOMAIN-SUFFIX,disneyaulani.com
@@ -91,6 +96,7 @@ payload:
   - DOMAIN-SUFFIX,hulupurchase.com
   - DOMAIN-SUFFIX,originalhulu.com
   - DOMAIN-SUFFIX,registerhulu.com
+  - DOMAIN-SUFFIX,shops-disney.com
   - DOMAIN-SUFFIX,starwarskids.com
   - DOMAIN-SUFFIX,abc-studios.com
   - DOMAIN-SUFFIX,abc7chicago.com
@@ -106,6 +112,7 @@ payload:
   - DOMAIN-SUFFIX,hulunetwork.com
   - DOMAIN-SUFFIX,hulupremium.com
   - DOMAIN-SUFFIX,marvelparty.net
+  - DOMAIN-SUFFIX,spaindisney.com
   - DOMAIN-SUFFIX,wwwhuluplus.com
   - DOMAIN-SUFFIX,disneybaby.com
   - DOMAIN-SUFFIX,disneyplus.com
@@ -114,7 +121,9 @@ payload:
   - DOMAIN-SUFFIX,hulurussia.com
   - DOMAIN-SUFFIX,hulusports.com
   - DOMAIN-SUFFIX,hulustream.com
+  - DOMAIN-SUFFIX,joinmaidez.com
   - DOMAIN-SUFFIX,natgeomaps.com
+  - DOMAIN-SUFFIX,playmation.com
   - DOMAIN-SUFFIX,shopdisney.com
   - DOMAIN-SUFFIX,star-latam.com
   - DOMAIN-SUFFIX,disney.com.au
@@ -129,7 +138,9 @@ payload:
   - DOMAIN-SUFFIX,lucasfilm.com
   - DOMAIN-SUFFIX,watchespn.com
   - DOMAIN-SUFFIX,abc7news.com
+  - DOMAIN-SUFFIX,babyzone.com
   - DOMAIN-SUFFIX,callhulu.com
+  - DOMAIN-SUFFIX,detpress.com
   - DOMAIN-SUFFIX,disney.co.il
   - DOMAIN-SUFFIX,disney.co.jp
   - DOMAIN-SUFFIX,disney.co.kr
@@ -146,6 +157,7 @@ payload:
   - DOMAIN-SUFFIX,hulugans.com
   - DOMAIN-SUFFIX,huluplus.com
   - DOMAIN-SUFFIX,huluteam.com
+  - DOMAIN-SUFFIX,mushymush.tv
   - DOMAIN-SUFFIX,natgeotv.com
   - DOMAIN-SUFFIX,starwars.com
   - DOMAIN-SUFFIX,abcnews.com
@@ -162,7 +174,9 @@ payload:
   - DOMAIN-SUFFIX,huluusa.com
   - DOMAIN-SUFFIX,payhulu.com
   - DOMAIN-SUFFIX,starott.com
+  - DOMAIN-SUFFIX,112263.com
   - DOMAIN-SUFFIX,abc7ny.com
+  - DOMAIN-SUFFIX,babble.com
   - DOMAIN-SUFFIX,dilcdn.com
   - DOMAIN-SUFFIX,disney.com
   - DOMAIN-SUFFIX,dssott.com
@@ -204,12 +218,18 @@ payload:
   - DOMAIN-SUFFIX,disney.ru
   - DOMAIN-SUFFIX,disney.se
   - DOMAIN-SUFFIX,disney.sg
+  - DOMAIN-SUFFIX,hooloo.tv
+  - DOMAIN-SUFFIX,hoolu.com
   - DOMAIN-SUFFIX,mickey.tv
   - DOMAIN-SUFFIX,pixar.com
   - DOMAIN-SUFFIX,6abc.com
   - DOMAIN-SUFFIX,abc7.com
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,espn.net
+  - DOMAIN-SUFFIX,hoolu.tv
+  - DOMAIN-SUFFIX,hu1u.com
+  - DOMAIN-SUFFIX,huloo.cc
+  - DOMAIN-SUFFIX,huloo.tv
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,ngeo.com
   - DOMAIN-SUFFIX,abc.com

@@ -1,12 +1,12 @@
 # Telegram
 
-这一集像一间不打烊的电报房。三份文件，55 条。域名 28 条，收 Telegram、Telegra.ph、Fragment、TON 等服务，名头各异，电文却都往一处送。进程 12 条最有意思：官方客户端与第三方客户端的安卓包名、桌面端进程名并排收着，其中大半是第三方客户端。这间电报房不只认自家的电报员，谁来发电报，都替他送到。IP 15 条，是全球地址段，如一张摊开的地图，标着这间电报房在各地的落点。三份文件，55 条，都落到 Telegram 组。
+这一集像一间不打烊的电报房。三份文件，52 条。域名 25 条，收 Telegram、Telegra.ph、Fragment、TON 等服务，名头各异，电文却都往一处送。进程 12 条最有意思：官方客户端与第三方客户端的安卓包名、桌面端进程名并排收着，其中大半是第三方客户端。这间电报房不只认自家的电报员，谁来发电报，都替他送到。IP 15 条，是全球地址段，如一张摊开的地图，标着这间电报房在各地的落点。三份文件，52 条，都落到 Telegram 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Telegram_Domain.yaml](Telegram_Domain.yaml) | 28 | Telegram 相关服务域名 |
+| [Telegram_Domain.yaml](Telegram_Domain.yaml) | 25 | Telegram 相关服务域名 |
 | [Telegram_Process.yaml](Telegram_Process.yaml) | 12 | Telegram 官方与第三方客户端进程 |
 | [Telegram_IP.yaml](Telegram_IP.yaml) | 15 | Telegram 全球 IP 地址段 |
 
@@ -54,4 +54,4 @@ rules:
 - 进程名单的 12 条里大半是第三方客户端的包名与进程名。用非官方客户端的人，流量一样被这一集接住。
 - 想让进程名单生效，先满足根 README「进程规则怎么生效」的前置，并确认 find-process-mode 不在 off 那一档。
 
-电报房这一本合上，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：九份文件，790 条，是一家的全账，Instagram、WhatsApp 与 Muse（Meta AI）三家还从主本里各提了一份独立集。
+电报房这一本合上，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：九份文件，791 条，是一家的全账，Instagram、WhatsApp 与 Muse（Meta AI）三家还从主本里各提了一份独立集。

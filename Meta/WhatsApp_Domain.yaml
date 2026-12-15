@@ -1,4 +1,4 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 07:01 · 共 9 条
+# 版本 v1.0.1 · 日期 2026-12-15 · 时间 23:06 · 共 10 条
 # 内容：WhatsApp 本体与官方短链等 WhatsApp 服务（自 Meta 主本提取的独立集）
 payload:
   - DOMAIN-SUFFIX,whatsappbrand.com
@@ -10,3 +10,4 @@ payload:
   - DOMAIN-SUFFIX,whatsapp.cc
   - DOMAIN-SUFFIX,whatsapp.tv
   - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-KEYWORD,whatsapp

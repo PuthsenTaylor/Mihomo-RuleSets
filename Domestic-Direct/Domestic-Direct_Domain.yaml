@@ -1,4 +1,4 @@
-# 版本 v2.6.31 · 日期 2026-12-15 · 时间 13:56 · 共 3042 条
+# 版本 v2.6.33 · 日期 2026-12-15 · 时间 23:06 · 共 3028 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务域名（伞形全量直连，独立海外品牌除外）
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -774,10 +774,6 @@ payload:
   - DOMAIN-SUFFIX,binance.vision
   - DOMAIN-SUFFIX,binanceapi.com
   - DOMAIN-SUFFIX,binancecnt.com
-  - DOMAIN-SUFFIX,binancezh.info
-  - DOMAIN-SUFFIX,binancezh.link
-  - DOMAIN-SUFFIX,binancezh.live
-  - DOMAIN-SUFFIX,binancezh.mobi
   - DOMAIN-SUFFIX,bitautoimg.com
   - DOMAIN-SUFFIX,bosszhipin.com
   - DOMAIN-SUFFIX,byteinspire.cn
@@ -1044,13 +1040,6 @@ payload:
   - DOMAIN-SUFFIX,bilivideo.net
   - DOMAIN-SUFFIX,binance.cloud
   - DOMAIN-SUFFIX,binanceru.net
-  - DOMAIN-SUFFIX,binancezh.biz
-  - DOMAIN-SUFFIX,binancezh.com
-  - DOMAIN-SUFFIX,binancezh.ink
-  - DOMAIN-SUFFIX,binancezh.kim
-  - DOMAIN-SUFFIX,binancezh.net
-  - DOMAIN-SUFFIX,binancezh.pro
-  - DOMAIN-SUFFIX,binancezh.top
   - DOMAIN-SUFFIX,bjnews.com.cn
   - DOMAIN-SUFFIX,bktencent.com
   - DOMAIN-SUFFIX,bnbstatic.com
@@ -1388,8 +1377,6 @@ payload:
   - DOMAIN-SUFFIX,biliintl.com
   - DOMAIN-SUFFIX,bilivideo.cn
   - DOMAIN-SUFFIX,binance.info
-  - DOMAIN-SUFFIX,binancezh.cc
-  - DOMAIN-SUFFIX,binancezh.co
   - DOMAIN-SUFFIX,bnbchain.org
   - DOMAIN-SUFFIX,bocichina.cn
   - DOMAIN-SUFFIX,bocifunds.cn
@@ -3042,4 +3029,3 @@ payload:
   - DOMAIN-SUFFIX,sohu
   - DOMAIN-SUFFIX,t.cn
   - DOMAIN-SUFFIX,z.ai
-  - DOMAIN-KEYWORD,binance
