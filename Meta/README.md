@@ -118,4 +118,4 @@ rules:
 - fbcdn 这类全家共用的基础设施只待在主本里，哪个提取集都不重复装它，如公用的门廊，只修一处。
 - Muse 想转投 AI 组的，把它那行规则的落点改过去即可。进程集的生效条件在根 README「进程规则怎么生效」，find-process-mode 避开 off 那一档。
 
-这一家的全账翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一本。下一本是 [Twitter](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Twitter)：五份文件，58 条，X 是主场，Grok 寄住其中，还按点名单提了一份 6 条的独立集。
+这一家的全账翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一本。下一本是 [Twitter](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Twitter)：五份文件，62 条，X 是主场，Grok 寄住其中，还按点名单提了一份 6 条的独立集。

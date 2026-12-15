@@ -5,6 +5,7 @@
 ## 2026-12-15
 
 - 每日巡检同步：Google_Domain v2.5.19 与 Gemini_Domain v1.0.3 并入 g.ai（v2fly PR #4449 google-deepmind 新增，Google Search AI Mode 入口；NS 委托 googledomains、解析落 Google 地址、实取跳转 google.com AI Mode，主本全量与 Gemini 提取集同收）。全仓 52 份 / 15,270 条。
+- Android/iOS 双平台审计修复第一部分（A 桶）：Domestic-Direct_Domain v2.6.31 并入 tuniu.com、coolapk.com、moji.com、maimai.cn、ly.com、gov.cn、acgvideo.com、yximgs.com（进程在册、域名不在册的主流域名，iOS 无进程时靠域名层接住）；AI_Domain v2.5.21 并入 host.livekit.cloud、turn.livekit.cloud（ChatGPT 语音）；Twitter_Domain v2.5.4 并入 tellapart.com，Twitter_IP v2.5.5 并入 185.45.4.0/22、192.48.236.0/23、202.160.128.0/22（Twitter 自有 ASN 宣告）；Apple_IP v2.5.2 并入 63.92.224.0/19、205.180.175.0/24（ARIN 登记 Apple）；Google_Domain v2.5.20 并入 gcr.io。根 README 新增 iOS 引用说明与 IP-ASN / GEOSITE / GEOIP 直达行清单，Google、Emby 两集补独立集单引与 iOS 注意，MAINTENANCE 内容检查第 13 项增 iOS 独立成立子条款（77 项计数不变）。全仓 52 份 / 15,287 条。
 
 ## 2026-12-13
 
