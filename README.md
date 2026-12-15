@@ -37,7 +37,7 @@
 - [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata)
 - [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)
 - [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
-- [MagicRule](https://magicrule.pages.dev/)（原 [GitHub 仓](https://github.com/magical404/MagicRule) 已迁至新站）
+- [MagicRule](https://magicrule.pages.dev/)（原 GitHub 仓已迁至新站）
 
 另有少量 blackmatrix7/ios_rule_script 存量条目：该项目已停更，条目保留在册、不再作为同步来源。
 
@@ -65,7 +65,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
   _IP 条目整理自上游 geoip 数据（Loyalsoldier/geoip、MetaCubeX/meta-rules-dat），并按 [MAINTENANCE.md](MAINTENANCE.md) 内容检查第 4、21 项以 RIPEstat / BGP 宣告核查：大集逐段须落在厂商 AS 宣告全集之内，或有登记依据；他家宣告且无登记依据的段不收。各文件头注的日期，即该文件最后修订日；IP 集不设固定过期日，时效靠每日巡检比对上游更新、过宣告核查后升版维持。各集头注与条数，逐文件对账如下：Google_IP 6,820 条（2026-12-11，全家共用 ASN 宣告）、Netflix_IP 1,121 条（2026-12-03）、Meta_IP 123 条（2026-12-03）、Domestic-Direct_IP 99 条（2026-12-06，头注名单内厂商自有段）、LAN_IP 29 条（2026-12-03，私有、保留等标准地址段，不涉厂商宣告）、Twitter_IP 20 条（2026-12-15）、Telegram_IP 15 条（2026-12-03）、Apple_IP 14 条（2026-12-15，含整个 17.0.0.0/8）、Github_IP 7 条（2026-12-15，官方 meta 核心段与自有宣告段）、Spotify_IP 4 条（2026-12-03，服务现行解析的 /32 单点，托管于 Google Cloud）、AI_IP 2 条（2026-11-26）。单点条目另行登记：全仓 IPv4 /32 单点共 266 条（Google_IP 205 条、Domestic-Direct_IP 39 条、Netflix_IP 15 条、Spotify_IP 4 条、AI_IP 2 条、Telegram_IP 1 条；IPv6 /128 单点为 0 条），单点地址时效最脆，整批复核到期日定为 2027-03-09，到期未复核的进观察名单。
 - **国内直连伞形制**
   国内直连集（Domestic-Direct）按主流厂商伞形收录：伞内全部产品线走直连，旗下海外面随伞直连（直连不通属正常结果）。
-  独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
+  独立海外品牌（TikTok、Temu、AliExpress、Lazada、Poizon 海外版等）除外；字节共用基础设施根域亦除外，整段归 TikTok 集走代理（见「手动接入」第 3 条）。交易所四家（币安、OKX、Gate、Bybit）与国内主要银行维持专套收录；未入集的国内服务由 GEOSITE,cn 兜底直连。
 - **只收官方**
   所有服务只收官方域名、IP 与应用，第三方服务与第三方服务器不收；Flow UHD 为点名例外。客户端工具的官方域名与进程按工具性质保留。GEOSITE 分类若混装第三方清单（如 category-emby 的公共服清单），不作兜底推荐。
 - **AI 集范围**
@@ -117,16 +117,16 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 | [Twitter](Twitter/) | Twitter_Domain v2.5.4、Grok_Domain v1.0.0、Twitter_Process v1.0.2、Grok_Process v1.0.1、Twitter_IP v2.5.5 | 62 | X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全量主本与 X 全球 IP 地址段；Grok 另有独立集可单独分流，想送去 AI 组改一行落点即可 |
 | [Github](Github/) | Github_Domain v1.0.2、Copilot_Domain v1.0.0、Github_Process v1.0.2、Github_IP v1.0.0 | 95 | GitHub 全量主本（域名、进程与官方核心 IP 段）；Copilot 另有独立集可单独分流或改指 AI 组，其 CLI 进程名与微软 Copilot 撞名故无进程层 |
 | [AI](AI/) | AI_Domain v2.5.22、AI_Process v1.0.4、AI_IP v2.5.1 | 221 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务与全线官方应用进程 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.34、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,240 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌除外） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.34、Domestic-Direct_Process v1.0.8、Domestic-Direct_IP v2.5.10 | 3,240 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌与字节共用根域除外） |
 
 ## 手动接入：rule-provider
 
 也可以在 Mihomo 配置中以 rule-provider 逐个引入，按需选用，不必全套照搬：
 
-手动引用多集时，顺序照下面写死，先命中者为准，错序即错结果。这就是配套三件套现行 72 条的骨架：
+手动引用多集时，顺序照下面写死，先命中者为准，错序即错结果。顺序骨架如下，其余顺序与配套三件套一致；Github_IP 为新建集、Copilot 为子集，两行均不在三件套内，手动骨架含此两行：
 
 1. LAN 前置：LAN_Domain、LAN_IP 先行，落 DIRECT。
-2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部，父集顺序固定：_Process → _Domain → _IP → 该集的 IP-ASN / GEOSITE / GEOIP（各集按现行配置原序）。子集（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）不在三件套 72 条内（72 条只含父集）；手动引用时，子集要走与父集不同的出口，须整组排在父集之前（与各集示例「独立集在前、主本在后」一致），否则会被父集先命中；子集与父集同出口时，顺序不影响结果。
+2. 代理各集按块引用，块序为 Spotify → Google → Apple → Netflix → Disney → Emby → TikTok → Telegram → Meta → Twitter → AI。Spotify 排在 Google 之前，是为它那 4 条托管于 Google Cloud 的 /32 先行命中，不被 Google_IP 的大段吞掉。每块内部，父集顺序固定：_Process → _Domain → _IP → 该集的 IP-ASN / GEOSITE / GEOIP（各集按现行配置原序）。子集（YouTube / Gemini / YTMusic、Instagram / WhatsApp / Muse、Grok、Copilot）不在配套三件套内（三件套只含父集）；手动引用时，子集要走与父集不同的出口，须整组排在父集之前（与各集示例「独立集在前、主本在后」一致），否则会被父集先命中；子集与父集同出口时，顺序不影响结果。
 3. TikTok 块必须在国内直连块之前。字节共用基础设施根域（pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi 系、amemv.com/.net、zijieapi/cdn/img/url/wap 的 .com/.net、activitybyte/byteactivity 系等）整段归 TikTok 集：海外字节 100% 不直连，抖音等国内面共用同一根域时一并走代理，误伤接受（用户 2026-12-15 裁定）。
 4. 国内直连块：DD_Process → DD_Domain → DD_IP → IP-ASN,132203 → GEOSITE,cn → GEOIP,CN。
 5. Github 块排在国内直连块之后，保 bybit-exchange.github.io 等条目先落直连；块内顺序为 Github_Process → Copilot_Domain → Github_Domain → Github_IP。
@@ -225,7 +225,7 @@ rules:
 1. 本仓库只提供规则数据文件，不提供任何代理节点、订阅或网络接入服务；规则要生效，需配合你自己的 Mihomo 配置与节点使用。
 2. 与预期不一致时，先核对配套配置的策略组与兜底设置，再判断是规则问题还是配置问题。
 3. 引用请用 raw 直链并保留自动更新间隔；下载后静态使用跟不上持续修订。
-4. 各集可独立取舍；只用几份时，GEOSITE / GEOIP 兜底按自己的配置习惯补齐。
+4. 各集可独立取舍；只用几份时，对应集的 IP-ASN / GEOSITE / GEOIP 直达行须按「手动接入」清单连同一起抄，不抄会漏；GEOSITE 分类若混装第三方清单，不作兜底推荐。
 5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 53 份文件、15,278 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
 
 ## 免责声明
@@ -249,7 +249,7 @@ rules:
 | DustinWin/ruleset_geodata | GNU GPL v3 | [LICENSE](https://github.com/DustinWin/ruleset_geodata/blob/HEAD/LICENSE) |
 | Loyalsoldier/geoip | CC BY-SA 4.0 | [LICENSE](https://github.com/Loyalsoldier/geoip/blob/HEAD/LICENSE) |
 | Aethersailor/Custom_OpenClash_Rules | CC BY-SA 4.0 | [LICENCE](https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/HEAD/LICENCE) |
-| MagicRule（magical404） | MIT License | [LICENSE](https://github.com/magical404/MagicRule/blob/HEAD/LICENSE) |
+| MagicRule（magical404） | MIT License（原仓登记） | 原仓已迁至新站，现行站点未见许可文本 |
 | blackmatrix7/ios_rule_script（存量条目来源，已停更、不再同步） | GNU GPL v2 | [LICENSE](https://github.com/blackmatrix7/ios_rule_script/blob/HEAD/LICENSE) |
 
 - 本仓库没有逐条条目的来源映射表：条目经多源合并、逐条审计后按集编排，单条的原始出处以各来源项目的对应清单为准。再分发时须同时遵守上表各来源的许可，GPL 与 CC BY-SA 来源的条目受其 copyleft 条款约束。
