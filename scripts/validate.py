@@ -27,16 +27,13 @@
      Spotify 块先行命中）。其余跨文件 IP 包含/相等一律不放行。
   C. 域名遮蔽登记（后缀/关键词跨目录覆盖，同目录内属提取集模型
      设计内、直接放行）：
-     - DD 的 pstatp.com、volces.com 后缀覆盖 TikTok 集条目：TikTok
-       块在配置中排在 DD 块之前先命中，遮蔽不生效（字节共享基础
-       设施条目）。
      - DD 的 qq.com 后缀覆盖 LAN 的 localhost.*.qq.com 条目：LAN
        与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。
      - Github 的 github.io 后缀覆盖 DD 的 bybit-exchange.github.io：
        DD 块排在 Github 块之前先命中，遮蔽不生效。
-     - TikTok_Process 的 AND 内层 pstatp.com 条件覆盖 DD 的
-       pstatp.com 后缀：该条件只对 TikTok 应用进程生效，属防漏
-       口径（TikTok 流量不得直连），DD 后缀对其余流量照常生效。
+     - TikTok 的 pstatp.com、volces.com 等共用根域整段在 TikTok 集
+       （海外字节不直连口径，2026-12-15 裁定）；DD 无同根条目，
+       若再出现同根条目按未登记遮蔽判失败，不设放行。
      - Telegram 的 telegram 关键词覆盖 Meta 的 instanttelegram.com：
        该域名属 Meta 防御注册、留 Meta 集，关键词抢先为已登记的
        知悉格局。
@@ -76,15 +73,9 @@ INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
 # 依据见文件头注登记 C，新增登记须逐项注明依据。
 SHADOW_ALLOWANCES = {
     ("Domestic-Direct/Domestic-Direct_Domain.yaml",
-     "DOMAIN-SUFFIX,pstatp.com", "TikTok"),
-    ("Domestic-Direct/Domestic-Direct_Domain.yaml",
-     "DOMAIN-SUFFIX,volces.com", "TikTok"),
-    ("Domestic-Direct/Domestic-Direct_Domain.yaml",
      "DOMAIN-SUFFIX,qq.com", "LAN"),
     ("Github/Github_Domain.yaml",
      "DOMAIN-SUFFIX,github.io", "Domestic-Direct"),
-    ("TikTok/TikTok_Process.yaml",
-     "DOMAIN-SUFFIX,pstatp.com", "Domestic-Direct"),
     ("Telegram/Telegram_Domain.yaml",
      "DOMAIN-KEYWORD,telegram", "Meta"),
 }

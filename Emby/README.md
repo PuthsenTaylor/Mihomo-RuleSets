@@ -49,4 +49,4 @@ rules:
 - 进程名单要起作用，根 README「进程规则怎么生效」是必读前置，find-process-mode 记得避开 off 那一档。
 - iOS 上进程层整层失效，这本只剩 10 条域名，只管官方、Flow UHD 例外与客户端工具的云端服务；第三方公共服与自建服不收、地址不在集内，iOS 上抓不住，用的人自行加自己的服务器域名。GEOSITE 的 category-emby 类装的是第三方公共服清单，不作兜底推荐；GEOIP 没有 Emby 类。
 
-从这一本回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续翻。下一本是 [TikTok](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/TikTok)，分量与性情都陡然一变：270 条域名收 TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施，11 条进程管着各区域版 TikTok。那是全仓防漏等级最高的一本。
+从这一本回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续翻。下一本是 [TikTok](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/TikTok)，分量与性情都陡然一变：278 条域名收 TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务及全球共用基础设施，11 条进程管着各区域版 TikTok。那是全仓防漏等级最高的一本。

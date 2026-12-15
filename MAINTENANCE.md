@@ -58,7 +58,7 @@
 7. **关键词捕获面**：DOMAIN-KEYWORD 条目不会抢先捕获不相干的站点，尤其是国内站。
 8. **冗余**：不重复收录，不被更宽的条目盖住；遮蔽按实际命中顺序算。
 9. **跨集**：与其他集不重复、不互相遮蔽、分流方向不冲突。
-10. **方向**：国内厂商全直连、国外厂商全代理，两个生态不串道；TikTok 等海外品牌绝不漏到直连。
+10. **方向**：国内厂商全直连、国外厂商全代理，两个生态不串道；TikTok 等海外品牌绝不漏到直连。**海外字节不直连子条款（2026-12-15 用户裁定，不单独计数）**：TikTok 与字节海外服务 100% 不得走直连；字节共用基础设施根域（pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi/volcengine-api 系 .com、volcfcdnbyte.com、volclivebyte.com、amemv.com/.net、zijieapi/cdn/img/url/wap 的 .com/.net、activitybyte.com、byteactivity 系、bdactivity.com）整段归 TikTok 集，不得回迁 Domestic-Direct，抖音等国内面误伤走代理接受。DD 中字节系后缀逐条核海外可用性，不能排除海外用的搬 TikTok 集；纯国内产品面（抖音/头条/飞书/火山/西瓜及 .cn 根域）留 DD。上游带回共用根域至 DD 不得自动并入。
 11. **纯度**：每个集只收本分服务，不以厂商从属为由寄放不相干的服务。**只收官方子条款（2026-12-15 用户裁定，不单独计数）**：所有服务只收官方域名、IP 与应用，第三方服务与第三方服务器不收，Flow UHD 为点名唯一服务器例外；客户端工具的官方域名与进程按工具性质保留，收购资产与防御注册按官方持有保留。GEOSITE 分类混装第三方清单的（如 category-emby 公共服清单）不作兜底推荐。已删登记防回潮：Emby uhdnow.online、uhdgo.com（无证据属 Flow UHD 例外）；Telegram telega.one、mbrx.app、usercontent.dev；AI oystermercury.top；DD binancezh 系 13 域与 DOMAIN-KEYWORD,binance 宽关键词；Disney marvelsuperwar.com、disneyplus.bn5x.net。上游带回不得自动并入。
 12. **回潮**：已删除的条目不被上游重新带回，已裁定的条目不被反向操作。**抖音进程改裁登记（2026-12-06）**：
   - 抖音本体与极速版进程（com.ss.android.ugc.aweme、com.ss.android.ugc.aweme.lite）原裁定不收录，用户 2026-12-06 改裁收录于 Domestic-Direct_Process。
@@ -123,7 +123,7 @@
 21. **宣告核查方法**：大集 IP 段以厂商 AS 宣告全集做包含判定，逐条须落在厂商宣告内或有登记依据；未宣告的厂商登记空间与由他 AS 宣告的条目逐项登记观察；数据源查询失败经重试仍无果的记为查询失败，不作归属异常。（2026-12-06 增补）**Github_IP 登记（2026-12-15）**：185.199.108.0/22 为 GitHub 登记、Fastly 代播，2606:50c0::/32 为 GitHub 登记、子段 Fastly/Microsoft 代播，均按登记依据收录并观察；2620:112:3000::/44 为 AS36459 自有宣告、官方 meta 未列。Actions/Codespaces/importer/shared_ingress 等共享云出站源与入口段不收，上游或 meta 带回不得自动并入；巡检只盯 meta 核心段变化。
 22. **存量证据复核**：已收录条目的证据一时不可复现的，登记待复核，不以单轮查无为由删除；取得反证后再按裁定处置。（2026-12-06 增补）
 23. **清单外缺口反查**：定期以厂商实体全集（实体数据库、追踪器库、官方资产清单）与在册集做差集，专挖上游与 geosite 均未收录的在用基础设施根；差集候选须多源证据闭环才可入集，证据不足只登记。（2026-12-07 增补；首例：pglstatp.com 旗下 i18n-pglstatp.com 等 Pangle 海外遥测主机，经 Tracker Radar 与 AppGoblin 实测互证后以精确域名补入 TikTok 集。）
-24. **跨集接口配对检查**：跨集共享的根域须双侧在册、条目形态与分工明确，并按配套配置的规则顺序做命中模拟，验分工无串道——一侧的海外面不得被另一侧误抓直连，国内面不得被海外集误抓。（2026-12-07 增补；首例范本：TikTok 与 Domestic-Direct 配对专项，共享根 volces.com、pstatp.com、akamaized.net 经顺序模拟无串道。）
+24. **跨集接口配对检查**：跨集共享的根域须双侧在册、条目形态与分工明确，并按配套配置的规则顺序做命中模拟，验分工无串道——一侧的海外面不得被另一侧误抓直连，国内面不得被海外集误抓。（2026-12-07 增补；首例范本：TikTok 与 Domestic-Direct 配对专项，共享根 volces.com、pstatp.com 已整段归 TikTok 集（2026-12-15 海外字节不直连裁定），akamaized.net 经顺序模拟无串道。）
 25. **复核到期登记**：单点 IPv4 /32 条目（现行 266 条）与 _Process 全部条目整批登记复核到期日 2027-03-09；巡检每轮核对到期登记，到期未复核的条目进观察名单，不自动删除。（2026-12-09 增补）
 
 **缺口抉择执行登记（2026-12-07）**：
