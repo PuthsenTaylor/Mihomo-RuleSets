@@ -2,6 +2,10 @@
 
 本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。
 
+## 2026-12-16
+
+- 每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
+
 ## 2026-12-15
 
 - README 文字口径修订（全量审计 7 处）：根 README 手动骨架改述并注明 Github_IP 与 Copilot 两行不在三件套内（不再称三件套现行 72 条）；国内直连伞形制与 DD、AI 两集补字节共用根域整段归 TikTok 的例外；DD 进程构成改准（含 Binance.exe、OKX.exe 两条 Windows 进程名）；使用须知直达行口径与手动接入对齐；MagicRule 原仓已迁站，来源清单与许可行去除失效链接、许可断言弱化为原仓登记；Emby 开篇与只收官方口径对齐；Github 示例措辞与 rules 顺序对齐。规则条目未动，全仓 53 份 / 15,278 条。
