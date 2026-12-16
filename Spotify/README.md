@@ -7,7 +7,7 @@
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
 | [Spotify_Domain.yaml](Spotify_Domain.yaml) | 31 | Spotify 相关服务域名 |
-| [Spotify_Process.yaml](Spotify_Process.yaml) | 8 | Spotify 全线应用进程 |
+| [Spotify_Process.yaml](Spotify_Process.yaml) | 8 | Spotify 应用进程 |
 | [Spotify_IP.yaml](Spotify_IP.yaml) | 4 | Spotify 登记单点（待真实解析复核） |
 
 ## 引用示例

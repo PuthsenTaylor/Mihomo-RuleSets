@@ -51,6 +51,6 @@ rules:
 
 - 已登记的 31 个字节共用根域整段归本集，任意子域只命中 TikTok、不直连，抖音等国内面误伤接受。保证范围止于已登记根域与 4 条 ASN 直达行：未登记的新域名、共享 CDN 与云厂商 ASN 的纯 IP 不在保证内，落点由 MATCH 与其余规则决定；MATCH 须落代理组。经共享 CDN、云、合作方 ASN 投递且无域名可辨的纯 IP 落 MATCH 走代理；若其地址被 GEOIP,CN 判为国内，存在直连残余风险，此为已知边界，不以 GEOIP,tiktok（无此类别）或云整段补。
 - 进程名单不设复合规则：TikTok 本体进程整应用进本集，pstatp.com 等共用根域靠域名整段接住，两路各自独立；iOS 无进程靠域名整段与 ASN 直达行。进程集的生效条件见根 README「进程规则怎么生效」，find-process-mode 切勿设成 off。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
+- iOS 上进程层整层静默失效，本集无 IP 层，只引域名层并连同 4 条 ASN 直达行一起抄（见根 README「iOS 怎么引」）。
 
 这一集责任最重，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Spotify](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Spotify)，气氛为之一轻：三份文件只有 43 条，域名 31 条、进程 8 条，IP 名单只有 4 条单点。

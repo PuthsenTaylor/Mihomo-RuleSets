@@ -1,6 +1,6 @@
 # Telegram
 
-这一集像一间不打烊的电报房。三份文件，52 条。域名 25 条，收 Telegram、Telegra.ph、Fragment、TON 等服务，含 iMe、Swiftgram、Nicegram 第三方客户端官方 API 与站点域名，含 Contest、Quiz Directory、Comments、Graph、TON Center 等官方生态域名。进程 12 条最有意思：官方客户端与第三方客户端的安卓包名、桌面端进程名并排收着，其中大半是第三方客户端。这间电报房不只认自家的电报员，谁来发电报，都替他送到。IP 15 条，是全球地址段，如一张摊开的地图，标着这间电报房在各地的落点。三份文件，52 条，都落到 Telegram 组。
+这一集像一间不打烊的电报房。三份文件，52 条。域名 25 条，收 Telegram、Telegra.ph、Fragment、TON 等服务，含 iMe、Swiftgram、Nicegram 第三方客户端官方 API 与站点域名，含 Contest、Quiz Directory、Comments、Graph、TON Center 等官方生态域名。进程 12 条最有意思：官方客户端与第三方客户端的安卓包名、桌面端进程名并排收着，其中大半是第三方客户端。这间电报房不只认自家的电报员，谁来发电报，都替他送到。IP 15 条，是自有 ASN 地址段，如一张摊开的地图，标着这间电报房在各地的落点。三份文件，52 条，都落到 Telegram 组。
 
 ## 文件
 
@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Telegram_Domain.yaml](Telegram_Domain.yaml) | 25 | Telegram 相关服务域名 |
 | [Telegram_Process.yaml](Telegram_Process.yaml) | 12 | Telegram 官方与第三方客户端进程 |
-| [Telegram_IP.yaml](Telegram_IP.yaml) | 15 | Telegram 全球 IP 地址段 |
+| [Telegram_IP.yaml](Telegram_IP.yaml) | 15 | Telegram 自有 ASN IP 地址段 |
 
 ## 引用示例
 

@@ -7,7 +7,7 @@
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
 | [Netflix_Domain.yaml](Netflix_Domain.yaml) | 33 | Netflix、Fast.com 等服务域名 |
-| [Netflix_Process.yaml](Netflix_Process.yaml) | 3 | 奈飞全线应用进程 |
+| [Netflix_Process.yaml](Netflix_Process.yaml) | 3 | 奈飞安卓与安卓电视应用进程（桌面靠域名层） |
 | [Netflix_IP.yaml](Netflix_IP.yaml) | 23 | 奈飞自有 ASN 宣告 IP 地址段 |
 
 ## 引用示例

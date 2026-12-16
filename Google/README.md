@@ -120,4 +120,4 @@ rules:
 - 九份里四份是进程集。进程集要生效，find-process-mode 不能停在 off 那一档；三档的分别，根 README「进程规则怎么生效」中写得明白。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-这一集是全仓最厚的一本。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 10 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。
+这一集是代理侧最厚的一本，全仓只逊于国内直连集。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 10 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。

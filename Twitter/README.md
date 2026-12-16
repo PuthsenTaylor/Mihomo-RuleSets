@@ -10,7 +10,7 @@
 | [Grok_Domain.yaml](Grok_Domain.yaml) | 10 | Grok（xAI）独立集域名 |
 | [Twitter_Process.yaml](Twitter_Process.yaml) | 5 | X 全量应用进程 |
 | [Grok_Process.yaml](Grok_Process.yaml) | 3 | Grok 独立集进程 |
-| [Twitter_IP.yaml](Twitter_IP.yaml) | 20 | X 全球 IP 地址段 |
+| [Twitter_IP.yaml](Twitter_IP.yaml) | 20 | X 自有 IP 地址段 |
 
 ## 无此层
 

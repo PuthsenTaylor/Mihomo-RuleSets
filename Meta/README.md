@@ -1,6 +1,6 @@
 # Meta
 
-这一集是一个大户人家的全账。九份文件，793 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全线服务，先全量装进主本：域名 549 条、进程 14 条，一家老小，一个不缺。含官方防御注册域名，防御注册不等于现行服务入口；含 Meta Business Suite（原 Facebook Pages）。后来有三家从主本里分了出去，各自立集：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 4 条；Muse（Meta AI），域名 8 条、进程 1 条，想转投 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。分了家，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，793 条，都落到 Meta 组。
+这一集是一个大户人家的全账。九份文件，793 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等全线服务，先全量装进主本：域名 549 条、进程 14 条，一家老小，一个不缺。含官方防御注册域名，防御注册不等于现行服务入口；含 Meta Business Suite（原 Facebook Pages）；workplace.com 为官方持有域名保留，不代表 Workplace 现行服务入口。后来有三家从主本里分了出去，各自立集：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 4 条；Muse（Meta AI），域名 8 条、进程 1 条，想转投 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。分了家，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，793 条，都落到 Meta 组。
 
 ## 文件
 

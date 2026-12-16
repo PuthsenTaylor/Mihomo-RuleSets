@@ -1,13 +1,18 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应：v2026.12.15.5 = a18cf6d（2026-12-16），其余 tag 以远端 tag 列表为准，本文件不逐一登记。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
 
 ## 2026-12-16
 
-- 每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
+本日条目按落地时刻新→旧排列。
 
-- README 文字口径修订（全量审计 7 处）：根 README 手动骨架改述并注明 Github_IP 与 Copilot 两行不在三件套内（不再称三件套现行 72 条）；国内直连伞形制与 DD、AI 两集补字节共用根域整段归 TikTok 的例外；DD 进程构成改准（含 Binance.exe、OKX.exe 两条 Windows 进程名）；使用须知直达行口径与手动接入对齐；MagicRule 原仓已迁站，来源清单与许可行去除失效链接、许可断言弱化为原仓登记；Emby 开篇与只收官方口径对齐；Github 示例措辞与 rules 顺序对齐。规则条目未动，全仓 53 份 / 15,278 条。
-- 盲审四路分拣落地（域名、IP/ASN、进程、README/结构）：域名删 216 条、加 21 条（共享租户整段、普通品牌宽关键词、NXDOMAIN 死域、已关停产品与同文件遮蔽冗余删除；Gate 为用户点名保留、火币维持清出）；进程 293 → 319 条（通用名与第三方通用播放器删除，桌面端与主流缺口补齐，AND 复合规则删除）；IP 层按生成规则重生成（Google_IP 为 goog.json 减 cloud.json 净段 397 条、Netflix_IP 自有 ASN 23 条、Meta_IP 四 ASN 132 条、Domestic-Direct_IP 收窄至爱奇艺 AS133865 3 条、AI_IP 换 OpenAI 与 Anthropic 自有段 7 条、新建 Disney_IP 55 条）；ASN 直达行补完整至 32 条，云 ASN 与 GEOIP 服务类不设行；TikTok 边界如实收窄、只收官方例外明示、来源九家与 MagicRule 索引性质写明。MAINTENANCE 防回潮登记与口径子条款同步，77 项计数不变。全仓 54 份 / 7,560 条。同日独立复核后修正 5 项文档声称（IPv4 /32 单点实为 5 条、IP-ASN 不入集为设计选择、Spotify 单点待真实解析复核、宽捕获方向含直连侧、Twitter_IP 与生成口径例外限定），规则 payload 未动。
+- （14:47 后）盲审第二轮衔接修复：真不一致 12 处、轻微 5 处、含糊声称 8 类逐条修到文字与实况一致（品牌计数、重复账 297×1+4×2=305、最高级表述、TikTok iOS 层、覆写脚本范围、AI 尾置行注释陷阱、本日志时序与 tag 登记、77 项构成算式、出处与母公司表述、DD IP 表述、文档同步项改述；31 个字节共用根域逐个枚举复算；直达行块照抄陷阱、provider 拉取通道、Github 示例定义序对齐）。规则仅删 Apple_Domain 一条同文件遮蔽冗余（buy.itunes.apple.com 被 apple.com 后缀覆盖，v2.5.14/857 → v2.5.15/856）。全仓 54 份 / 7,559 条。
+
+- （14:39）盲审四路分拣落地（域名、IP/ASN、进程、README/结构）：域名删 216 条、加 21 条（共享租户整段、普通品牌宽关键词、NXDOMAIN 死域、已关停产品与同文件遮蔽冗余删除；Gate 为用户点名保留、火币维持清出）；进程 293 → 319 条（通用名与第三方通用播放器删除，桌面端与主流缺口补齐，AND 复合规则删除）；IP 层按生成规则重生成（Google_IP 为 goog.json 减 cloud.json 净段 397 条、Netflix_IP 自有 ASN 23 条、Meta_IP 四 ASN 132 条、Domestic-Direct_IP 收窄至爱奇艺 AS133865 3 条、AI_IP 换 OpenAI 与 Anthropic 自有段 7 条、新建 Disney_IP 55 条）；ASN 直达行补完整至 32 条，云 ASN 与 GEOIP 服务类不设行；TikTok 边界如实收窄、只收官方例外明示、来源九家与 MagicRule 索引性质写明。MAINTENANCE 防回潮登记与口径子条款同步，77 项计数不变。全仓 54 份 / 7,560 条（差额账：15,282→7,560 共减 7,722 条 = 域名净减 195、进程净增 26、IP 层净减 7,553；Github_IP 由 v1.0.0/7 条升 v1.0.1/10 条，Apple_IP、LAN_IP、Spotify_IP、Telegram_IP、Twitter_IP 现行版见根 README 总表）。逐文件现行版本号以根 README 文件清单表与各文件头注为准，本条不逐份复列；当日巡检版 Google_Domain v2.5.21、YouTube_Domain v1.0.2、AI_Domain v2.5.23 已被本轮升版取代（现行 v2.5.22 / v1.0.3 / v2.5.24）。同日独立复核后修正 5 项文档声称（IPv4 /32 单点实为 5 条、IP-ASN 不入集为设计选择、Spotify 单点待真实解析复核、宽捕获方向含直连侧、Twitter_IP 与生成口径例外限定），规则 payload 未动。
+
+- （08:00 巡检）每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
+
+- （01:16）README 文字口径修订（全量审计 7 处）：根 README 手动骨架改述并注明 Github_IP 与 Copilot 两行不在三件套内（不再称三件套现行 72 条）；国内直连伞形制与 DD、AI 两集补字节共用根域整段归 TikTok 的例外；DD 进程构成改准（含 Binance.exe、OKX.exe 两条 Windows 进程名）；使用须知直达行口径与手动接入对齐；MagicRule 原仓已迁站，来源清单与许可行去除失效链接、许可断言弱化为原仓登记；Emby 开篇与只收官方口径对齐；Github 示例措辞与 rules 顺序对齐。规则条目未动，全仓 53 份 / 15,278 条。
 
 ## 2026-12-15
 

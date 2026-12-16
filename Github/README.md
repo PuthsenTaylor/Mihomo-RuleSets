@@ -1,6 +1,6 @@
 # Github
 
-在所有规则集里，这一集最像一间工坊。四份文件，92 条，做的都是同一件事的周边。域名主本 64 条，代码托管与 API、容器镜像、企业云、状态页，皆在其列，还含 Copilot、npm、Actions 制品存储、Dependabot、Octocaptcha 等子服务与生态服务；不含 *.github.io 租户站点。进程只有 3 条，是移动应用与 GitHub Desktop，如工坊门口挂着的几块牌子；git 与 gh 命令行进程名过通用、不收。Copilot 另提取一份 15 条的独立集，主本仍全量保留，只记域名，不记进程。IP 层 10 条，只收官方 meta 核心与 hooks 段；actions、codespaces、copilot 等共享云段不收，纯 IP 漏面接受。185.199.108.0/22、2606:50c0::/32 为 Fastly 宣告的 Pages 与 hooks 段、官方 meta 登记保留，不设 AS54113 行。这一集有两处空着：没有 Copilot 的进程层，也没有 Copilot 的 IP 层（与 Github_IP 共用）。四份文件，92 条，最终都归到 Github 组名下。
+在所有规则集里，这一集最像一间工坊。四份文件，92 条，做的都是同一件事的周边。域名主本 64 条，代码托管与 API、容器镜像、企业云、状态页，皆在其列，还含 Copilot、npm、Actions 制品存储（github-cloud.s3.amazonaws.com 与 production-release-asset 等 S3 精确主机承载）、Dependabot、Octocaptcha 等子服务与生态服务；不含 *.github.io 租户站点。进程只有 3 条，是移动应用与 GitHub Desktop，如工坊门口挂着的几块牌子；git 与 gh 命令行进程名过通用、不收。Copilot 另提取一份 15 条的独立集，主本仍全量保留，只记域名，不记进程。IP 层 10 条，只收官方 meta 核心与 hooks 段；actions、codespaces、copilot 等共享云段不收，纯 IP 漏面接受。185.199.108.0/22、2606:50c0::/32 为 Fastly 宣告的 Pages 与 hooks 段、官方 meta 登记保留，不设 AS54113 行。这一集有两处空着：没有 Copilot 的进程层，也没有 Copilot 的 IP 层（与 Github_IP 共用）。四份文件，92 条，最终都归到 Github 组名下。
 
 ## 文件
 
@@ -9,7 +9,7 @@
 | [Github_Domain.yaml](Github_Domain.yaml) | 64 | GitHub 全线服务域名（全量主本） |
 | [Copilot_Domain.yaml](Copilot_Domain.yaml) | 15 | Copilot 独立集域名 |
 | [Github_Process.yaml](Github_Process.yaml) | 3 | GitHub 全量应用进程 |
-| [Github_IP.yaml](Github_IP.yaml) | 10 | GitHub 全球 IP 地址段 |
+| [Github_IP.yaml](Github_IP.yaml) | 10 | GitHub 官方 meta 核心与 hooks IP 段 |
 
 ## 无此层
 
@@ -21,14 +21,6 @@ Copilot 没有进程层与 IP 层。Copilot 无 Android 应用、CLI 进程名�
 
 ```yaml
 rule-providers:
-  Copilot_Domain:
-    type: http
-    behavior: classical
-    format: yaml
-    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Copilot_Domain.yaml
-    path: ./ruleset/Copilot_Domain.yaml
-    interval: 86400
-    size-limit: 2000
   Github_Process:
     type: http
     behavior: classical
@@ -37,6 +29,14 @@ rule-providers:
     path: ./ruleset/Github_Process.yaml
     interval: 86400
     size-limit: 1000
+  Copilot_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Copilot_Domain.yaml
+    path: ./ruleset/Copilot_Domain.yaml
+    interval: 86400
+    size-limit: 2000
   Github_Domain:
     type: http
     behavior: classical
