@@ -1,6 +1,6 @@
 # Spotify
 
-在三层齐全的集里，这一集最小，却一层不缺：域名 31 条、进程 8 条、IP 4 条，一共 43 条。域名收 Spotify、Spotify for Creators（原 Anchor）、Confidence、WhoSampled、Megaphone 等服务与收购生态。进程含安卓包名与桌面端进程名，本体、Kids、电视端、Spotify for Artists、WhoSampled 各有其位，其中还留着改名前的老包名 fm.anchor.android，像户口本上没有划掉的旧名。IP 只有四个 /32 登记单点地址，待真实解析复核，托管于 Google Cloud，非自有宣告；其中 2 条仍落在 Google_IP 净段内，故本集在规则顺序里排在 Google 集前面先行命中。AS8403 无宣告，无 ASN 直达行。三份文件，43 条，都落到 Spotify 组。
+在三层齐全的集里，这一集最小，却一层不缺：域名 31 条、进程 8 条、IP 1 条，一共 40 条。域名收 Spotify、Spotify for Creators（原 Anchor）、Confidence、WhoSampled、Megaphone 等服务与收购生态。进程含安卓包名与桌面端进程名，本体、Kids、电视端、Spotify for Artists、WhoSampled 各有其位，其中还留着改名前的老包名 fm.anchor.android，像户口本上没有划掉的旧名。IP 只有一条 /32 登记单点地址，dealer.spotify.com 现行解析得证，托管于 Google Cloud，非自有宣告。AS8403 无宣告，无 ASN 直达行。三份文件，40 条，都落到 Spotify 组。
 
 ## 文件
 
@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Spotify_Domain.yaml](Spotify_Domain.yaml) | 31 | Spotify 相关服务域名 |
 | [Spotify_Process.yaml](Spotify_Process.yaml) | 8 | Spotify 应用进程 |
-| [Spotify_IP.yaml](Spotify_IP.yaml) | 4 | Spotify 登记单点（待真实解析复核） |
+| [Spotify_IP.yaml](Spotify_IP.yaml) | 1 | Spotify 登记单点（现行解析得证） |
 
 ## 引用示例
 
@@ -49,11 +49,11 @@ rules:
 
 本集没有另设的 IP-ASN / GEOSITE / GEOIP 直达行。
 
-它的 IP 文件只有四个 /32，no-resolve 怎么写，仍以根 README「手动接入」的口径为准，如律例在册，照那段办。
+它的 IP 文件只有一条 /32，no-resolve 怎么写，仍以根 README「手动接入」的口径为准，如律例在册，照那段办。
 
 ## 注意
 
-- 四个 /32 为登记单点，托管于 Google Cloud，非自有宣告。2026-12-16 公共 DoH 复核仅 35.186.224.39 得证，35.186.224.47 与 104.154.127.126、104.154.127.247 未得证；四条保守保留，待真实解析复核后登记或删改。Spotify_IP 头注日期为登记修订日，不证明四址为现行解析。含 Spotify for Creators（原 Anchor）与 2025 年收购的 WhoSampled。
+- 一条 /32 为登记单点，托管于 Google Cloud，非自有宣告。2026-12-16 多源复核：35.186.224.39 为 dealer.spotify.com 现行解析，保留；35.186.224.47 与 104.154.127.126、104.154.127.247 无现行 Spotify 域名解析指向、反向解析为 bc.googleusercontent.com、443 无 Spotify 证书，属 GCP 租户空间，已删除并登记防回潮。含 Spotify for Creators（原 Anchor）与 2025 年收购的 WhoSampled。
 - 进程名单里留着 fm.anchor.android，那是 Spotify for Creators 改名前的旧身份。进程集的生效办法在根 README「进程规则怎么生效」，find-process-mode 不能停在 off 那一档。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 

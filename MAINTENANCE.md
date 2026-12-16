@@ -137,7 +137,7 @@
 22. **存量证据复核**：已收录条目的证据一时不可复现的，登记待复核，不以单轮查无为由删除；取得反证后再按裁定处置。（2026-12-06 增补）
 23. **清单外缺口反查**：定期以厂商实体全集（实体数据库、追踪器库、官方资产清单）与在册集做差集，专挖上游与 geosite 均未收录的在用基础设施根；差集候选须多源证据闭环才可入集，证据不足只登记。（2026-12-07 增补；首例：pglstatp.com 旗下 i18n-pglstatp.com 等 Pangle 海外遥测主机，经 Tracker Radar 与 AppGoblin 实测互证后以精确域名补入 TikTok 集。）
 24. **跨集接口配对检查**：跨集共享的根域须双侧在册、条目形态与分工明确，并按配套配置的规则顺序做命中模拟，验分工无串道——一侧的海外面不得被另一侧误抓直连，国内面不得被海外集误抓。（2026-12-07 增补；首例范本：TikTok 与 Domestic-Direct 配对专项，共享根 volces.com、pstatp.com 已整段归 TikTok 集（2026-12-15 海外字节不直连裁定），akamaized.net 经顺序模拟无串道。）
-25. **复核到期登记**：单点 IPv4 /32 条目（现行 5 条：Spotify_IP 4 条、Telegram_IP 1 条；IPv6 /32 大段 22 条非单点、不计入）与 _Process 全部条目整批登记复核到期日 2027-03-09；巡检每轮核对到期登记，到期未复核的条目进观察名单，不自动删除。（2026-12-09 增补）
+25. **复核到期登记**：单点 IPv4 /32 条目（现行 2 条：Spotify_IP 1 条、Telegram_IP 1 条；IPv6 /32 大段 22 条非单点、不计入）与 _Process 全部条目整批登记复核到期日 2027-03-09；巡检每轮核对到期登记，到期未复核的条目进观察名单，不自动删除。（2026-12-09 增补）
 
 **缺口抉择执行登记（2026-12-07）**：
 - 内容 23 首跑待裁项经裁定后落地。
@@ -152,7 +152,7 @@
 - 删除并登记防回潮（上游带回不得自动并入）：aplleipods.com、app0le.com、apple-appstore.cn、apple-ibooks.cn、apple-maps.cn、apple.com.mwcloudcdn.com、appleafrica.com、appleantilles.com、appleappstore.cn、appleclassicipod.com、applecom.com、appledns.com.cn、applepaycash.cn、applepaycash.com.cn、applepaysupplies.cn、applesiri.cn、appletv4.cn、appstoreapple.cn、atom.io、binance.cc、bytevcloudvod.com、copilot-stg.com、crowdtangle.com、ctrip.co.th、facebook.br、faceshift.cn、fbcdn-a.akamaihd.net、gcloudcstest.com、git.io、homepod.cn、icloud.net.cn、icloudapple.cn、igtv.com、itunesapple.cn、jcloudimg.net、lenovocust.cn、onefifteen.net、oppo.mobi、p.to、periscope.tv、pscp.tv、qcloud-edumall.com、qcloudcdntest.cn、qcloudmarket.com、qdwebim.com、qqgameapp.com、qqgamedesign.com、spotify-com.akamaized.net、tdnsdl2.cn、tdnsdl3.cn、tdnsdl5.cn、tellapart.com、tencent-gcloud.com、tencentbyod.com、tencentcloud-aiot.com、tencentcloudmarket.com、tencentdms.com、twitpic.com、vine.co、weibocdn.cn、xn--gtvz22d.wang、zhihu.dev、hulu.jp。Gate 交易所域名为用户点名保留，不在此列；火币与 HTX 已按 2026-12-06 口径清出，不得自动带回。
 - 形态红线：github.io、Blogspot 各国后缀、appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com、aliyuncs.com、myqcloud.com、myqcloud.net、gateway.ai.cloudflare.com、host.livekit.cloud、turn.livekit.cloud、ai.azure.com、bam.nr-data.net、plex.direct、ui.direct、ts.net 整段不得回潮；普通品牌 DOMAIN-KEYWORD 不得回潮，Netflix 窄串与 TikTok capcut、tiktok 为明示例外。云租户 IP 整段与云 ASN 直达行不得回潮。
 - 进程删除登记：Music、TV、WeatherWidget、com.apple.Maps、com.attempt.afusekt、com.oumi.utility.media.hub、com.riri.finflow、nekox.messenger、com.sankuai.youxuan 不得自动带回。X Lite、Apple Sony TV 包名、DD 存量六包名、TikTok 变体包名保守保留，登记巡检复核（2027-03-09 整批复核到期时未证实者再议）。
-- IP 生成登记（2026-12-16）：Google_IP 为 goog.json 减 cloud.json 净段再剔 Google Fiber；Netflix_IP、Disney_IP、Meta_IP 为 RIPEstat 现行宣告 collapse；Domestic-Direct_IP 中段逐段审计后仅爱奇艺 AS133865 三段保留，其余为阿里云、腾讯云 ASN、无宣告或运营商采样段，已删。Spotify_IP 四单点为登记单点、待真实解析复核（2026-12-16 公共 DoH 仅 35.186.224.39 得证，其余三址未得证），头注日期不证明现行解析。
+- IP 生成登记（2026-12-16）：Google_IP 为 goog.json 减 cloud.json 净段再剔 Google Fiber；Netflix_IP、Disney_IP、Meta_IP 为 RIPEstat 现行宣告 collapse；Domestic-Direct_IP 中段逐段审计后仅爱奇艺 AS133865 三段保留，其余为阿里云、腾讯云 ASN、无宣告或运营商采样段，已删。Spotify_IP 现行 1 条登记单点 35.186.224.39/32（dealer.spotify.com 现行解析得证）；35.186.224.47/32、104.154.127.126/32、104.154.127.247/32 于 2026-12-16 多源复核未得证（无现行 Spotify 域名解析指向、反向解析 bc.googleusercontent.com、443 无 Spotify 证书、AS396982 GCP 租户空间），已删除并登记防回潮，上游带回不得自动并入。
 
 ## 四、形式检查（22 项）
 
