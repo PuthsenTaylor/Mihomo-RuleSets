@@ -1,6 +1,7 @@
-# 版本 v2.5.10 · 日期 2026-12-15 · 时间 23:06 · 共 238 条
-# 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务
+# 版本 v2.5.11 · 日期 2026-12-16 · 时间 11:20 · 共 237 条
+# 内容：Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务；含上海、香港、东京迪士尼度假区域名，东京为 Oriental Land 运营的品牌家族面；含厂商官方防御注册与历史持有域名，防御注册不等于现行服务入口；不含 Reliance 控股 JioStar 运营的 Hotstar/JioHotstar、已停运 Star+、HJ Holdings 运营的 Hulu Japan 及授权第三方服务
 payload:
+  - DOMAIN,disney.my.sentry.io
   - DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
   - DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
   - DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
@@ -88,7 +89,6 @@ payload:
   - DOMAIN-SUFFIX,nomadlandmovie.ch
   - DOMAIN-SUFFIX,thisispolaris.com
   - DOMAIN-SUFFIX,watchdisneyfe.com
-  - DOMAIN-SUFFIX,disney.sentry.io
   - DOMAIN-SUFFIX,disneyaulani.com
   - DOMAIN-SUFFIX,disneyiejobs.com
   - DOMAIN-SUFFIX,disneyjunior.com
@@ -100,7 +100,6 @@ payload:
   - DOMAIN-SUFFIX,starwarskids.com
   - DOMAIN-SUFFIX,abc-studios.com
   - DOMAIN-SUFFIX,abc7chicago.com
-  - DOMAIN-SUFFIX,bam.nr-data.net
   - DOMAIN-SUFFIX,disney-asia.com
   - DOMAIN-SUFFIX,disney-plus.net
   - DOMAIN-SUFFIX,disneyarena.com

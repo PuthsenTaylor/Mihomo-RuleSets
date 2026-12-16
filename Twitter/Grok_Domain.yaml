@@ -1,8 +1,13 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 07:05 · 共 5 条
-# 内容：Grok、xAI 等 xAI 服务（自 Twitter 主本提取的独立集，可自行改指 AI 组）
+# 版本 v1.0.1 · 日期 2026-12-16 · 时间 11:20 · 共 10 条
+# 内容：Grok、xAI、Grok Build（原 Cursor）等 xAI 服务（自 Twitter 主本提取的独立集，可自行改指 AI 组）
 payload:
+  - DOMAIN-SUFFIX,cursor-cdn.com
   - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,cursorvm.com
   - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,x.ai

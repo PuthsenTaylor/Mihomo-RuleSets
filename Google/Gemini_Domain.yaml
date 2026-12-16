@@ -1,5 +1,5 @@
-# 版本 v1.0.3 · 日期 2026-12-15 · 时间 08:05 · 共 57 条
-# 内容：Gemini、AI Studio、NotebookLM、DeepMind 等 Google AI 服务（自 Google 主本提取的独立集）
+# 版本 v1.0.4 · 日期 2026-12-16 · 时间 11:20 · 共 56 条
+# 内容：Gemini、AI Studio、NotebookLM、DeepMind 等 Google AI 服务（自 Google 主本提取的独立集；含厂商官方防御注册域名，防御注册不等于现行服务入口）
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
@@ -57,4 +57,3 @@ payload:
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,g.ai
-  - DOMAIN-KEYWORD,antigravity

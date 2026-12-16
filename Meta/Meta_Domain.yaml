@@ -1,5 +1,5 @@
-# 版本 v2.5.9 · 日期 2026-12-06 · 时间 12:25 · 共 557 条
-# 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名
+# 版本 v2.5.10 · 日期 2026-12-16 · 时间 11:20 · 共 549 条
+# 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com
   - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
@@ -78,7 +78,6 @@ payload:
   - DOMAIN-SUFFIX,facebooksupplier.com
   - DOMAIN-SUFFIX,facebookswagemea.com
   - DOMAIN-SUFFIX,facebookvacation.com
-  - DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,friendfeed-media.com
   - DOMAIN-SUFFIX,instagramhilecim.com
   - DOMAIN-SUFFIX,instagramizlenme.com
@@ -197,7 +196,6 @@ payload:
   - DOMAIN-SUFFIX,bookstagram.com
   - DOMAIN-SUFFIX,careersatfb.com
   - DOMAIN-SUFFIX,celebgramme.com
-  - DOMAIN-SUFFIX,crowdtangle.com
   - DOMAIN-SUFFIX,dotfacebook.com
   - DOMAIN-SUFFIX,dotfacebook.net
   - DOMAIN-SUFFIX,expresswifi.com
@@ -463,7 +461,6 @@ payload:
   - DOMAIN-SUFFIX,facebok.com
   - DOMAIN-SUFFIX,facebol.com
   - DOMAIN-SUFFIX,faceboo.com
-  - DOMAIN-SUFFIX,facebook.br
   - DOMAIN-SUFFIX,facebook.ca
   - DOMAIN-SUFFIX,facebook.cc
   - DOMAIN-SUFFIX,facebook.hu
@@ -538,7 +535,6 @@ payload:
   - DOMAIN-SUFFIX,flow.dev
   - DOMAIN-SUFFIX,flow.org
   - DOMAIN-SUFFIX,hhvm.com
-  - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,klik.me
@@ -554,7 +550,3 @@ payload:
   - DOMAIN-SUFFIX,ig.me
   - DOMAIN-SUFFIX,wa.me
   - DOMAIN-SUFFIX,m.me
-  - DOMAIN-KEYWORD,facebook
-  - DOMAIN-KEYWORD,fbcdn
-  - DOMAIN-KEYWORD,instagram
-  - DOMAIN-KEYWORD,whatsapp

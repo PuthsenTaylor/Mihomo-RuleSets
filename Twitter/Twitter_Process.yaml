@@ -1,6 +1,8 @@
-# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 3 条
-# 内容：X / Twitter 与 xAI / Grok 应用进程（Android 包名；含 X 本体、X-Lite、Grok）
+# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 5 条
+# 内容：X / Twitter 与 xAI / Grok 应用进程（Android 包名与桌面端进程名；含 X 本体、X-Lite、Grok、Grok Build（原 Cursor）桌面进程名）
 payload:
   - PROCESS-NAME,ai.x.grok
   - PROCESS-NAME,com.twitter.android
   - PROCESS-NAME,com.x.android.lite
+  - PROCESS-NAME,Cursor
+  - PROCESS-NAME,Cursor.exe

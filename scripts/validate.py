@@ -22,21 +22,17 @@
      子集同目录并存、条目重合属设计内（如 Google 与 YouTube/Gemini/
      YTMusic、Meta 与 Instagram/WhatsApp/Muse、Twitter 与 Grok、
      Github 与 Copilot）。跨厂商目录的精确重复不放行。
-  B. IP 包含唯一登记：Spotify_IP 的条目落在 Google_IP 段内
-     （Spotify 的 4 条 /32 托管于 Google Cloud，已实证；配置中
+  B. IP 包含唯一登记：Spotify_IP 的 2 条 /32 落在 Google_IP
+     净段内（Spotify 单点托管于 Google Cloud，已实证；配置中
      Spotify 块先行命中）。其余跨文件 IP 包含/相等一律不放行。
   C. 域名遮蔽登记（后缀/关键词跨目录覆盖，同目录内属提取集模型
      设计内、直接放行）：
      - DD 的 qq.com 后缀覆盖 LAN 的 localhost.*.qq.com 条目：LAN
        与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。
-     - Github 的 github.io 后缀覆盖 DD 的 bybit-exchange.github.io：
-       DD 块排在 Github 块之前先命中，遮蔽不生效。
      - TikTok 的 pstatp.com、volces.com 等共用根域整段在 TikTok 集
        （海外字节不直连口径，2026-12-15 裁定）；DD 无同根条目，
        若再出现同根条目按未登记遮蔽判失败，不设放行。
-     - Telegram 的 telegram 关键词覆盖 Meta 的 instanttelegram.com：
-       该域名属 Meta 防御注册、留 Meta 集，关键词抢先为已登记的
-       知悉格局。
+     - github.io 整段与普通品牌关键词已删除，不再设遮蔽放行。
 
 任一校验不过，退出码为 1。
 """
@@ -57,8 +53,11 @@ HEADER_COUNT = re.compile(r"共\s*(\d+)\s*条")
 ENTRY_LINE = re.compile(r"^\s+-\s+(\S.*)$")
 
 # 仓内规则文件实际出现的规则类型（2026-12-09 全仓实读归纳）。
-# IP-ASN / PROCESS-PATH 不入 classical 集（IP-ASN 入集会整集加载为零），
-# 故不在白名单内：文件中出现即判失败。
+# IP-ASN / PROCESS-PATH 不入 classical 集，系设计选择：ASN 由
+# 配置直达行承载，落点、顺序与 no-resolve 可控，并避开客户端
+# 支持差异（见根 README）。边界：classical 含 IP-ASN 时，备有
+# ASN.mmdb 可正常加载，缺 ASN 数据库则整集不生效。两类均不在
+# 白名单内：出现即判失败。
 RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR",
               "PROCESS-NAME", "AND"}
 
@@ -74,10 +73,6 @@ INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
 SHADOW_ALLOWANCES = {
     ("Domestic-Direct/Domestic-Direct_Domain.yaml",
      "DOMAIN-SUFFIX,qq.com", "LAN"),
-    ("Github/Github_Domain.yaml",
-     "DOMAIN-SUFFIX,github.io", "Domestic-Direct"),
-    ("Telegram/Telegram_Domain.yaml",
-     "DOMAIN-KEYWORD,telegram", "Meta"),
 }
 
 

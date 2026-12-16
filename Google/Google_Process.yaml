@@ -1,7 +1,9 @@
-# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 37 条
-# 内容：Google 全线应用进程（Android 包名与桌面进程名；含 YouTube、Gemini 等）
+# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 41 条
+# 内容：Google 全线应用进程（Android 包名与桌面进程名；含 YouTube、Gemini、Google Health 等；Chrome 为通用浏览器进程名、不收，其流量靠域名/IP 层；桌面端仅 Google Drive 一条）
 payload:
   - PROCESS-NAME,com.android.vending
+  - PROCESS-NAME,com.fitbit.FitbitMobile
+  - PROCESS-NAME,com.google.android.apps.authenticator2
   - PROCESS-NAME,com.google.android.apps.bard
   - PROCESS-NAME,com.google.android.apps.books
   - PROCESS-NAME,com.google.android.apps.chromecast.app
@@ -14,6 +16,7 @@ payload:
   - PROCESS-NAME,com.google.android.apps.labs.language.tailwind
   - PROCESS-NAME,com.google.android.apps.magazines
   - PROCESS-NAME,com.google.android.apps.maps
+  - PROCESS-NAME,com.google.android.apps.messaging
   - PROCESS-NAME,com.google.android.apps.nbu.files
   - PROCESS-NAME,com.google.android.apps.photos
   - PROCESS-NAME,com.google.android.apps.subscriptions.red
@@ -30,6 +33,7 @@ payload:
   - PROCESS-NAME,com.google.android.dialer
   - PROCESS-NAME,com.google.android.gm
   - PROCESS-NAME,com.google.android.googlequicksearchbox
+  - PROCESS-NAME,com.google.android.inputmethod.latin
   - PROCESS-NAME,com.google.android.keep
   - PROCESS-NAME,com.google.android.play.games
   - PROCESS-NAME,com.google.android.videos

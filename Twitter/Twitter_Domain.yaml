@@ -1,5 +1,5 @@
-# 版本 v2.5.4 · 日期 2026-12-15 · 时间 13:56 · 共 33 条
-# 内容：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务域名
+# 版本 v2.5.5 · 日期 2026-12-16 · 时间 11:20 · 共 27 条
+# 内容：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
   - DOMAIN-SUFFIX,twitterflightschool.com
@@ -11,12 +11,9 @@ payload:
   - DOMAIN-SUFFIX,twitterinc.com
   - DOMAIN-SUFFIX,twitterstat.us
   - DOMAIN-SUFFIX,cursorapi.com
-  - DOMAIN-SUFFIX,tellapart.com
   - DOMAIN-SUFFIX,tweetdeck.com
   - DOMAIN-SUFFIX,cursorvm.com
-  - DOMAIN-SUFFIX,periscope.tv
   - DOMAIN-SUFFIX,grokbot.com
-  - DOMAIN-SUFFIX,twitpic.com
   - DOMAIN-SUFFIX,twitter.biz
   - DOMAIN-SUFFIX,twitter.com
   - DOMAIN-SUFFIX,twtrdns.net
@@ -28,9 +25,6 @@ payload:
   - DOMAIN-SUFFIX,twttr.net
   - DOMAIN-SUFFIX,twvid.com
   - DOMAIN-SUFFIX,grok.com
-  - DOMAIN-SUFFIX,pscp.tv
-  - DOMAIN-SUFFIX,vine.co
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,t.co
   - DOMAIN-SUFFIX,x.ai
-  - DOMAIN-KEYWORD,twitter

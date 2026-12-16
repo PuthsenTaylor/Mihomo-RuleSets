@@ -1,12 +1,15 @@
-# 版本 v1.0.8 · 日期 2026-12-06 · 时间 15:25 · 共 144 条
-# 内容：国内头部应用进程（腾讯、阿里、京东、百度、字节跳动国内、美团、网易、快手等厂商及银行、运营商、交易所客户端），按应用进程整体直连
+# 版本 v1.0.9 · 日期 2026-12-16 · 时间 11:20 · 共 154 条
+# 内容：国内头部应用进程（腾讯、阿里、京东、百度、字节跳动国内、美团、网易、快手等厂商及银行、运营商、交易所客户端），按应用进程整体直连；其中币安、OKX、Gate 交易所客户端（含 Binance.exe、OKX.exe 两条 Windows 进程）为维护者点名专套，整进程直连是有意设计，不代表其为国内服务；不认同此走向者引用前自行剔除这 7 条。本名单为国内头部精选（点名服务与各分类榜单头部），非全覆盖；未收的国内应用流量由 GEOSITE,cn / GEOIP,CN 兜底直连
 payload:
   - PROCESS-NAME,air.tv.douyu.android
   - PROCESS-NAME,Binance.exe
   - PROCESS-NAME,cmb.pb
   - PROCESS-NAME,cn.com.chsi.chsiapp
   - PROCESS-NAME,cn.com.cmbc.newmbank
+  - PROCESS-NAME,cn.com.spdb.mobilebank.per
   - PROCESS-NAME,cn.gov.tax.its
+  - PROCESS-NAME,cn.hsa.app
+  - PROCESS-NAME,cn.kuwo.player
   - PROCESS-NAME,cn.soulapp.android
   - PROCESS-NAME,cn.wps.moffice_eng
   - PROCESS-NAME,cn.xuexi.android
@@ -31,9 +34,11 @@ payload:
   - PROCESS-NAME,com.boohee.one
   - PROCESS-NAME,com.cainiao.wireless
   - PROCESS-NAME,com.cctv.yangshipin.app.androidp
+  - PROCESS-NAME,com.cebbank.mobile.cemb
   - PROCESS-NAME,com.chaozh.iReaderFree
   - PROCESS-NAME,com.chinamworld.bocmbci
   - PROCESS-NAME,com.chinamworld.main
+  - PROCESS-NAME,com.cib.cibmb
   - PROCESS-NAME,com.cmcc.cmvideo
   - PROCESS-NAME,com.coolapk.market
   - PROCESS-NAME,com.ct.client
@@ -46,6 +51,7 @@ payload:
   - PROCESS-NAME,com.dp.android.elong
   - PROCESS-NAME,com.dragon.read
   - PROCESS-NAME,com.duowan.kiwi
+  - PROCESS-NAME,com.ecitic.bank.mobile
   - PROCESS-NAME,com.eg.android.AlipayGphone
   - PROCESS-NAME,com.gateio.gateio
   - PROCESS-NAME,com.gotokeep.keep
@@ -57,11 +63,15 @@ payload:
   - PROCESS-NAME,com.immomo.momo
   - PROCESS-NAME,com.jd.jrapp
   - PROCESS-NAME,com.jingdong.app.mall
+  - PROCESS-NAME,com.jingyao.easybike
   - PROCESS-NAME,com.kuaishou.nebula
+  - PROCESS-NAME,com.kugou.android
   - PROCESS-NAME,com.larus.nova
   - PROCESS-NAME,com.lemon.lv
   - PROCESS-NAME,com.lianjia.beike
   - PROCESS-NAME,com.meitu.meiyancamera
+  - PROCESS-NAME,com.miHoYo.hkrpg
+  - PROCESS-NAME,com.miHoYo.Yuanshen
   - PROCESS-NAME,com.MobileTicket
   - PROCESS-NAME,com.moji.mjweather
   - PROCESS-NAME,com.moonshot.kimichat
@@ -72,6 +82,7 @@ payload:
   - PROCESS-NAME,com.okex.android
   - PROCESS-NAME,com.okinc.okex.gp
   - PROCESS-NAME,com.p1.mobile.putong
+  - PROCESS-NAME,com.pingan.paces.ccms
   - PROCESS-NAME,com.qidian.QDReader
   - PROCESS-NAME,com.qiyi.video
   - PROCESS-NAME,com.qq.reader
@@ -79,7 +90,6 @@ payload:
   - PROCESS-NAME,com.Qunar
   - PROCESS-NAME,com.sankuai.meituan
   - PROCESS-NAME,com.sankuai.meituan.takeoutnew
-  - PROCESS-NAME,com.sankuai.youxuan
   - PROCESS-NAME,com.sdu.didi.psnger
   - PROCESS-NAME,com.sf.activity
   - PROCESS-NAME,com.shizhuang.duapp

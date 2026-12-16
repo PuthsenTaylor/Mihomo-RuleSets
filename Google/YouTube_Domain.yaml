@@ -1,5 +1,5 @@
-# 版本 v1.0.2 · 日期 2026-12-16 · 时间 08:10 · 共 176 条
-# 内容：YouTube 本体、YouTube Music、YouTube Kids 及官方 API 等 YouTube 服务（自 Google 主本提取的独立集）
+# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 178 条
+# 内容：YouTube 本体、YouTube Music、YouTube Kids 及官方 API 等 YouTube 服务（自 Google 主本提取的独立集；含厂商官方防御注册域名，防御注册不等于现行服务入口）
 payload:
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
@@ -173,7 +173,9 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,ggpht.cn
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
   - DOMAIN-SUFFIX,yt.be

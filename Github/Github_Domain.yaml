@@ -1,11 +1,8 @@
-# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 70 条
-# 内容：GitHub 全量服务域名（代码托管与 API、GitHub Pages、容器镜像、企业云、状态页等，含 Copilot、npm、Actions 制品存储等子服务）
+# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 64 条
+# 内容：GitHub 全量服务域名（代码托管与 API、容器镜像、企业云、状态页等，含 Copilot、npm、Actions 制品存储、Dependabot、Octocaptcha 等子服务与生态服务；不含 *.github.io 租户站点）
 payload:
-  - DOMAIN,copilot-proxy.githubusercontent.com
-  - DOMAIN,copilot-telemetry-service.githubusercontent.com
-  - DOMAIN,copilot-telemetry.githubusercontent.com
-  - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,github-api.arkoselabs.com
   - DOMAIN,github-cloud.s3.amazonaws.com
   - DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
   - DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
@@ -62,12 +59,9 @@ payload:
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,github.dev
   - DOMAIN-SUFFIX,github.ai
-  - DOMAIN-SUFFIX,github.io
   - DOMAIN-SUFFIX,npmjs.com
   - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,repo.new
-  - DOMAIN-SUFFIX,atom.io
   - DOMAIN-SUFFIX,ghcr.io
   - DOMAIN-SUFFIX,ghe.com
-  - DOMAIN-SUFFIX,git.io
   - DOMAIN-SUFFIX,gh.io

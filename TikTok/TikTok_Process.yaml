@@ -1,5 +1,5 @@
-# 版本 v1.0.1 · 日期 2026-12-06 · 时间 11:48 · 共 11 条
-# 内容：TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等应用进程
+# 版本 v1.0.2 · 日期 2026-12-16 · 时间 11:20 · 共 10 条
+# 内容：TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等应用进程（Android 包名；不设复合规则）
 payload:
   - PROCESS-NAME,com.bd.nproject
   - PROCESS-NAME,com.lemon.lvoverseas
@@ -11,4 +11,3 @@ payload:
   - PROCESS-NAME,com.tiktokshop.seller
   - PROCESS-NAME,com.zhiliaoapp.musically
   - PROCESS-NAME,com.zhiliaoapp.musically.go
-  - AND,((PROCESS-NAME,com.zhiliaoapp.musically),(DOMAIN-SUFFIX,pstatp.com))

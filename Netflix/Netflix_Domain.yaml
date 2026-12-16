@@ -1,5 +1,5 @@
-# 版本 v2.5.3 · 日期 2026-12-07 · 时间 09:22 · 共 33 条
-# 内容：Netflix、Fast.com 等奈飞服务域名
+# 版本 v2.5.4 · 日期 2026-12-16 · 时间 11:20 · 共 33 条
+# 内容：Netflix、Fast.com 等奈飞服务域名；含 Fast.com 与 Netflix 自有基础设施域名；五条 DOMAIN-KEYWORD 为基础设施窄串例外
 payload:
   - DOMAIN,e13252.dscg.akamaiedge.net
   - DOMAIN,h-netflix.online-metrix.net

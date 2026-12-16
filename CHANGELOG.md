@@ -1,14 +1,15 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应：v2026.12.15.5 = a18cf6d（2026-12-16），其余 tag 以远端 tag 列表为准，本文件不逐一登记。
 
 ## 2026-12-16
 
 - 每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
 
-## 2026-12-15
-
 - README 文字口径修订（全量审计 7 处）：根 README 手动骨架改述并注明 Github_IP 与 Copilot 两行不在三件套内（不再称三件套现行 72 条）；国内直连伞形制与 DD、AI 两集补字节共用根域整段归 TikTok 的例外；DD 进程构成改准（含 Binance.exe、OKX.exe 两条 Windows 进程名）；使用须知直达行口径与手动接入对齐；MagicRule 原仓已迁站，来源清单与许可行去除失效链接、许可断言弱化为原仓登记；Emby 开篇与只收官方口径对齐；Github 示例措辞与 rules 顺序对齐。规则条目未动，全仓 53 份 / 15,278 条。
+- 盲审四路分拣落地（域名、IP/ASN、进程、README/结构）：域名删 216 条、加 21 条（共享租户整段、普通品牌宽关键词、NXDOMAIN 死域、已关停产品与同文件遮蔽冗余删除；Gate 为用户点名保留、火币维持清出）；进程 293 → 319 条（通用名与第三方通用播放器删除，桌面端与主流缺口补齐，AND 复合规则删除）；IP 层按生成规则重生成（Google_IP 为 goog.json 减 cloud.json 净段 397 条、Netflix_IP 自有 ASN 23 条、Meta_IP 四 ASN 132 条、Domestic-Direct_IP 收窄至爱奇艺 AS133865 3 条、AI_IP 换 OpenAI 与 Anthropic 自有段 7 条、新建 Disney_IP 55 条）；ASN 直达行补完整至 32 条，云 ASN 与 GEOIP 服务类不设行；TikTok 边界如实收窄、只收官方例外明示、来源九家与 MagicRule 索引性质写明。MAINTENANCE 防回潮登记与口径子条款同步，77 项计数不变。全仓 54 份 / 7,560 条。同日独立复核后修正 5 项文档声称（IPv4 /32 单点实为 5 条、IP-ASN 不入集为设计选择、Spotify 单点待真实解析复核、宽捕获方向含直连侧、Twitter_IP 与生成口径例外限定），规则 payload 未动。
+
+## 2026-12-15
 
 - TikTok/字节海外不直连硬化（用户 2026-12-15 裁定，海外字节 100% 不直连、抖音误伤接受）：pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi/volcengine-api 系 .com、volcfcdnbyte.com、volclivebyte.com、amemv.com/.net、zijieapi/cdn/img/url/wap 的 .com/.net、activitybyte.com、byteactivity 系、bdactivity.com 共 31 个字节共用根域整段自 Domestic-Direct_Domain 搬入 TikTok_Domain v2.5.9（DD 升 v2.6.34）；被整段遮蔽的 pstatp 精确条目、-mus.pstatp.com 窄关键词与 volces 区域条目/关键词共 23 条冗余删除。MAINTENANCE 内容检查第 10 项增海外字节不直连子条款（77 项计数不变），校验脚本遮蔽登记同步。全仓 53 份 / 15,278 条。
 - 终极版收尾（只收官方口径，用户 2026-12-15 裁定）：新建 Github_IP v1.0.0（7 条，官方 meta 核心段与 AS36459 自有宣告段，共享云出站源与入口段不收）；Disney_Domain v2.5.10 并入 22 条 Disney/Hulu 官方持有的防御域名、删除 marvelsuperwar.com 与 disneyplus.bn5x.net；TikTok_Domain v2.5.8 扩收 pstatp.com 的 TikTok 子域（-mus.pstatp.com 窄关键词与 5 条精确条目），宽关键词 ttcdn 收窄删除，整段后缀仍归国内直连；Apple_IP v2.5.3 并入 AS714 官方宣告缺口（57.102.0.0/15、144.178.0.0/18 整合、2a01:b747::/32、2620:0:1b00::/48）；LAN_Domain v2.5.7 并入 home 整段后缀（.home 未委托为公网顶级域）；WhatsApp_Domain v1.0.1 并入 DOMAIN-KEYWORD,whatsapp 与主本对齐。第三方存量清理：Emby_Domain v2.5.7、Telegram_Domain v2.5.3、AI_Domain v2.5.22、Domestic-Direct_Domain v2.6.33 共删除 20 条（含 DOMAIN-KEYWORD,binance 宽关键词，防镜像域仍被捕获）第三方/无官方证据条目并登记防回潮；Emby 只收官方与 Flow UHD 点名例外，第三方公共服不收，GEOSITE category-emby 不作兜底推荐。MAINTENANCE 内容检查第 11 项增只收官方子条款（77 项计数不变）。全仓 53 份 / 15,301 条。

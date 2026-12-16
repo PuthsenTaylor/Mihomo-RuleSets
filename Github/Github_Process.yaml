@@ -1,5 +1,5 @@
-# 版本 v1.0.2 · 日期 2026-12-06 · 时间 11:48 · 共 3 条
-# 内容：GitHub 全线应用进程（Android 包名与桌面端进程名；含移动应用与 GitHub Desktop）
+# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 3 条
+# 内容：GitHub 官方应用进程（Android 包名与桌面端进程名；git/gh 命令行进程名过通用、不收，其流量靠域名/IP 层）
 payload:
   - PROCESS-NAME,com.github.android
   - PROCESS-NAME,GitHub Desktop

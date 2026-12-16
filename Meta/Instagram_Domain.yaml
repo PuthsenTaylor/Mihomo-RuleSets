@@ -1,5 +1,5 @@
-# 版本 v1.0.0 · 日期 2026-12-05 · 时间 07:01 · 共 74 条
-# 内容：Instagram 本体、官方短链与专用图床等 Instagram 服务（自 Meta 主本提取的独立集）
+# 版本 v1.0.1 · 日期 2026-12-16 · 时间 11:20 · 共 72 条
+# 内容：Instagram 本体、官方短链、专用图床及 Meta 官方防御注册域名（自 Meta 主本提取的独立集；防御注册不等于现行服务入口）
 payload:
   - DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
   - DOMAIN-SUFFIX,acheter-followers-instagram.com
@@ -72,6 +72,4 @@ payload:
   - DOMAIN-SUFFIX,intgram.com
   - DOMAIN-SUFFIX,instagr.am
   - DOMAIN-SUFFIX,igcdn.com
-  - DOMAIN-SUFFIX,igtv.com
   - DOMAIN-SUFFIX,ig.me
-  - DOMAIN-KEYWORD,instagram

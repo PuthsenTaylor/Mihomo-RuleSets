@@ -1,21 +1,21 @@
 # TikTok
 
-这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico 等字节跳动海外服务，及全球共用基础设施，278 条域名写在一份文件里，宁可整段全抓，也不许有一条漏去直连。进程 11 条，收 TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等。它的规矩只有一条：过界的东西，一件也不能放过去。两份文件，289 条，最后都归到 TikTok 组。
+这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务，及全球共用基础设施，243 条域名写在一份文件里，非仅 TikTok 本体；只分流 TikTok 本体者不能仅靠本集实现。进程 10 条，收 TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等。两份文件，253 条，最后都归到 TikTok 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 278 | 字节海外服务域名及全球共用基础设施 |
-| [TikTok_Process.yaml](TikTok_Process.yaml) | 11 | TikTok 系海外应用进程 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 243 | 字节海外服务域名及全球共用基础设施 |
+| [TikTok_Process.yaml](TikTok_Process.yaml) | 10 | TikTok 系海外应用进程 |
 
 ## 无此层
 
-IP 层不在这一集里建。它的海外流量不靠这一集的地址段接应，而是靠配套配置里的 ASN 直达行与 GEOIP 在后面把守。这一集守域名与进程，地址那一关，另有人守。
+IP 层不在这一集里建。纯 IP 靠配套配置里的 4 条 ASN 直达行把守（清单见根 README「手动接入」）；没有 GEOIP 行，未登记的纯 IP 落 MATCH。这一集守域名与进程，地址那一关，另有人守。
 
 ## 引用示例
 
-两份文件若要全引，写法如下。进程在前，域名在后，是分流的先后，照抄即可。
+两份文件若要全引，写法如下。进程在前，域名在后，是分流的先后，照抄即可。落点组须已在配置中定义（DIRECT 除外），无同名组先建组；示例不含策略组与 MATCH 定义。
 
 ```yaml
 rule-providers:
@@ -39,12 +39,18 @@ rule-providers:
 rules:
   - RULE-SET,TikTok_Process,TikTok
   - RULE-SET,TikTok_Domain,TikTok
+  - IP-ASN,396986,TikTok,no-resolve
+  - IP-ASN,138699,TikTok,no-resolve
+  - IP-ASN,150436,TikTok,no-resolve
+  - IP-ASN,11983,TikTok,no-resolve
 ```
 
 这两份文件引用时 no-resolve 如何处理，根 README「手动接入」已有定论，如律例在册，照那段办。
 
 ## 注意
 
-- pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi 系、amemv.com/.net、zijieapi/cdn/img/url/wap 的 .com/.net、activitybyte/byteactivity 系等字节共用根域整段在本集，海外字节 100% 不直连；抖音等国内面共用时一并走代理，误伤接受。进程名单收尾的 AND 复合规则保留，安卓下 TikTok 本体进程访问 pstatp.com 仍先命中本集；iOS 无进程靠域名整段与 ASN 直达行。进程集的生效条件见根 README「进程规则怎么生效」，find-process-mode 切勿设成 off。
+- 已登记的 31 个字节共用根域整段归本集，任意子域只命中 TikTok、不直连，抖音等国内面误伤接受。保证范围止于已登记根域与 4 条 ASN 直达行：未登记的新域名、共享 CDN 与云厂商 ASN 的纯 IP 不在保证内，落点由 MATCH 与其余规则决定；MATCH 须落代理组。经共享 CDN、云、合作方 ASN 投递且无域名可辨的纯 IP 落 MATCH 走代理；若其地址被 GEOIP,CN 判为国内，存在直连残余风险，此为已知边界，不以 GEOIP,tiktok（无此类别）或云整段补。
+- 进程名单不设复合规则：TikTok 本体进程整应用进本集，pstatp.com 等共用根域靠域名整段接住，两路各自独立；iOS 无进程靠域名整段与 ASN 直达行。进程集的生效条件见根 README「进程规则怎么生效」，find-process-mode 切勿设成 off。
+- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-这一集责任最重，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Spotify](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Spotify)，气氛为之一轻：三份文件只有 43 条，域名 33 条、进程 6 条，IP 名单更是只有 4 条全球地址段。
+这一集责任最重，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Spotify](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Spotify)，气氛为之一轻：三份文件只有 43 条，域名 31 条、进程 8 条，IP 名单只有 4 条单点。

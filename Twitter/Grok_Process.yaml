@@ -1,4 +1,6 @@
-# 版本 v1.0.1 · 日期 2026-12-06 · 时间 11:35 · 共 1 条
-# 内容：Grok 应用进程（自 Twitter 主本提取的独立集，可自行改指 AI 组）
+# 版本 v1.0.2 · 日期 2026-12-16 · 时间 11:20 · 共 3 条
+# 内容：Grok 应用进程，含 Grok Build（原 Cursor）桌面进程名（Android 包名与桌面端进程名；自 Twitter 主本提取的独立集，可自行改指 AI 组）；与主本重合的条目属提取集设计，同时引用主本时本集须排在主本之前，否则先命中主本、本集不生效
 payload:
   - PROCESS-NAME,ai.x.grok
+  - PROCESS-NAME,Cursor
+  - PROCESS-NAME,Cursor.exe

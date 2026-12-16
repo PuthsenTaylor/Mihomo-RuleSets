@@ -1,6 +1,7 @@
-# 版本 v2.5.23 · 日期 2026-12-16 · 时间 08:10 · 共 206 条
-# 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务域名
+# 版本 v2.5.24 · 日期 2026-12-16 · 时间 11:20 · 共 203 条
+# 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务、AI 开发工具、协议与目录域名；ai.com 为独立 AI 服务，非 OpenAI 域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
+  - DOMAIN,grazie.aws.intellij.net
   - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,o1158394.ingest.us.sentry.io
   - DOMAIN,o207216.ingest.sentry.io
@@ -19,8 +20,8 @@ payload:
   - DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,chatgpt.turn.livekit.cloud
   - DOMAIN-SUFFIX,elevenlabsusercontent.com
-  - DOMAIN-SUFFIX,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,modelcontextprotocol.com
   - DOMAIN-SUFFIX,modelcontextprotocol.net
   - DOMAIN-SUFFIX,modelcontextprotocol.org
@@ -35,10 +36,8 @@ payload:
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,openaicom.imgix.net
-  - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,replicate.delivery
-  - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,chatbotclaude.com
   - DOMAIN-SUFFIX,claudeacademy.com
   - DOMAIN-SUFFIX,comfyregistry.org
@@ -50,7 +49,6 @@ payload:
   - DOMAIN-SUFFIX,augmentcode.com
   - DOMAIN-SUFFIX,claudepages.dev
   - DOMAIN-SUFFIX,codeiumdata.com
-  - DOMAIN-SUFFIX,copilot-stg.com
   - DOMAIN-SUFFIX,sourcegraph.com
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,undetectable.ai
@@ -66,6 +64,7 @@ payload:
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,perplexity.com
   - DOMAIN-SUFFIX,plannotator.ai
+  - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,coderabbit.ai
   - DOMAIN-SUFFIX,deepinfra.com
@@ -82,7 +81,6 @@ payload:
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,waifulabs.com
-  - DOMAIN-SUFFIX,ai.azure.com
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,chatgpt.site
@@ -110,6 +108,7 @@ payload:
   - DOMAIN-SUFFIX,claude.site
   - DOMAIN-SUFFIX,clipdrop.co
   - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,comfyci.org
   - DOMAIN-SUFFIX,copilot.com
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,ideogram.ai
@@ -123,6 +122,7 @@ payload:
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,replika.com
   - DOMAIN-SUFFIX,tabnine.com
+  - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,claude.app
@@ -204,6 +204,3 @@ payload:
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,pi.ai
-  - DOMAIN-KEYWORD,anthropic
-  - DOMAIN-KEYWORD,claude
-  - DOMAIN-KEYWORD,openai
