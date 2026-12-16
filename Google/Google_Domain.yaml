@@ -1,4 +1,4 @@
-# 版本 v2.5.20 · 日期 2026-12-15 · 时间 13:56 · 共 869 条
+# 版本 v2.5.21 · 日期 2026-12-16 · 时间 08:10 · 共 871 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立集）
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -48,6 +48,7 @@ payload:
   - DOMAIN-SUFFIX,kaggleusercontent.com
   - DOMAIN-SUFFIX,opensourceinsight.dev
   - DOMAIN-SUFFIX,qpx.googleflights.net
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,app-ads-services.com
   - DOMAIN-SUFFIX,clickserve.cc-dt.com
   - DOMAIN-SUFFIX,digitalattackmap.com
@@ -105,6 +106,7 @@ payload:
   - DOMAIN-SUFFIX,cloudrobotics.com
   - DOMAIN-SUFFIX,cookiechoices.org
   - DOMAIN-SUFFIX,dartsearch-cn.net
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,google-access.net
   - DOMAIN-SUFFIX,googleapis-cn.com
   - DOMAIN-SUFFIX,googleapps-cn.com
