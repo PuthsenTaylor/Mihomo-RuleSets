@@ -1,6 +1,10 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+
+## 2026-12-17
+
+- （08:00 巡检）每日巡检同步：AI_Domain v2.5.25 并入 openaifoundation.org（v2fly PR #4468 openai 类别新增，MetaCubeX openai 与 category-ai-!cn 互证，官网为 OpenAI Foundation 本体）与 tabbit.ai（v2fly PR #4469 category-ai-!cn 新增，MetaCubeX category-ai-!cn 互证；国际版由新加坡 Lumina Lab 独立运营，按海外 AI 归 AI 集）；Domestic-Direct_Domain v2.6.36 并入 tabbit.com（美团页问国内版，v2fly category-ai-cn 与 MetaCubeX geolocation-cn 互证）、appmiaoda.com 与 miaoda.cn（百度秒哒，NS 委托 ns1–ns4.baidu.com，appmiaoda.com 实取跳转 miaoda.cn）、moark.com（模力方舟 Gitee AI，v2fly gitee 类别与 MetaCubeX gitee、geolocation-cn 互证）、360caigoubang.com（360 采购帮，Aethersailor 投稿，NS 委托 360safe.com 属 360 伞内官方归属硬证据，触发常设口径例外并入）。全仓 54 份 / 7,563 条。
 
 ## 2026-12-16
 

@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 2,972 | 国内厂商与服务域名 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 2,977 | 国内厂商与服务域名 |
 | [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 154 | 国内头部应用进程 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | 3 | 爱奇艺 AS133865 宣告空间三段子集（非云租户） |
 

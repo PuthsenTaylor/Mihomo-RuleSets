@@ -1,4 +1,4 @@
-# 版本 v2.6.35 · 日期 2026-12-16 · 时间 11:20 · 共 2972 条
+# 版本 v2.6.36 · 日期 2026-12-17 · 时间 08:00 · 共 2977 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务域名（国内厂商海外面随伞直连；独立海外品牌除外，字节海外与共用根域除外；币安、OKX、Gate、Bybit 为用户点名直连例外）
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -193,6 +193,7 @@ payload:
   - DOMAIN-SUFFIX,volcmcdnsched1.com
   - DOMAIN-SUFFIX,volcmcdnsched2.com
   - DOMAIN-SUFFIX,volcproxy-test.net
+  - DOMAIN-SUFFIX,360caigoubang.com
   - DOMAIN-SUFFIX,airchinacargo.com
   - DOMAIN-SUFFIX,airchinagroup.com
   - DOMAIN-SUFFIX,alibabadesign.com
@@ -999,6 +1000,7 @@ payload:
   - DOMAIN-SUFFIX,aliyuncdn.com
   - DOMAIN-SUFFIX,aliyuncdn.net
   - DOMAIN-SUFFIX,aliyunpds.com
+  - DOMAIN-SUFFIX,appmiaoda.com
   - DOMAIN-SUFFIX,arknights.com
   - DOMAIN-SUFFIX,baidu-cdn.com
   - DOMAIN-SUFFIX,baidu-cdn.net
@@ -2305,6 +2307,7 @@ payload:
   - DOMAIN-SUFFIX,swhysc.com
   - DOMAIN-SUFFIX,sz-jlc.com
   - DOMAIN-SUFFIX,szlcsc.com
+  - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN-SUFFIX,taobao.com
   - DOMAIN-SUFFIX,taobao.net
   - DOMAIN-SUFFIX,taobao.org
@@ -2561,11 +2564,13 @@ payload:
   - DOMAIN-SUFFIX,meitu.com
   - DOMAIN-SUFFIX,meizu.com
   - DOMAIN-SUFFIX,mhyurl.cn
+  - DOMAIN-SUFFIX,miaoda.cn
   - DOMAIN-SUFFIX,midea.com
   - DOMAIN-SUFFIX,mifile.cn
   - DOMAIN-SUFFIX,mifon.com
   - DOMAIN-SUFFIX,mipay.com
   - DOMAIN-SUFFIX,mipay.net
+  - DOMAIN-SUFFIX,moark.com
   - DOMAIN-SUFFIX,mogoo.com
   - DOMAIN-SUFFIX,myapp.com
   - DOMAIN-SUFFIX,mybank.cn

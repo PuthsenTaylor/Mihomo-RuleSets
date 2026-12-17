@@ -6,7 +6,7 @@
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [AI_Domain.yaml](AI_Domain.yaml) | 203 | 海外 AI 服务域名 |
+| [AI_Domain.yaml](AI_Domain.yaml) | 205 | 海外 AI 服务域名 |
 | [AI_Process.yaml](AI_Process.yaml) | 17 | 安卓官方应用进程 |
 | [AI_IP.yaml](AI_IP.yaml) | 7 | OpenAI 与 Anthropic 自有 IP 地址段 |
 
