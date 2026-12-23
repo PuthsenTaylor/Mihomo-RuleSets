@@ -3,7 +3,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/PuthsenTaylor/Mihomo-RuleSets)](https://github.com/PuthsenTaylor/Mihomo-RuleSets/commits/main)
 ![Format](https://img.shields.io/badge/Mihomo-classical%20rule--provider-blue)
 
-这是一座由许多人写就、又经逐字校订的城。仓库里的规则，绝大多数最初出自公开作者之手。现行同步来源八家，另有 blackmatrix7 一家存量条目在册、不再同步，来源合计九家。本仓库做的事，是把各段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去；凭空自建为禁例，极少数无出处却经实证确认的、以及按厂商宣告与官方清单生成的 IP 段，登记在案，才保留。54 份文件，7,564 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经 CI 内核实载对账（validate 工作流），运行时条数与文件条数一致。
+这是一座由许多人写就、又经逐字校订的城。仓库里的规则，绝大多数最初出自公开作者之手。现行同步来源八家，另有 blackmatrix7 一家存量条目在册、不再同步，来源合计九家。本仓库做的事，是把各段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去；凭空自建为禁例，极少数无出处却经实证确认的、以及按厂商宣告与官方清单生成的 IP 段，登记在案，才保留。54 份文件，7,566 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。每一份都经 CI 内核实载对账（validate 工作流），运行时条数与文件条数一致。
 
 文件直链格式：`https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/<文件夹>/<文件名>`
 
@@ -58,7 +58,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 ## 架构与口径
 
 - **主本与独立集**
-  厂商主本永远全量，不因拆分而瘦身。「独立集」是围绕某个子服务自主体提取、单独成集供单独分流，并非主本条目的严格子集——以 Muse、Grok 两集为例，其条目与主本并不一一对应；Gemini_Domain 56 条中仅 4 条与主本逐字相同、Copilot_Domain 15 条中 6 条不在主本逐字内，余多为被主本宽后缀覆盖的子域具名补入；与主本重合的部分属设计内，不是重复收录。条数上说清：全仓 7,564 条中，唯一条目 7,259 条，重复出现的 305 条全出于这重合（涉及 301 个条目：297 个出现两次，4 个出现三次——DOMAIN-SUFFIX,ggpht.com、googlevideo.com、ytimg.com 同见于 Google、YouTube、YouTube Music 三份域名文件，YouTube Music 的进程名同见于三份进程文件；297×1+4×2=305，账面相符）。父集与子集全引时，它们会被重复匹配，这是提取集模型的已知代价；只引一边，就没有这笔重复。提取集须走不同出口时整组排在主本之前，否则先命中主本、提取集不生效。
+  厂商主本永远全量，不因拆分而瘦身。「独立集」是围绕某个子服务自主体提取、单独成集供单独分流，并非主本条目的严格子集——以 Muse、Grok 两集为例，其条目与主本并不一一对应；Gemini_Domain 56 条中仅 4 条与主本逐字相同、Copilot_Domain 15 条中 6 条不在主本逐字内，余多为被主本宽后缀覆盖的子域具名补入；与主本重合的部分属设计内，不是重复收录。条数上说清：全仓 7,566 条中，唯一条目 7,261 条，重复出现的 305 条全出于这重合（涉及 301 个条目：297 个出现两次，4 个出现三次——DOMAIN-SUFFIX,ggpht.com、googlevideo.com、ytimg.com 同见于 Google、YouTube、YouTube Music 三份域名文件，YouTube Music 的进程名同见于三份进程文件；297×1+4×2=305，账面相符）。父集与子集全引时，它们会被重复匹配，这是提取集模型的已知代价；只引一边，就没有这笔重复。提取集须走不同出口时整组排在主本之前，否则先命中主本、提取集不生效。
 - **ASN 不入集、由配置直达行承载**
   IP-ASN 不入集是设计选择，非内核不支持。Mihomo 官方文档称 classical 支持除 RULE-SET、SUB-RULE 外的规则类型；2026-12-16 复核现行内核 v1.19.34：备有 ASN.mmdb 时，含 IP-ASN 的 classical 集正常加载；缺 ASN 数据库时整集不生效（ruleCount=0，日志报 ASN invalid / Can't find ASN.mmdb）。故 ASN 放在配置直达行，落点、顺序与 no-resolve 在引用处显式可控，并避开各客户端对 IP-ASN 入集的支持差异。TikTok 因此不设 `_IP` 文件，其纯 IP 覆盖由下文清单中的 4 条 IP-ASN 直达行承担；清单之外没有 TikTok 的 GEOIP 行，未登记的纯 IP 落点由配置的 MATCH 决定。
 - **IP 集的来源与时效**
@@ -97,7 +97,7 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 
 ## 文件清单
 
-全仓 54 份规则文件，共 7,564 条，按服务分为 14 个文件夹。下表顺序为阅读顺序，不是引用顺序；引用顺序见「手动接入」骨架。
+全仓 54 份规则文件，共 7,566 条，按服务分为 14 个文件夹。下表顺序为阅读顺序，不是引用顺序；引用顺序见「手动接入」骨架。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -117,7 +117,7 @@ _Process 条目随每日巡检核对，整批复核到期日定为 2027-03-09，
 | [Meta](Meta/) | Meta_Domain v2.5.10、Instagram_Domain v1.0.1、WhatsApp_Domain v1.0.2、Muse_Domain v1.0.0、Meta_IP v2.5.8、Meta_Process v1.0.4、Instagram_Process v1.0.1、WhatsApp_Process v1.0.1、Muse_Process v1.0.1 | 793 | Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest（oculus 系域名承载）、Meta AI 等服务全量主本与自有 ASN 宣告段；Instagram、WhatsApp、Muse（Meta AI）另有独立集，改进程与域名两行落点即可单独分流（IP 层仍在主本） |
 | [Twitter](Twitter/) | Twitter_Domain v2.5.5、Grok_Domain v1.0.1、Twitter_Process v1.0.3、Grok_Process v1.0.2、Twitter_IP v2.5.5 | 65 | X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等全量主本与 X 自有 IP 地址段；Grok 另有独立集，改进程与域名两行落点即可送去 AI 组（IP 层仍在主本） |
 | [Github](Github/) | Github_Domain v1.0.3、Copilot_Domain v1.0.0、Github_Process v1.0.3、Github_IP v1.0.1 | 92 | GitHub 全量主本（域名、进程与官方 meta 核心及 hooks IP 段）；Copilot 另提取独立集、主本仍全量保留，可改指 AI 组；Copilot 无进程层与 IP 层 |
-| [AI](AI/) | AI_Domain v2.5.26、AI_Process v1.0.5、AI_IP v2.5.2 | 230 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务、AI 开发工具与安卓官方应用进程；IP 只收 OpenAI 与 Anthropic 自有段 |
+| [AI](AI/) | AI_Domain v2.5.27、AI_Process v1.0.5、AI_IP v2.5.2 | 232 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等无总公司集可归的海外 AI 服务、AI 开发工具与安卓官方应用进程；IP 只收 OpenAI 与 Anthropic 自有段 |
 | [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.36、Domestic-Direct_Process v1.0.9、Domestic-Direct_IP v2.5.12 | 3,134 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务，全指向 DIRECT（独立海外品牌与字节共用根域除外；云租户段不收） |
 
 ## 手动接入：rule-provider
@@ -254,7 +254,7 @@ rules:
 2. 与预期不一致时，先核对配套配置的策略组与兜底设置，再判断是规则问题还是配置问题。
 3. 引用请用 raw 直链并保留自动更新间隔；下载后静态使用跟不上持续修订。
 4. 各集可独立取舍；只用几份时，对应集的 IP-ASN / GEOSITE / GEOIP 直达行须按「手动接入」清单连同一起抄，不抄会漏；GEOSITE 分类若混装第三方清单，不作兜底推荐。
-5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 54 份文件、7,564 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
+5. 固定版本引用：把直链里的 main 换成某次提交的完整 SHA，即锁定在那个版本，不再随 main 更新。取舍说清：示例默认引 main，是为了跟上每日巡检的更新；引完整 SHA 换来可复现，代价是冻结在旧版、修订不再自动跟进，按需要选一边。校验和：本地检出后运行 `python3 scripts/validate.py --checksums`，逐文件输出 SHA-256，与仓库文件逐一对照。另：全套全引的体量是 54 份文件、7,566 条；各示例的 rule-provider 均已设 size-limit，取值口径见「手动接入」示例后的说明。
 
 ## 免责声明
 

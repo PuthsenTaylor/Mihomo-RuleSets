@@ -71,4 +71,4 @@ rules:
 - Copilot 没有进程层与 IP 层。GitHub 应用进程发起的流量先命中 Github_Process 落 Github 组，Copilot 改指 AI 组只对非应用进程的域名流量生效；纯 IP 流量仍由 Github_IP 落 Github 组。其余进程条目的生效门道，根 README「进程规则怎么生效」中写得明白，find-process-mode 不能停在 off 那一档。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-这一集到此合上。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI)，与这间工坊全然不同：那一集只收没有总公司集可归的海外 AI 服务，域名 203 条，IP 7 条，薄得像两页附录，却谁也替代不了。
+这一集到此合上。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是 [AI](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/AI)，与这间工坊全然不同：那一集只收没有总公司集可归的海外 AI 服务，域名 208 条，IP 7 条，薄得像两页附录，却谁也替代不了。

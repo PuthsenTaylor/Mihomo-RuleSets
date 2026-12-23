@@ -1,4 +1,4 @@
-# 版本 v2.5.26 · 日期 2026-12-20 · 时间 08:00 · 共 206 条
+# 版本 v2.5.27 · 日期 2026-12-23 · 时间 12:47 · 共 208 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务、AI 开发工具、协议与目录域名；ai.com 为独立 AI 服务，非 OpenAI 域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN,grazie.aws.intellij.net
@@ -207,3 +207,5 @@ payload:
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,pi.ai
+  - DOMAIN-SUFFIX,flova.ai
+  - DOMAIN-SUFFIX,flova.tv

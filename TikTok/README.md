@@ -53,4 +53,4 @@ rules:
 - 进程名单不设复合规则：TikTok 本体进程整应用进本集，pstatp.com 等共用根域靠域名整段接住，两路各自独立；iOS 无进程靠域名整段与 ASN 直达行。进程集的生效条件见根 README「进程规则怎么生效」，find-process-mode 切勿设成 off。
 - iOS 上进程层整层静默失效，本集无 IP 层，只引域名层并连同 4 条 ASN 直达行一起抄（见根 README「iOS 怎么引」）。
 
-这一集责任最重，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Spotify](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Spotify)，气氛为之一轻：三份文件只有 43 条，域名 31 条、进程 8 条，IP 名单只有 4 条单点。
+这一集责任最重，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)。下一本是 [Spotify](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Spotify)，气氛为之一轻：三份文件只有 40 条，域名 31 条、进程 8 条，IP 名单只有 1 条单点。
