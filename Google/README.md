@@ -1,14 +1,14 @@
 # Google
 
-在所有规则集里，谷歌这一集最像一片海。1,474 条条目。域名主本 789 条，YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos，皆在其列；进程主本 41 条，如船员名册，一一可查。其余 397 条没有名字。它们是 IP 地址段，是 goog.json 减 cloud.json 客户段后的自有净段，静默，无言，承载着这个家族全部的往来。GCP 租户与 Google Fiber 不在其中。你无法指出哪一段水属于 YouTube，哪一段属于 Gmail，正如你无法把海分给某一条船。后来，三家从这片海里分了出去：YouTube，域名 178 条、进程 6 条；Gemini，域名 56 条、进程 2 条；YouTube Music，域名 4 条、进程 1 条，自成一家。然而海并未因此变浅，主本仍是 789 条，一页未缺。含中国区端点，随厂商生态归本集，不按地域拆分；含官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收。九份文件，至此齐全。它们各有各的去处，最终却都归到同一个名字下面：Google。
+在所有规则集里，谷歌这一集最像一片海。1,476 条条目。域名主本 790 条，YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos，皆在其列；进程主本 41 条，如船员名册，一一可查。其余 397 条没有名字。它们是 IP 地址段，是 goog.json 减 cloud.json 客户段后的自有净段，静默，无言，承载着这个家族全部的往来。GCP 租户与 Google Fiber 不在其中。你无法指出哪一段水属于 YouTube，哪一段属于 Gmail，正如你无法把海分给某一条船。后来，三家从这片海里分了出去：YouTube，域名 178 条、进程 6 条；Gemini，域名 57 条、进程 2 条；YouTube Music，域名 4 条、进程 1 条，自成一家。然而海并未因此变浅，主本仍是 790 条，一页未缺。含中国区端点，随厂商生态归本集，不按地域拆分；含官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收。九份文件，至此齐全。它们各有各的去处，最终却都归到同一个名字下面：Google。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Google_Domain.yaml](Google_Domain.yaml) | 789 | 谷歌全线服务域名（全量主本） |
+| [Google_Domain.yaml](Google_Domain.yaml) | 790 | 谷歌全线服务域名（全量主本） |
 | [YouTube_Domain.yaml](YouTube_Domain.yaml) | 178 | YouTube 独立集域名 |
-| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 56 | Gemini 独立集域名 |
+| [Gemini_Domain.yaml](Gemini_Domain.yaml) | 57 | Gemini 独立集域名 |
 | [YTMusic_Domain.yaml](YTMusic_Domain.yaml) | 4 | YouTube Music 独立集域名 |
 | [Google_IP.yaml](Google_IP.yaml) | 397 | 谷歌自有 IP 净段（goog.json 减 cloud.json） |
 | [Google_Process.yaml](Google_Process.yaml) | 41 | 谷歌全家应用进程（全量主本） |

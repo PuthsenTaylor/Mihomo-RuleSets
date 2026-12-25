@@ -52,4 +52,4 @@ rules:
 - 不含 ts.net、plex.direct、ui.direct 等全体用户共享命名空间；自有 tailnet、Plex、UniFi 精确主机由使用者本地添加。地址名单按类收私有、CGNAT、环回、链路本地、组播、保留、文档段并直连；全球 anycast 基础设施不入集、走默认策略。
 - iOS 上没有进程层，本集域名与 IP 两层照常引用（见根 README「iOS 怎么引」）。
 
-本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,474 条。那是一片海。
+本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,476 条。那是一片海。

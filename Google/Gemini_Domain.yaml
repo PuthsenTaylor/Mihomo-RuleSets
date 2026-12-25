@@ -1,4 +1,4 @@
-# 版本 v1.0.4 · 日期 2026-12-16 · 时间 11:20 · 共 56 条
+# 版本 v1.0.5 · 日期 2026-12-26 · 时间 00:57 · 共 57 条
 # 内容：Gemini、AI Studio、NotebookLM、DeepMind 等 Google AI 服务（自 Google 主本提取的独立集；含厂商官方防御注册域名，防御注册不等于现行服务入口）
 payload:
   - DOMAIN,ai.google.dev
@@ -56,4 +56,5 @@ payload:
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,g.ai

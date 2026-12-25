@@ -2,6 +2,10 @@
 
 本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
 
+## 2026-12-26
+
+- （12-25 08:00 巡检备好、12-26 推送落地）每日巡检同步：Google_Domain v2.5.22/789 → v2.5.23/790、Gemini_Domain v1.0.4/56 → v1.0.5/57，同收 ai.dev（v2fly google-deepmind 类新增，ddranic、DustinWin ai 类与 MetaCubeX geolocation-!cn 互证；NS 委托 ns1–ns4.googledomains.com，https 301 跳转 aistudio.google.com，为 Google AI Studio 官方入口，主本全量与 Gemini 提取集同收）。同步 Google 集 README、LAN 集结尾链与根 README 条数。全仓 54 份 / 7,568 条，唯一条目 7,262 条。
+
 ## 2026-12-23
 
 - 挂起清零（用户裁定全部解决）：AI_Domain v2.5.26/206 → v2.5.27/208，并入 flova.ai 与 flova.tv（新加坡 FLOVA PTE. LTD. 的 AI 视频制作服务，flova.ai 为主站、flova.tv 为同品牌产品站，官方归属闭环；Aethersailor 投稿 flova.tv 触发例外挂起至此结案）。izatcloud.net（Qualcomm IZat/XTRA A-GPS 辅助定位域名）裁定不收，落 MATCH 走代理，不写显式规则。同步 AI 集 README 与根 README 条数（AI 集 230 → 232 条，全仓 54 份 / 7,566 条，唯一条目 7,261 条），并补登本文件 tag 对应行 v2026.12.20 = 8fa5400；独立复核另抓出两处结尾链存量旧数一并修正（Github 集结尾链 AI 域名 203 → 208 条、TikTok 集结尾链 Spotify 43 → 40 条且 IP 单点 4 → 1 条）。
@@ -26,7 +30,7 @@
 
 - （14:39）盲审四路分拣落地（域名、IP/ASN、进程、README/结构）：域名删 216 条、加 21 条（共享租户整段、普通品牌宽关键词、NXDOMAIN 死域、已关停产品与同文件遮蔽冗余删除；Gate 为用户点名保留、火币维持清出）；进程 293 → 319 条（通用名与第三方通用播放器删除，桌面端与主流缺口补齐，AND 复合规则删除）；IP 层按生成规则重生成（Google_IP 为 goog.json 减 cloud.json 净段 397 条、Netflix_IP 自有 ASN 23 条、Meta_IP 四 ASN 132 条、Domestic-Direct_IP 收窄至爱奇艺 AS133865 3 条、AI_IP 换 OpenAI 与 Anthropic 自有段 7 条、新建 Disney_IP 55 条）；ASN 直达行补完整至 32 条，云 ASN 与 GEOIP 服务类不设行；TikTok 边界如实收窄、只收官方例外明示、来源九家与 MagicRule 索引性质写明。MAINTENANCE 防回潮登记与口径子条款同步，77 项计数不变。全仓 54 份 / 7,560 条（差额账：15,282→7,560 共减 7,722 条 = 域名净减 195、进程净增 26、IP 层净减 7,553；Github_IP 由 v1.0.0/7 条升 v1.0.1/10 条，Apple_IP、LAN_IP、Spotify_IP、Telegram_IP、Twitter_IP 现行版见根 README 总表）。逐文件现行版本号以根 README 文件清单表与各文件头注为准，本条不逐份复列；当日巡检版 Google_Domain v2.5.21、YouTube_Domain v1.0.2、AI_Domain v2.5.23 已被本轮升版取代（现行 v2.5.22 / v1.0.3 / v2.5.24）。同日独立复核后修正 5 项文档声称（IPv4 /32 单点实为 5 条、IP-ASN 不入集为设计选择、Spotify 单点待真实解析复核、宽捕获方向含直连侧、Twitter_IP 与生成口径例外限定），规则 payload 未动。
 
-- （08:00 巡检）每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
+- （12-25 08:00 巡检备好、12-26 推送落地）每日巡检同步：Google_Domain v2.5.21 并入 doubleclick.ne.jp 与 youtube-3rd-party.com（v2fly PR #4445 google 类别与 youtube 类别新增，MetaCubeX google/youtube 类别与 DustinWin youtube.list 互证；两域 NS 委托均为 ns1–ns4.google.com，doubleclick.ne.jp 解析落 Google 地址段，youtube-3rd-party.com 注册商 MarkMonitor、2009 年注册存续，主本全量与 YouTube 提取集 v1.0.2 同收）；AI_Domain v2.5.23 并入 undetectable.ai（v2fly PR #4455 category-ai-!cn 新增，MetaCubeX category-ai-!cn 与 DustinWin ai.list 互证，官网为 AI 服务本体）。全仓 53 份 / 15,282 条。
 
 - （01:16）README 文字口径修订（全量审计 7 处）：根 README 手动骨架改述并注明 Github_IP 与 Copilot 两行不在三件套内（不再称三件套现行 72 条）；国内直连伞形制与 DD、AI 两集补字节共用根域整段归 TikTok 的例外；DD 进程构成改准（含 Binance.exe、OKX.exe 两条 Windows 进程名）；使用须知直达行口径与手动接入对齐；MagicRule 原仓已迁站，来源清单与许可行去除失效链接、许可断言弱化为原仓登记；Emby 开篇与只收官方口径对齐；Github 示例措辞与 rules 顺序对齐。规则条目未动，全仓 53 份 / 15,278 条。
 
