@@ -1,6 +1,7 @@
-# 版本 v1.0.4 · 日期 2026-12-16 · 时间 11:20 · 共 14 条
-# 内容：Meta 全线应用进程（Android 包名与桌面端进程名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI 等）
+# 版本 v1.0.5 · 日期 2026-12-26 · 时间 01:05 · 共 15 条
+# 内容：Meta 全线应用进程（Android 包名与桌面端进程名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI、Muse 等）
 payload:
+  - PROCESS-NAME,com.facebook.aura
   - PROCESS-NAME,com.facebook.katana
   - PROCESS-NAME,com.facebook.lite
   - PROCESS-NAME,com.facebook.orca
