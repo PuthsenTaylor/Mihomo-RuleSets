@@ -1,8 +1,10 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.26.1 = 8429854、v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.26.2 = 670e579、v2026.12.26.1 = 8429854、v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
 
 ## 2026-12-26
+
+- 全仓低级错误终极版清理（用户授权助手裁定，54 份逐集审计）：删 phind.com（已关停）；补 Google 子公司主域名 looker.com、mandiant.com、virustotal.com、wiz.io，www.destinationurl.com/www.pxcc.com 改 DOMAIN 精确；Instagram 提取集移出 instanttelegram.com（主本保留）、补 instagram.org 对齐主本；DD 删 boce.com（IP 检测同类红线漏网）、hupun.com、hupun.com.cn（非虎扑）、local-ip.online、douyinvod.click（仿冒非官方）、ximalaya.men（查无持有）与已关停品牌 52 条（wukongwenda、kaola、xiami、paipai、nuomi、soso、dbank、yhd/yihaodian、zuk、tudou、soufun、haosou、360buy.cn、yunos、elong、duoshan、laifeng、lemall/lecloud、mogujie/mogu、miaopai、meipai、koubei、58ganji、alitrip、duokan、huoshanxiaoshipin、meilishuo、baifubao、i360mall、china.com.cn、cntv.com.cn 等）；字节共用 CDN/GSLB 9 条自 DD 移入 TikTok 集（共用基础设施无法拆国内/海外，按 TikTok 不直连优先）；LAN 删 hiwifi.com、phicomm.me，LAN_IP 头注登记 Teredo 不收与 PCP anycast 两址。MAINTENANCE 补防回潮登记、订正 X Lite 旧句。同步各集 README 与根 README。全仓 54 份 / 7,512 条，唯一条目 7,204 条。
 
 - 进程层终极版清理（用户授权助手裁定）：删 3 条死条目并登记防回潮——com.microsoft.copilot（微软合并后下架，替代包为 Office 枢纽不入 AI 集）、com.x.android.lite（X-Lite 疑退役）、ApplePhotoStreams.exe（照片流 2023 已关停）；补 WhatsApp Windows 商店版宿主进程 WhatsApp.Root.exe。AI_Process v1.0.5/17 → v1.0.6/16、Twitter_Process v1.0.3/5 → v1.0.4/4、Apple_Process v1.0.2/22 → v1.0.3/21、Meta_Process v1.0.5/15 → v1.0.6/16、WhatsApp_Process v1.0.1/4 → v1.0.2/5。同步 AI、Twitter、Apple、Meta、Telegram 集 README 与根 README 条数。全仓 54 份 / 7,569 条，唯一条目 7,261 条。挂起 sanyjp.com、meiawards.com 裁定不收，落 GEOSITE,cn 兜底，不写显式规则。
 

@@ -1,12 +1,12 @@
 # LAN
 
-这一集守的是家门口。它从不问来者是谁，只问要去哪里。两份文件，173 条，去向只要落在本地，就在这里被留下，不再送往外面的世界。域名 148 条，收的是局域网本地域名、路由器管理域名、本地服务发现与反向解析域名，都是院子以内的名字。地址段 25 条，从私有、保留、环回、链路本地，到组播、共享地址空间与文档示例段，都是地图上不该出现在远方的地址。这一集没有别的去处，173 条全部指向 DIRECT，如人回家，不必通报姓名，抬脚就进门。
+这一集守的是家门口。它从不问来者是谁，只问要去哪里。两份文件，171 条，去向只要落在本地，就在这里被留下，不再送往外面的世界。域名 146 条，收的是局域网本地域名、路由器管理域名、本地服务发现与反向解析域名，都是院子以内的名字。地址段 25 条，从私有、保留、环回、链路本地，到组播、共享地址空间与文档示例段，都是地图上不该出现在远方的地址。这一集没有别的去处，171 条全部指向 DIRECT，如人回家，不必通报姓名，抬脚就进门。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [LAN_Domain.yaml](LAN_Domain.yaml) | 148 | 本地域名、路由器管理域名与反查域名 |
+| [LAN_Domain.yaml](LAN_Domain.yaml) | 146 | 本地域名、路由器管理域名与反查域名 |
 | [LAN_IP.yaml](LAN_IP.yaml) | 25 | 私有、保留、环回、链路本地等 IP 地址段 |
 
 ## 无此层
@@ -52,4 +52,4 @@ rules:
 - 不含 ts.net、plex.direct、ui.direct 等全体用户共享命名空间；自有 tailnet、Plex、UniFi 精确主机由使用者本地添加。地址名单按类收私有、CGNAT、环回、链路本地、组播、保留、文档段并直连；全球 anycast 基础设施不入集、走默认策略。
 - iOS 上没有进程层，本集域名与 IP 两层照常引用（见根 README「iOS 怎么引」）。
 
-本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,476 条。那是一片海。
+本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,480 条。那是一片海。

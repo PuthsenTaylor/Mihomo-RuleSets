@@ -1,12 +1,12 @@
 # TikTok
 
-这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务，及全球共用基础设施，243 条域名写在一份文件里，非仅 TikTok 本体；只分流 TikTok 本体者不能仅靠本集实现。进程 10 条，收 TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等。两份文件，253 条，最后都归到 TikTok 组。
+这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务，及全球共用基础设施，252 条域名写在一份文件里，非仅 TikTok 本体；只分流 TikTok 本体者不能仅靠本集实现。进程 10 条，收 TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等。两份文件，262 条，最后都归到 TikTok 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 243 | 字节海外服务域名及全球共用基础设施 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 252 | 字节海外服务域名及全球共用基础设施 |
 | [TikTok_Process.yaml](TikTok_Process.yaml) | 10 | TikTok 系海外应用进程 |
 
 ## 无此层

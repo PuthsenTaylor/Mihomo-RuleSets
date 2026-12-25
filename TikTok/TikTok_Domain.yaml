@@ -1,4 +1,4 @@
-# 版本 v2.5.10 · 日期 2026-12-16 · 时间 11:20 · 共 243 条
+# 版本 v2.5.11 · 日期 2026-12-26 · 时间 01:20 · 共 252 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域整段归本集，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
 payload:
   - DOMAIN,i18n-pglstatp.com
@@ -244,3 +244,12 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-KEYWORD,capcut
   - DOMAIN-KEYWORD,tiktok
+  - DOMAIN-SUFFIX,bfcdnbf.com
+  - DOMAIN-SUFFIX,bfcdnrd.com
+  - DOMAIN-SUFFIX,bfcdnsc.com
+  - DOMAIN-SUFFIX,bvfcdn.com
+  - DOMAIN-SUFFIX,bvfcdn2.com
+  - DOMAIN-SUFFIX,bvfcdn3.com
+  - DOMAIN-SUFFIX,bhgslb.com
+  - DOMAIN-SUFFIX,bplslb.com
+  - DOMAIN-SUFFIX,bvgslb.com

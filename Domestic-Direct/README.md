@@ -1,12 +1,12 @@
 # Domestic-Direct
 
-这是最后一集，也是一把伞。它是全仓体量最大的一集：三份文件，3,134 条，全指向 DIRECT。伞下罩着的，是腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务，域名 2,977 条，在同一把伞下整厂直连；国内厂商海外面随伞直连，独立海外品牌除外，字节海外与共用根域除外——那一批整段归 TikTok 集走代理；币安、OKX、Gate、Bybit 为用户点名直连例外。进程 154 条，以国内头部应用的包名级精确名为主，另含 Binance.exe、OKX.exe 两条 Windows 进程名，按整应用直连；IP 3 条，是爱奇艺 AS133865 宣告空间内的三段子集（未按全宣告重生成），阿里云、腾讯云租户空间不收。只是伞不是谁都能进的。进这把伞的门槛只有两条：被点过名，或者是应用商店分类榜单的头部；榜外的长尾，一概不收。三份文件，3,134 条，伞外是别人的世界，伞下条条都是回家的路。
+这是最后一集，也是一把伞。它是全仓体量最大的一集：三份文件，3,067 条，全指向 DIRECT。伞下罩着的，是腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务，域名 2,910 条，在同一把伞下整厂直连；国内厂商海外面随伞直连，独立海外品牌除外，字节海外与共用根域除外——那一批整段归 TikTok 集走代理；币安、OKX、Gate、Bybit 为用户点名直连例外。进程 154 条，以国内头部应用的包名级精确名为主，另含 Binance.exe、OKX.exe 两条 Windows 进程名，按整应用直连；IP 3 条，是爱奇艺 AS133865 宣告空间内的三段子集（未按全宣告重生成），阿里云、腾讯云租户空间不收。只是伞不是谁都能进的。进这把伞的门槛只有两条：被点过名，或者是应用商店分类榜单的头部；榜外的长尾，一概不收。三份文件，3,067 条，伞外是别人的世界，伞下条条都是回家的路。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 2,977 | 国内厂商与服务域名 |
+| [Domestic-Direct_Domain.yaml](Domestic-Direct_Domain.yaml) | 2,910 | 国内厂商与服务域名 |
 | [Domestic-Direct_Process.yaml](Domestic-Direct_Process.yaml) | 154 | 国内头部应用进程 |
 | [Domestic-Direct_IP.yaml](Domestic-Direct_IP.yaml) | 3 | 爱奇艺 AS133865 宣告空间三段子集（非云租户） |
 
@@ -59,4 +59,4 @@ rules:
 - 进程名单按整应用直连设计，154 条以包名级精确名为主，另含 Binance.exe、OKX.exe 两条 Windows 进程名。启用前先读根 README「进程规则怎么生效」，find-process-mode 不能是 off。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-十四集到此翻完。合上这最后一本，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还能看见其余十三本。想从头再看，第一本是 [LAN](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/LAN)：只有两份文件，173 条，域名 148 条、地址段 25 条，全指向 DIRECT。它守的是家门口，不问来者是谁，只问要去哪里。
+十四集到此翻完。合上这最后一本，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还能看见其余十三本。想从头再看，第一本是 [LAN](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/LAN)：只有两份文件，171 条，域名 146 条、地址段 25 条，全指向 DIRECT。它守的是家门口，不问来者是谁，只问要去哪里。

@@ -1,4 +1,4 @@
-# 版本 v2.5.23 · 日期 2026-12-26 · 时间 00:57 · 共 790 条
+# 版本 v2.5.24 · 日期 2026-12-26 · 时间 01:20 · 共 794 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立集）；含中国区端点，随厂商生态归本集，不按地域拆分；含厂商官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -36,7 +36,7 @@ payload:
   - DOMAIN-SUFFIX,stxmosquitoproject.net
   - DOMAIN-SUFFIX,stxmosquitoproject.org
   - DOMAIN-SUFFIX,verilylifesciences.com
-  - DOMAIN-SUFFIX,www.destinationurl.com
+  - DOMAIN,www.destinationurl.com
   - DOMAIN-SUFFIX,adwords-community.com
   - DOMAIN-SUFFIX,chromeexperiments.com
   - DOMAIN-SUFFIX,digitalassetlinks.org
@@ -418,7 +418,7 @@ payload:
   - DOMAIN-SUFFIX,womenwill.id
   - DOMAIN-SUFFIX,womenwill.in
   - DOMAIN-SUFFIX,womenwill.mx
-  - DOMAIN-SUFFIX,www.pxcc.com
+  - DOMAIN,www.pxcc.com
   - DOMAIN-SUFFIX,xn--qcka1pmc
   - DOMAIN-SUFFIX,youtubego.id
   - DOMAIN-SUFFIX,youtubego.in
@@ -791,3 +791,7 @@ payload:
   - DOMAIN-SUFFIX,goog
   - DOMAIN-SUFFIX,guge
   - DOMAIN-SUFFIX,gle
+  - DOMAIN-SUFFIX,looker.com
+  - DOMAIN-SUFFIX,mandiant.com
+  - DOMAIN-SUFFIX,virustotal.com
+  - DOMAIN-SUFFIX,wiz.io
