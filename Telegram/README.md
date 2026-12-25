@@ -62,4 +62,4 @@ rules:
 - 想让进程名单生效，先满足根 README「进程规则怎么生效」的前置，并确认 find-process-mode 不在 off 那一档。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-电报房这一本合上，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：九份文件，795 条，是一家的全账，Instagram、WhatsApp 与 Muse 和 Meta AI 三家还从主本里各提了一份独立集。
+电报房这一本合上，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：九份文件，797 条，是一家的全账，Instagram、WhatsApp 与 Muse 和 Meta AI 三家还从主本里各提了一份独立集。

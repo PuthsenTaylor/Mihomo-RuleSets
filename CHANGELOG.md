@@ -1,8 +1,10 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.26.1 = 8429854、v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
 
 ## 2026-12-26
+
+- 进程层终极版清理（用户授权助手裁定）：删 3 条死条目并登记防回潮——com.microsoft.copilot（微软合并后下架，替代包为 Office 枢纽不入 AI 集）、com.x.android.lite（X-Lite 疑退役）、ApplePhotoStreams.exe（照片流 2023 已关停）；补 WhatsApp Windows 商店版宿主进程 WhatsApp.Root.exe。AI_Process v1.0.5/17 → v1.0.6/16、Twitter_Process v1.0.3/5 → v1.0.4/4、Apple_Process v1.0.2/22 → v1.0.3/21、Meta_Process v1.0.5/15 → v1.0.6/16、WhatsApp_Process v1.0.1/4 → v1.0.2/5。同步 AI、Twitter、Apple、Meta、Telegram 集 README 与根 README 条数。全仓 54 份 / 7,569 条，唯一条目 7,261 条。挂起 sanyjp.com、meiawards.com 裁定不收，落 GEOSITE,cn 兜底，不写显式规则。
 
 - 进程包名全量核对修复：补入 Muse 本体包名 com.facebook.aura（Google Play「Muse from Meta」，此前误定性为 Facebook 后台组件未收）——Meta_Process v1.0.4/14 → v1.0.5/15、Muse_Process v1.0.1/1 → v1.0.2/2（与 Meta AI 的 com.facebook.stella 并列，两 App 两包）。同步 Meta 集 README 与根 README 条数。全仓 54 份 / 7,570 条，唯一条目 7,263 条。
 

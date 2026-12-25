@@ -1,4 +1,4 @@
-# 版本 v1.0.5 · 日期 2026-12-26 · 时间 01:05 · 共 15 条
+# 版本 v1.0.6 · 日期 2026-12-26 · 时间 01:10 · 共 16 条
 # 内容：Meta 全线应用进程（Android 包名与桌面端进程名；含 Facebook、Messenger、Instagram、Threads、WhatsApp、Meta AI、Muse 等）
 payload:
   - PROCESS-NAME,com.facebook.aura
@@ -16,3 +16,4 @@ payload:
   - PROCESS-NAME,com.whatsapp.w4b
   - PROCESS-NAME,WhatsApp
   - PROCESS-NAME,WhatsApp.exe
+  - PROCESS-NAME,WhatsApp.Root.exe

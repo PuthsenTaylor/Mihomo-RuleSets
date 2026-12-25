@@ -1,6 +1,6 @@
 # Twitter
 
-这一集是 X 的主场，Grok 是寄住在里面的客人。五份文件，65 条。主本是全量的：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务，域名 27 条、进程 5 条、IP 20 条，主人的家当，一件不少。客人另有一份自己的行李：Grok 按点名从主本里提了一份独立集，域名 10 条、进程 3 条，想送去 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。Grok 与 X 同属一家、共用 Twitter ASN 宣告（AS63179 现名 XAI、持有人 Twitter Inc.）；不单独建 IP 集是设计选择，非无段可分。五份文件，65 条，都落到 Twitter 组。
+这一集是 X 的主场，Grok 是寄住在里面的客人。五份文件，64 条。主本是全量的：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务，域名 27 条、进程 4 条、IP 20 条，主人的家当，一件不少。客人另有一份自己的行李：Grok 按点名从主本里提了一份独立集，域名 10 条、进程 3 条，想送去 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。Grok 与 X 同属一家、共用 Twitter ASN 宣告（AS63179 现名 XAI、持有人 Twitter Inc.）；不单独建 IP 集是设计选择，非无段可分。五份文件，64 条，都落到 Twitter 组。
 
 ## 文件
 
@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [Twitter_Domain.yaml](Twitter_Domain.yaml) | 27 | X 全线服务域名（全量主本） |
 | [Grok_Domain.yaml](Grok_Domain.yaml) | 10 | Grok（xAI）独立集域名 |
-| [Twitter_Process.yaml](Twitter_Process.yaml) | 5 | X 全量应用进程 |
+| [Twitter_Process.yaml](Twitter_Process.yaml) | 4 | X 全量应用进程 |
 | [Grok_Process.yaml](Grok_Process.yaml) | 3 | Grok 独立集进程 |
 | [Twitter_IP.yaml](Twitter_IP.yaml) | 20 | X 自有 IP 地址段 |
 

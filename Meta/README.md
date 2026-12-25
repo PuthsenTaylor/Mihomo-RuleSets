@@ -1,6 +1,6 @@
 # Meta
 
-这一集是一个大户人家的全账。九份文件，795 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI、Muse 等全线服务，先全量装进主本：域名 549 条、进程 15 条，一家老小，一个不缺。含官方防御注册域名，防御注册不等于现行服务入口；含 Meta Business Suite（原 Facebook Pages）；workplace.com 为官方持有域名保留，不代表 Workplace 现行服务入口。后来有三家从主本里分了出去，各自立集：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 4 条；Muse 与 Meta AI，域名 8 条、进程 2 条，想转投 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。分了家，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，795 条，都落到 Meta 组。
+这一集是一个大户人家的全账。九份文件，797 条。Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI、Muse 等全线服务，先全量装进主本：域名 549 条、进程 16 条，一家老小，一个不缺。含官方防御注册域名，防御注册不等于现行服务入口；含 Meta Business Suite（原 Facebook Pages）；workplace.com 为官方持有域名保留，不代表 Workplace 现行服务入口。后来有三家从主本里分了出去，各自立集：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 5 条；Muse 与 Meta AI，域名 8 条、进程 2 条，想转投 AI 组，改进程与域名两行落点即可（IP 层仍在主本，纯 IP 流量仍落主本组）。分了家，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，797 条，都落到 Meta 组。
 
 ## 文件
 
@@ -10,9 +10,9 @@
 | [Instagram_Domain.yaml](Instagram_Domain.yaml) | 72 | Instagram 独立集域名 |
 | [WhatsApp_Domain.yaml](WhatsApp_Domain.yaml) | 9 | WhatsApp 独立集域名 |
 | [Muse_Domain.yaml](Muse_Domain.yaml) | 8 | Muse 与 Meta AI 独立集域名 |
-| [Meta_Process.yaml](Meta_Process.yaml) | 15 | Meta 全家应用进程（全量主本） |
+| [Meta_Process.yaml](Meta_Process.yaml) | 16 | Meta 全家应用进程（全量主本） |
 | [Instagram_Process.yaml](Instagram_Process.yaml) | 4 | Instagram 独立集进程 |
-| [WhatsApp_Process.yaml](WhatsApp_Process.yaml) | 4 | WhatsApp 独立集进程 |
+| [WhatsApp_Process.yaml](WhatsApp_Process.yaml) | 5 | WhatsApp 独立集进程 |
 | [Muse_Process.yaml](Muse_Process.yaml) | 2 | Muse 与 Meta AI 独立集进程 |
 | [Meta_IP.yaml](Meta_IP.yaml) | 132 | Meta 全家共用 IP 地址段 |
 
@@ -123,4 +123,4 @@ rules:
 - Muse 想转投 AI 组的，把进程、域名两行规则的落点一并改过去。Messenger 桌面应用与 Workplace 已停用，不收；桌面端只收 WhatsApp 官方客户端两名。instanttelegram.com 属 Meta 防御注册，留本集；Telegram 宽关键词已删，不再跨集抢先捕获。想单独分流 Threads 或 Edits，须自行拆分 Instagram 集。进程集的生效条件在根 README「进程规则怎么生效」，find-process-mode 避开 off 那一档。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-这一家的全账翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一本。下一本是 [Twitter](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Twitter)：五份文件，65 条，X 是主场，Grok 寄住其中，还按点名单提了一份域名 10 条、进程 3 条的独立集。
+这一家的全账翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一本。下一本是 [Twitter](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Twitter)：五份文件，64 条，X 是主场，Grok 寄住其中，还按点名单提了一份域名 10 条、进程 3 条的独立集。

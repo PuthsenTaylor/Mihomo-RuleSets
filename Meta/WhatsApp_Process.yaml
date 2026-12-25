@@ -1,7 +1,8 @@
-# 版本 v1.0.1 · 日期 2026-12-16 · 时间 11:20 · 共 4 条
+# 版本 v1.0.2 · 日期 2026-12-26 · 时间 01:10 · 共 5 条
 # 内容：WhatsApp 本体与 WhatsApp Business 应用进程（Android 包名与桌面端进程名；自 Meta 主本提取的独立集）；与主本重合的条目属提取集设计，同时引用主本时本集须排在主本之前，否则先命中主本、本集不生效
 payload:
   - PROCESS-NAME,com.whatsapp
   - PROCESS-NAME,com.whatsapp.w4b
   - PROCESS-NAME,WhatsApp
   - PROCESS-NAME,WhatsApp.exe
+  - PROCESS-NAME,WhatsApp.Root.exe
