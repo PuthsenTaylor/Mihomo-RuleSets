@@ -120,7 +120,7 @@ rules:
 ## 注意
 
 - fbcdn 这类全家共用的基础设施只待在主本里，哪个提取集都不重复装它，如公用的门廊，只修一处。
-- Muse 想转投 AI 组的，把进程、域名两行规则的落点一并改过去。Messenger 桌面应用与 Workplace 已停用，不收；桌面端只收 WhatsApp 官方客户端两名。instanttelegram.com 属 Meta 防御注册，留本集；Telegram 宽关键词已删，不再跨集抢先捕获。想单独分流 Threads 或 Edits，须自行拆分 Instagram 集。进程集的生效条件在根 README「进程规则怎么生效」，find-process-mode 避开 off 那一档。
+- Muse 想转投 AI 组的，把进程、域名两行规则的落点一并改过去。Messenger 桌面应用与 Workplace 已停用，不收；桌面端只收 WhatsApp 官方客户端三名（WhatsApp、WhatsApp.exe、WhatsApp.Root.exe）。instanttelegram.com 属 Meta 防御注册，留本集；Telegram 宽关键词已删，不再跨集抢先捕获。想单独分流 Threads 或 Edits，须自行拆分 Instagram 集。进程集的生效条件在根 README「进程规则怎么生效」，find-process-mode 避开 off 那一档。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
 这一家的全账翻完，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 挑下一本。下一本是 [Twitter](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Twitter)：五份文件，65 条，X 是主场，Grok 寄住其中，还按点名单提了一份域名 10 条、进程 3 条的独立集。

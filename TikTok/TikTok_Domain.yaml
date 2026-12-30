@@ -1,4 +1,4 @@
-# 版本 v2.5.12 · 日期 2026-12-30 · 时间 13:16 · 共 252 条
+# 版本 v2.5.13 · 日期 2026-12-30 · 时间 13:45 · 共 252 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域与 Domestic-Direct 双侧在册、本集排在前面先匹配，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
 payload:
   - DOMAIN,i18n-pglstatp.com
@@ -173,6 +173,11 @@ payload:
   - DOMAIN-SUFFIX,zijieurl.net
   - DOMAIN-SUFFIX,zijiewap.com
   - DOMAIN-SUFFIX,zijiewap.net
+  - DOMAIN-SUFFIX,bfcdnbf.com
+  - DOMAIN-SUFFIX,bfcdnrd.com
+  - DOMAIN-SUFFIX,bfcdnsc.com
+  - DOMAIN-SUFFIX,bvfcdn2.com
+  - DOMAIN-SUFFIX,bvfcdn3.com
   - DOMAIN-SUFFIX,bx0byte.com
   - DOMAIN-SUFFIX,byte000.com
   - DOMAIN-SUFFIX,byte008.com
@@ -206,6 +211,10 @@ payload:
   - DOMAIN-SUFFIX,isnssdk.com
   - DOMAIN-SUFFIX,ivolces.com
   - DOMAIN-SUFFIX,musemuse.cn
+  - DOMAIN-SUFFIX,bhgslb.com
+  - DOMAIN-SUFFIX,bplslb.com
+  - DOMAIN-SUFFIX,bvfcdn.com
+  - DOMAIN-SUFFIX,bvgslb.com
   - DOMAIN-SUFFIX,byte00.com
   - DOMAIN-SUFFIX,byte00.net
   - DOMAIN-SUFFIX,byteac.com
@@ -244,12 +253,3 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-KEYWORD,capcut
   - DOMAIN-KEYWORD,tiktok
-  - DOMAIN-SUFFIX,bfcdnbf.com
-  - DOMAIN-SUFFIX,bfcdnrd.com
-  - DOMAIN-SUFFIX,bfcdnsc.com
-  - DOMAIN-SUFFIX,bvfcdn.com
-  - DOMAIN-SUFFIX,bvfcdn2.com
-  - DOMAIN-SUFFIX,bvfcdn3.com
-  - DOMAIN-SUFFIX,bhgslb.com
-  - DOMAIN-SUFFIX,bplslb.com
-  - DOMAIN-SUFFIX,bvgslb.com

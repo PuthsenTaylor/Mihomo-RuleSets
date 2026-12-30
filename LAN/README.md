@@ -49,7 +49,7 @@ rules:
 
 - 地址名单里除了私有段，还整段收了组播、保留、文档示例等特殊段。它们按定义就不该出现在公网上，如夜里不该出门的人，留在直连这一侧，最稳妥。
 - 域名名单含 home 整段后缀：.home 未被委托为公网顶级域，公网上没有这个后缀的站点，它抓的只是局域网设备自报的 *.home 主机名。含特殊用途保留名、家庭路由器惯例名与 .arpa 反向解析域名；含路由器厂商本地管理与本地发现精确主机，不含公网遥测、云查杀端点。
-- 不含 ts.net、plex.direct、ui.direct 等全体用户共享命名空间；自有 tailnet、Plex、UniFi 精确主机由使用者本地添加。地址名单按类收私有、CGNAT、环回、链路本地、组播、保留、文档段并直连；全球 anycast 基础设施不入集、走默认策略。
+- 不含 ts.net、plex.direct、ui.direct 等全体用户共享命名空间；自有 tailnet、Plex、UniFi 精确主机由使用者本地添加。地址名单按类收私有、CGNAT、环回、链路本地、组播、保留、文档段并直连；全球 anycast 基础设施不入集、走默认策略（192.0.0.0/24 整段在册、含其中 PCP anycast 两址，为登记在案的例外，见 LAN_IP 头注）。
 - iOS 上没有进程层，本集域名与 IP 两层照常引用（见根 README「iOS 怎么引」）。
 
-本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十四集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,510 条。那是一片海。
+本地这一集交代完了。回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，是其余十三集的入口。出了这道门，下一本是 [Google](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Google)：九份文件，1,510 条。那是一片海。

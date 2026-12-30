@@ -3,7 +3,7 @@
 
 在仓库检出目录运行：
     python3 scripts/validate.py              # 全量校验（见下）
-    python3 scripts/validate.py --checksums  # 逐文件输出 SHA-256 校验和
+    python3 scripts/validate.py --checksums  # 逐规则文件输出 SHA-256 校验和
 
 校验内容：
   1. 头注条数：每份文件头注写明的「共 N 条」与 payload 实数逐一相等。
@@ -24,15 +24,12 @@
      Github 与 Copilot）。跨厂商目录的精确重复不放行。
   D. 字节双侧全包含登记：登记于 BYTE_SHARED_SUFFIXES 的 189 条
      全球共用根域，在 TikTok_Domain 与 Domestic-Direct_Domain
-     双侧同形在册，精确重复与互相遮蔽放行；TikTok 的 capcut
-     关键词遮蔽 DD 的 capcut.cn 同属此登记。其余跨目录精确重复
-     与遮蔽仍判失败。新增双侧条目须先登记于此并注明依据。
-  E. 独立海外品牌双侧在册登记：登记于 OVERSEAS_BRAND_SUFFIXES 的
-     8 条后缀在 Overseas-Brands_Domain 与 Domestic-Direct_Domain
-     双侧同形在册（海外块在前定走向），精确重复仅放行这一对文件；
-     DD 的 qq.com、tripcdn.com 后缀覆盖 Overseas-Brands 具名主机
-     同属此登记（逐条登记于 OVERSEAS_COVERED_HOSTS）。其余跨目录精确
-     重复与遮蔽仍判失败。新增双侧条目须先登记于此并注明依据。
+     双侧同形在册，仅同形精确重复放行；TikTok 的 capcut
+     关键词遮蔽 DD 的 capcut.cn 同属此登记。双侧子域遮蔽（如
+     DD 侧 foo.pstatp.com 被 TikTok 的 pstatp.com 覆盖）不放行，
+     其余跨目录精确重复与遮蔽仍判失败。新增双侧条目须先登记
+     于此并注明依据。原登记 E（Overseas-Brands 双侧）已随该集
+     2026-12-30 删除而移除，字母 E 留空防旧登记混淆。
   B. IP 包含登记：现行无跨文件 IP 包含实例（Spotify_IP 现行
      1 条 /32 不在 Google_IP 净段内）；登记保留为空集，跨文件
      IP 包含/相等一律不放行，新增须先登记依据。
@@ -70,12 +67,10 @@ ENTRY_LINE = re.compile(r"^\s+-\s+(\S.*)$")
 # ASN.mmdb 可正常加载，缺 ASN 数据库则整集不生效。两类均不在
 # 白名单内：出现即判失败。
 RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR",
-              "PROCESS-NAME", "AND"}
+              "PROCESS-NAME"}  # AND 复合规则本仓不设，不在白名单
 
 # 登记 B：(被包含文件, 包含文件)
-CONTAINMENT_ALLOWANCES = {
-    ("Spotify/Spotify_IP.yaml", "Google/Google_IP.yaml"),
-}
+CONTAINMENT_ALLOWANCES = set()  # 登记 B：现行空集
 
 # 登记 D：字节全球共用根域双侧在册清单（2026-12-30 双侧全包含
 # 审计定版，189 条；含存疑 9 条，见 MAINTENANCE 内容 10）。
@@ -272,32 +267,11 @@ BYTE_SHARED_SUFFIXES = {
 }
 BYTE_PAIR = {"TikTok/TikTok_Domain.yaml",
              "Domestic-Direct/Domestic-Direct_Domain.yaml"}
-# 登记 E（2026-12-30）：国内厂商独立海外品牌双侧在册。8 条后缀在
-# Overseas-Brands 与 Domestic-Direct 同形在册，海外块在前定走向，
-# 精确重复仅放行这一对文件与这 8 条；其余跨目录重复仍判失败。
-OVERSEAS_BRAND_SUFFIXES = {"kwai.net", "trip.com", "bilibili.tv",
-    "biliintl.com", "biliintl.co", "wetv.vip", "wetvinfo.com", "iq.com"}
-OVERSEAS_PAIR = {"Overseas-Brands/Overseas-Brands_Domain.yaml",
-                 "Domestic-Direct/Domestic-Direct_Domain.yaml"}
-# 登记 E（续）：被 DD 的 qq.com / tripcdn.com 后缀覆盖的海外具名
-# 主机逐条登记，仅这 8 条 DOMAIN 精确条目放行遮蔽，其余同后缀
-# 条目入 Overseas-Brands 仍判失败。
-OVERSEAS_COVERED_HOSTS = {
-    "DOMAIN,wetv.qq.com", "DOMAIN,ak-p.tripcdn.com",
-    "DOMAIN,ak-s-cw.tripcdn.com", "DOMAIN,ak-s.tripcdn.com",
-    "DOMAIN,akatest.tripcdn.com", "DOMAIN,aw-d.tripcdn.com",
-    "DOMAIN,aw-p.tripcdn.com", "DOMAIN,aw-s.tripcdn.com",
-}
-
-INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
-
 # 登记 C：域名遮蔽放行，键为 (覆盖文件, 覆盖条目, 被覆盖顶层目录)。
 # 依据见文件头注登记 C，新增登记须逐项注明依据。
 SHADOW_ALLOWANCES = {
     ("Domestic-Direct/Domestic-Direct_Domain.yaml",
      "DOMAIN-SUFFIX,qq.com", "LAN"),
-    # 登记 E 的具名主机遮蔽不在此放行：SHADOW_ALLOWANCES 以目录为
-    # 键过宽，改由 OVERSEAS_COVERED_HOSTS 逐条登记（见下）。
 }
 
 
@@ -316,14 +290,6 @@ def line_entries(text: str):
 
 def check_entry(entry: str):
     """返回错误字符串或 None。"""
-    if entry.startswith("AND,"):
-        if not re.fullmatch(r"AND,\(\(.+\)\)", entry):
-            return "AND 复合规则格式不合法"
-        inner = re.findall(r"\(([A-Z-]+),", entry)
-        bad = [t for t in inner if t not in RULE_TYPES and t != "AND"]
-        if bad:
-            return f"AND 内层规则类型不在白名单：{bad}"
-        return None
     if "," not in entry:
         return "条目缺少类型分隔符"
     rtype, value = entry.split(",", 1)
@@ -430,9 +396,6 @@ def main() -> int:
             if fs == BYTE_PAIR and e.startswith("DOMAIN-SUFFIX,") \
                     and e.split(",", 1)[1] in BYTE_SHARED_SUFFIXES:
                 continue  # 登记 D：字节双侧在册
-            if fs == OVERSEAS_PAIR and e.startswith("DOMAIN-SUFFIX,") \
-                    and e.split(",", 1)[1] in OVERSEAS_BRAND_SUFFIXES:
-                continue  # 登记 E：独立海外品牌双侧在册
             cross_errors.append(f"跨厂商目录精确重复：{e} 出现在 {sorted(fs)}")
     # IP 包含：按 (版本, 起始地址) 排序后线性扫描包含关系
     nets_sorted = sorted(nets, key=lambda x: (x[1].version,
@@ -453,15 +416,11 @@ def main() -> int:
                 if pair not in CONTAINMENT_ALLOWANCES:
                     cross_errors.append(
                         f"未登记的跨文件 IP 包含：{r2}（{f2}）落在 {r1}（{f1}）内")
-    # 域名遮蔽：抽取域名条目（含 AND 复合规则的内层域名条件）
+    # 域名遮蔽：抽取域名条目
     dom = []  # (rel, 类型, 值, 原条目)
     for rel, entries in all_entries.items():
         for e in entries:
-            if e.startswith("AND,"):
-                for t, v in INNER_DOMAIN.findall(e):
-                    if t in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
-                        dom.append((rel, t, v, e))
-            elif "," in e:
+            if "," in e:
                 t, v = e.split(",", 1)
                 if t in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
                     dom.append((rel, t, v, e))
@@ -486,11 +445,6 @@ def main() -> int:
                 shadow_seen.add(key)
                 if rel_a.split("/")[0] == rel_b.split("/")[0]:
                     continue  # 同目录：提取集模型设计内
-                if rel_b == "Overseas-Brands/Overseas-Brands_Domain.yaml" \
-                        and raw_b in OVERSEAS_COVERED_HOSTS \
-                        and rel_a == "Domestic-Direct/Domestic-Direct_Domain.yaml" \
-                        and s in ("qq.com", "tripcdn.com"):
-                    continue  # 登记 E：具名主机逐条登记
                 allow = (rel_a, f"DOMAIN-SUFFIX,{s}",
                          rel_b.split("/")[0])
                 if allow not in SHADOW_ALLOWANCES:

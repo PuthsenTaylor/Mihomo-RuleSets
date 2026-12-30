@@ -1,7 +1,9 @@
-# 版本 v2.5.25 · 日期 2026-12-30 · 时间 08:49 · 共 809 条
+# 版本 v2.5.26 · 日期 2026-12-30 · 时间 13:45 · 共 809 条
 # 内容：YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立集）；含中国区端点，随厂商生态归本集，不按地域拆分；含厂商官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
+  - DOMAIN,www.destinationurl.com
+  - DOMAIN,www.pxcc.com
   - DOMAIN-SUFFIX,googleacquisitionmigration.com
   - DOMAIN-SUFFIX,googletraveladservices-cn.com
   - DOMAIN-SUFFIX,certificate-transparency.org
@@ -36,7 +38,6 @@ payload:
   - DOMAIN-SUFFIX,stxmosquitoproject.net
   - DOMAIN-SUFFIX,stxmosquitoproject.org
   - DOMAIN-SUFFIX,verilylifesciences.com
-  - DOMAIN,www.destinationurl.com
   - DOMAIN-SUFFIX,adwords-community.com
   - DOMAIN-SUFFIX,chromeexperiments.com
   - DOMAIN-SUFFIX,digitalassetlinks.org
@@ -213,6 +214,7 @@ payload:
   - DOMAIN-SUFFIX,redhotlabs.com
   - DOMAIN-SUFFIX,tensorflow.org
   - DOMAIN-SUFFIX,velostrata.com
+  - DOMAIN-SUFFIX,virustotal.com
   - DOMAIN-SUFFIX,withgoogle.com
   - DOMAIN-SUFFIX,youtube.com.ar
   - DOMAIN-SUFFIX,youtube.com.au
@@ -419,6 +421,7 @@ payload:
   - DOMAIN-SUFFIX,google.co.zm
   - DOMAIN-SUFFIX,google.co.zw
   - DOMAIN-SUFFIX,hindiweb.com
+  - DOMAIN-SUFFIX,mandiant.com
   - DOMAIN-SUFFIX,openweave.io
   - DOMAIN-SUFFIX,orbitera.com
   - DOMAIN-SUFFIX,pittpatt.com
@@ -428,7 +431,6 @@ payload:
   - DOMAIN-SUFFIX,womenwill.id
   - DOMAIN-SUFFIX,womenwill.in
   - DOMAIN-SUFFIX,womenwill.mx
-  - DOMAIN,www.pxcc.com
   - DOMAIN-SUFFIX,xn--qcka1pmc
   - DOMAIN-SUFFIX,youtubego.id
   - DOMAIN-SUFFIX,youtubego.in
@@ -504,6 +506,7 @@ payload:
   - DOMAIN-SUFFIX,j2objc.org
   - DOMAIN-SUFFIX,kaggle.com
   - DOMAIN-SUFFIX,kaggle.net
+  - DOMAIN-SUFFIX,looker.com
   - DOMAIN-SUFFIX,oauthz.com
   - DOMAIN-SUFFIX,picnik.com
   - DOMAIN-SUFFIX,pixate.com
@@ -793,6 +796,7 @@ payload:
   - DOMAIN-SUFFIX,google
   - DOMAIN-SUFFIX,gv.com
   - DOMAIN-SUFFIX,v8.dev
+  - DOMAIN-SUFFIX,wiz.io
   - DOMAIN-SUFFIX,x.team
   - DOMAIN-SUFFIX,g.dev
   - DOMAIN-SUFFIX,gmail
@@ -806,7 +810,3 @@ payload:
   - DOMAIN-SUFFIX,goog
   - DOMAIN-SUFFIX,guge
   - DOMAIN-SUFFIX,gle
-  - DOMAIN-SUFFIX,looker.com
-  - DOMAIN-SUFFIX,mandiant.com
-  - DOMAIN-SUFFIX,virustotal.com
-  - DOMAIN-SUFFIX,wiz.io

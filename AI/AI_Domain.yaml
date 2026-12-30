@@ -1,4 +1,4 @@
-# 版本 v2.5.28 · 日期 2026-12-26 · 时间 01:20 · 共 207 条
+# 版本 v2.5.29 · 日期 2026-12-30 · 时间 13:45 · 共 207 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务、AI 开发工具、协议与目录域名；ai.com 为独立 AI 服务，非 OpenAI 域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN,grazie.aws.intellij.net
@@ -37,6 +37,7 @@ payload:
   - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,replicate.delivery
   - DOMAIN-SUFFIX,chatbotclaude.com
@@ -116,7 +117,6 @@ payload:
   - DOMAIN-SUFFIX,leonardo.ai
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovable.dev
-  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,lumalabs.ai
   - DOMAIN-SUFFIX,manus.space
   - DOMAIN-SUFFIX,novelai.net
@@ -174,6 +174,8 @@ payload:
   - DOMAIN-SUFFIX,cody.dev
   - DOMAIN-SUFFIX,d-id.com
   - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,flova.ai
+  - DOMAIN-SUFFIX,flova.tv
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,hf.space
   - DOMAIN-SUFFIX,kiro.dev
@@ -206,5 +208,3 @@ payload:
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,pi.ai
-  - DOMAIN-SUFFIX,flova.ai
-  - DOMAIN-SUFFIX,flova.tv
