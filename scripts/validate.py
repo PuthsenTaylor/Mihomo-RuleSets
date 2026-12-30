@@ -22,16 +22,27 @@
      子集同目录并存、条目重合属设计内（如 Google 与 YouTube/Gemini/
      YTMusic、Meta 与 Instagram/WhatsApp/Muse、Twitter 与 Grok、
      Github 与 Copilot）。跨厂商目录的精确重复不放行。
-  B. IP 包含唯一登记：Spotify_IP 的 2 条 /32 落在 Google_IP
-     净段内（Spotify 单点托管于 Google Cloud，已实证；配置中
-     Spotify 块先行命中）。其余跨文件 IP 包含/相等一律不放行。
+  D. 字节双侧全包含登记：登记于 BYTE_SHARED_SUFFIXES 的 189 条
+     全球共用根域，在 TikTok_Domain 与 Domestic-Direct_Domain
+     双侧同形在册，精确重复与互相遮蔽放行；TikTok 的 capcut
+     关键词遮蔽 DD 的 capcut.cn 同属此登记。其余跨目录精确重复
+     与遮蔽仍判失败。新增双侧条目须先登记于此并注明依据。
+  E. 独立海外品牌双侧在册登记：登记于 OVERSEAS_BRAND_SUFFIXES 的
+     8 条后缀在 Overseas-Brands_Domain 与 Domestic-Direct_Domain
+     双侧同形在册（海外块在前定走向），精确重复仅放行这一对文件；
+     DD 的 qq.com、tripcdn.com 后缀覆盖 Overseas-Brands 具名主机
+     同属此登记（逐条登记于 OVERSEAS_COVERED_HOSTS）。其余跨目录精确
+     重复与遮蔽仍判失败。新增双侧条目须先登记于此并注明依据。
+  B. IP 包含登记：现行无跨文件 IP 包含实例（Spotify_IP 现行
+     1 条 /32 不在 Google_IP 净段内）；登记保留为空集，跨文件
+     IP 包含/相等一律不放行，新增须先登记依据。
   C. 域名遮蔽登记（后缀/关键词跨目录覆盖，同目录内属提取集模型
      设计内、直接放行）：
      - DD 的 qq.com 后缀覆盖 LAN 的 localhost.*.qq.com 条目：LAN
        与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。
-     - TikTok 的 pstatp.com、volces.com 等共用根域整段在 TikTok 集
-       （海外字节不直连口径，2026-12-15 裁定）；DD 无同根条目，
-       若再出现同根条目按未登记遮蔽判失败，不设放行。
+     - 字节双侧全包含（用户 2026-12-30 裁定）：共用根域在 TikTok
+       与 Domestic-Direct 双侧在册，见登记 D；顺序先海外后国内，
+       DD 侧副本被遮蔽属设计内。
      - github.io 整段与普通品牌关键词已删除，不再设遮蔽放行。
 
 任一校验不过，退出码为 1。
@@ -66,6 +77,218 @@ CONTAINMENT_ALLOWANCES = {
     ("Spotify/Spotify_IP.yaml", "Google/Google_IP.yaml"),
 }
 
+# 登记 D：字节全球共用根域双侧在册清单（2026-12-30 双侧全包含
+# 审计定版，189 条；含存疑 9 条，见 MAINTENANCE 内容 10）。
+BYTE_SHARED_SUFFIXES = {
+    "larksuite.com.ttdns1.com",
+    "larksuite.com.ttdns2.com",
+    "lark-passport-qa-sg.net",
+    "volcengine-api-test.com",
+    "volcengineapi-test.com",
+    "larkofficeapp-boe.com",
+    "larkofficeapp-pre.com",
+    "larksuiteimg-boe.com",
+    "larksuiteimg-pre.com",
+    "statuslarkoffice.com",
+    "byte-edgeworker.com",
+    "byteactivity11.com",
+    "byteactivity12.com",
+    "byteactivity13.com",
+    "byteactivity14.com",
+    "byteactivity15.com",
+    "byteactivity16.com",
+    "bytefcdnrd-tob.com",
+    "bytewebservice.com",
+    "volcengine-api.com",
+    "bytehiservice.com",
+    "bytevcloudapi.com",
+    "larkofficeapp.com",
+    "larkofficeboe.com",
+    "larkofficecdn.com",
+    "larkofficeimg.com",
+    "larkofficepkg.com",
+    "larkofficepre.com",
+    "larksuite-pre.com",
+    "volcengineapi.com",
+    "activitybyte.com",
+    "byteactivity.com",
+    "byted-static.com",
+    "bytedanceapi.com",
+    "bytegeckoext.com",
+    "bytemastatic.com",
+    "bytertcmedia.com",
+    "bytexservice.com",
+    "ivolces-test.com",
+    "larkmeetings.com",
+    "larksuitecdn.com",
+    "larksuiteimg.com",
+    "searchpstatp.com",
+    "thelarkcloud.com",
+    "volcfcdnbyte.com",
+    "volclivebyte.com",
+    "byteacctimg.com",
+    "byteadverts.com",
+    "bytedeliver.com",
+    "bytedsocial.com",
+    "byteinspire.com",
+    "bytetraffic.net",
+    "bytetstatic.com",
+    "bytetstatic.net",
+    "coze-dns-01.com",
+    "vcloud-byte.com",
+    "volces-test.com",
+    "bdactivity.com",
+    "byted-dast.com",
+    "bytedgames.com",
+    "bytednsdoc.com",
+    "bytefcdnrd.com",
+    "bytegrowth.com",
+    "bytespeech.com",
+    "cozedeploy.com",
+    "ctobsnssdk.com",
+    "edge-byted.com",
+    "emr-volces.com",
+    "larkoffice.com",
+    "byte-edge.com",
+    "byte-gslb.com",
+    "byte-test.com",
+    "byte-test.net",
+    "bytecdntp.com",
+    "bytecloud.com",
+    "byted-edu.com",
+    "bytedance.com",
+    "bytedance.net",
+    "bytedance.org",
+    "bytegecko.com",
+    "bytegoofy.com",
+    "bytelb000.net",
+    "bytemaimg.com",
+    "bytenewst.com",
+    "bytetech.info",
+    "bytexopen.com",
+    "cozebuild.com",
+    "larkcloud.com",
+    "larkcloud.net",
+    "larkrooms.com",
+    "ttwebview.com",
+    "byte-dns.com",
+    "byte-dns.net",
+    "byteacct.com",
+    "bytecimg.com",
+    "byted-ug.com",
+    "bytedcdn.com",
+    "bytedns1.com",
+    "bytedns2.com",
+    "bytedns3.com",
+    "bytedns4.com",
+    "bytedns5.com",
+    "bytedns6.com",
+    "bytedns7.com",
+    "bytefast.net",
+    "bytefcdn.com",
+    "bytegqpo.net",
+    "bytegslb.com",
+    "byteimgc.com",
+    "bytemedi.com",
+    "byteorge.com",
+    "bytesslb.net",
+    "bytevalk.com",
+    "zijieapi.com",
+    "zijieapi.net",
+    "zijiecdn.com",
+    "zijiecdn.net",
+    "zijieimg.com",
+    "zijieimg.net",
+    "zijieurl.com",
+    "zijieurl.net",
+    "zijiewap.com",
+    "zijiewap.net",
+    "bx0byte.com",
+    "byte000.com",
+    "byte008.com",
+    "byte7bw.net",
+    "byteapi.com",
+    "bytecdn.com",
+    "bytecdn.net",
+    "bytedns.com",
+    "bytedns.net",
+    "bytefae.com",
+    "bytehwm.com",
+    "byteics.com",
+    "byteics.net",
+    "byteimg.com",
+    "byteorg.com",
+    "byteq5k.com",
+    "byteq8u.net",
+    "bytescm.com",
+    "bytetcc.com",
+    "bytetos.com",
+    "bytevdn.com",
+    "bytexns.com",
+    "bytexns.net",
+    "cozeapp.net",
+    "cozecdn.com",
+    "cozesdk.com",
+    "ivolces.com",
+    "byte00.com",
+    "byte00.net",
+    "byteac.com",
+    "bytelb.com",
+    "bytelb.net",
+    "byteoc.com",
+    "coze.email",
+    "larkfn.com",
+    "larkvc.com",
+    "pstatp.com",
+    "snssdk.com",
+    "ttbyte.com",
+    "ttbyte.net",
+    "volces.com",
+    "zjbyte.com",
+    "zjbyte.net",
+    "amemv.com",
+    "amemv.net",
+    "byted.org",
+    "coze.site",
+    "bfcdnbf.com",
+    "bfcdnrd.com",
+    "bfcdnsc.com",
+    "bvfcdn.com",
+    "bvfcdn2.com",
+    "bvfcdn3.com",
+    "bhgslb.com",
+    "bplslb.com",
+    "bvgslb.com",
+    "ibytedapm.com",
+    "bytedanceoss.net",
+    "bytedancevod.com",
+    "bytesmanager.com",
+    "byte-ticket.com",
+    "bytesfield.com",
+    "bytesyscdn.com",
+    "tobsnssdk.com",
+    "byteperf.com",
+    "byteapk.com",
+}
+BYTE_PAIR = {"TikTok/TikTok_Domain.yaml",
+             "Domestic-Direct/Domestic-Direct_Domain.yaml"}
+# 登记 E（2026-12-30）：国内厂商独立海外品牌双侧在册。8 条后缀在
+# Overseas-Brands 与 Domestic-Direct 同形在册，海外块在前定走向，
+# 精确重复仅放行这一对文件与这 8 条；其余跨目录重复仍判失败。
+OVERSEAS_BRAND_SUFFIXES = {"kwai.net", "trip.com", "bilibili.tv",
+    "biliintl.com", "biliintl.co", "wetv.vip", "wetvinfo.com", "iq.com"}
+OVERSEAS_PAIR = {"Overseas-Brands/Overseas-Brands_Domain.yaml",
+                 "Domestic-Direct/Domestic-Direct_Domain.yaml"}
+# 登记 E（续）：被 DD 的 qq.com / tripcdn.com 后缀覆盖的海外具名
+# 主机逐条登记，仅这 8 条 DOMAIN 精确条目放行遮蔽，其余同后缀
+# 条目入 Overseas-Brands 仍判失败。
+OVERSEAS_COVERED_HOSTS = {
+    "DOMAIN,wetv.qq.com", "DOMAIN,ak-p.tripcdn.com",
+    "DOMAIN,ak-s-cw.tripcdn.com", "DOMAIN,ak-s.tripcdn.com",
+    "DOMAIN,akatest.tripcdn.com", "DOMAIN,aw-d.tripcdn.com",
+    "DOMAIN,aw-p.tripcdn.com", "DOMAIN,aw-s.tripcdn.com",
+}
+
 INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
 
 # 登记 C：域名遮蔽放行，键为 (覆盖文件, 覆盖条目, 被覆盖顶层目录)。
@@ -73,6 +296,8 @@ INNER_DOMAIN = re.compile(r"\(([A-Z-]+),([^()]+)\)")
 SHADOW_ALLOWANCES = {
     ("Domestic-Direct/Domestic-Direct_Domain.yaml",
      "DOMAIN-SUFFIX,qq.com", "LAN"),
+    # 登记 E 的具名主机遮蔽不在此放行：SHADOW_ALLOWANCES 以目录为
+    # 键过宽，改由 OVERSEAS_COVERED_HOSTS 逐条登记（见下）。
 }
 
 
@@ -202,6 +427,12 @@ def main() -> int:
             occ[e].add(rel)
     for e, fs in sorted(occ.items()):
         if len(fs) > 1 and len({f.split("/")[0] for f in fs}) > 1:
+            if fs == BYTE_PAIR and e.startswith("DOMAIN-SUFFIX,") \
+                    and e.split(",", 1)[1] in BYTE_SHARED_SUFFIXES:
+                continue  # 登记 D：字节双侧在册
+            if fs == OVERSEAS_PAIR and e.startswith("DOMAIN-SUFFIX,") \
+                    and e.split(",", 1)[1] in OVERSEAS_BRAND_SUFFIXES:
+                continue  # 登记 E：独立海外品牌双侧在册
             cross_errors.append(f"跨厂商目录精确重复：{e} 出现在 {sorted(fs)}")
     # IP 包含：按 (版本, 起始地址) 排序后线性扫描包含关系
     nets_sorted = sorted(nets, key=lambda x: (x[1].version,
@@ -255,6 +486,11 @@ def main() -> int:
                 shadow_seen.add(key)
                 if rel_a.split("/")[0] == rel_b.split("/")[0]:
                     continue  # 同目录：提取集模型设计内
+                if rel_b == "Overseas-Brands/Overseas-Brands_Domain.yaml" \
+                        and raw_b in OVERSEAS_COVERED_HOSTS \
+                        and rel_a == "Domestic-Direct/Domestic-Direct_Domain.yaml" \
+                        and s in ("qq.com", "tripcdn.com"):
+                    continue  # 登记 E：具名主机逐条登记
                 allow = (rel_a, f"DOMAIN-SUFFIX,{s}",
                          rel_b.split("/")[0])
                 if allow not in SHADOW_ALLOWANCES:
@@ -274,6 +510,9 @@ def main() -> int:
                 continue  # 同目录：提取集模型设计内
             allow = (rel_a, f"DOMAIN-KEYWORD,{v_a}",
                      rel_b.split("/")[0])
+            if {rel_a, rel_b} == BYTE_PAIR and v_a == "capcut" \
+                    and v_b == "capcut.cn":
+                continue  # 登记 D：capcut 关键词先命中，DD 副本在册
             if allow not in SHADOW_ALLOWANCES:
                 cross_errors.append(
                     f"未登记的跨集关键词遮蔽：DOMAIN-KEYWORD,{v_a}"

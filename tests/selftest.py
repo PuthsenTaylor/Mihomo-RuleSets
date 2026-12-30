@@ -3,9 +3,9 @@
 
 用法：在仓库检出目录运行 `python3 tests/selftest.py`。
 
-做法：把 14 个分类目录的规则文件与 scripts/validate.py 复制到临时目录，
-先断言干净副本校验 PASS；再逐个注入 tests/fixtures/ 里的三类坏数据
-（坏 YAML、坏 CIDR、未登记的跨集后缀遮蔽），断言 validate.py 均判 FAIL
+做法：把 15 个分类目录的规则文件与 scripts/validate.py 复制到临时目录，
+先断言干净副本校验 PASS；再逐个注入五类坏数据
+（坏 YAML、坏 CIDR、未登记的跨集后缀遮蔽、未登记字节双侧遮蔽、未登记海外品牌遮蔽），断言 validate.py 均判 FAIL
 （退出码非 0）。负例只注入临时副本，仓库本体零改动；临时目录用完即删。
 
 需要 PyYAML（坏 YAML 用例靠真解析判负；CI 以 --require-hashes 安装）。
@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIRS = ["LAN", "Google", "Apple", "Netflix", "Disney", "Emby", "TikTok",
         "Spotify", "Telegram", "Meta", "Twitter", "Github", "AI",
-        "Domestic-Direct"]
+        "Domestic-Direct", "Overseas-Brands"]
 FIXTURES = ROOT / "tests" / "fixtures"
 HEADER_COUNT = re.compile(r"共\s*(\d+)\s*条")
 
@@ -95,6 +95,37 @@ def main() -> int:
         lines.append(entry)
         target.write_text("\n".join(lines) + "\n", encoding="utf-8")
         cases.append(("未登记跨集后缀遮蔽", run_validate(tmp), "遮蔽"))
+        # 还原 Spotify 文件，再注入未登记字节双侧遮蔽负例
+        shutil.copy2(ROOT / "Spotify" / "Spotify_Domain.yaml",
+                     tmp / "Spotify" / "Spotify_Domain.yaml")
+        target = tmp / "Domestic-Direct" / "Domestic-Direct_Domain.yaml"
+        text = target.read_text(encoding="utf-8")
+        lines = text.splitlines()
+        for i, line in enumerate(lines[:5]):
+            m = HEADER_COUNT.search(line)
+            if m:
+                lines[i] = line.replace(
+                    m.group(0), f"共 {int(m.group(1)) + 1} 条")
+                break
+        lines.append("  - DOMAIN-SUFFIX,foo.pstatp.com")
+        target.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        cases.append(("未登记字节双侧遮蔽", run_validate(tmp), "遮蔽"))
+        # 还原 DD 文件，再注入未登记海外品牌遮蔽负例：
+        # foo.qq.com 不在登记 E 具名主机清单内，须被判 FAIL
+        shutil.copy2(ROOT / "Domestic-Direct" / "Domestic-Direct_Domain.yaml",
+                     tmp / "Domestic-Direct" / "Domestic-Direct_Domain.yaml")
+        target = tmp / "Overseas-Brands" / "Overseas-Brands_Domain.yaml"
+        text = target.read_text(encoding="utf-8")
+        lines = text.splitlines()
+        for i, line in enumerate(lines[:5]):
+            m = HEADER_COUNT.search(line)
+            if m:
+                lines[i] = line.replace(
+                    m.group(0), f"共 {int(m.group(1)) + 1} 条")
+                break
+        lines.append("  - DOMAIN,foo.qq.com")
+        target.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        cases.append(("未登记海外品牌遮蔽", run_validate(tmp), "遮蔽"))
 
         for name, r, keyword in cases:
             if r.returncode != 0 and keyword in r.stdout:

@@ -1,5 +1,5 @@
-# 版本 v2.5.11 · 日期 2026-12-26 · 时间 01:20 · 共 252 条
-# 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域整段归本集，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
+# 版本 v2.5.12 · 日期 2026-12-30 · 时间 13:16 · 共 252 条
+# 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域与 Domestic-Direct 双侧在册、本集排在前面先匹配，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
 payload:
   - DOMAIN,i18n-pglstatp.com
   - DOMAIN,sf16-static.i18n-pglstatp.com
