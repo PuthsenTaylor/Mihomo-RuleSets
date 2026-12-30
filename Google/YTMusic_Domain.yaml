@@ -1,7 +1,8 @@
-# 版本 v1.0.2 · 日期 2026-12-16 · 时间 11:20 · 共 4 条
+# 版本 v1.0.3 · 日期 2026-12-30 · 时间 08:49 · 共 5 条
 # 内容：YouTube Music 本体及封面、媒体、头像链路域名（自 Google 主本提取的独立集）
 payload:
   - DOMAIN,music.youtube.com
+  - DOMAIN-SUFFIX,youtubemusic.com
   - DOMAIN-SUFFIX,googlevideo.com
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,ytimg.com

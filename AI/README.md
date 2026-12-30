@@ -58,4 +58,4 @@ rules:
 - 这本的进程名单要生效，先去根 README 看「进程规则怎么生效」那一节，find-process-mode 不能关成 off。
 - iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
-这一集看完，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是最后一本 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓最大的一集，3,067 条，域名一份就装了 2,910 条，而且条条指向 DIRECT，字节共用根域已整段归 TikTok 集。那是一把罩住国内主流的大伞。
+这一集看完，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。下一本是最后一本 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓最大的一集，3,089 条，域名一份就装了 2,932 条，而且条条指向 DIRECT，字节共用根域已整段归 TikTok 集。那是一把罩住国内主流的大伞。

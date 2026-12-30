@@ -1,6 +1,10 @@
 # 变更日志
 
-本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.26.3 = 4cd40a1、v2026.12.26.2 = 670e579、v2026.12.26.1 = 8429854、v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+本文件自 2026-12-08 起记。此前的演变以 git 提交历史为准，不在此追记。历史条目中的「待生效 / 待补打 tag」表述以其后补记条目为准，不回改原文；条目日期为落地日。tag 对应（现行）：v2026.12.27 = 9de4ee9、v2026.12.26.3 = 4cd40a1、v2026.12.26.2 = 670e579、v2026.12.26.1 = 8429854、v2026.12.26 = 3cf4edc、v2026.12.20 = 8fa5400、v2026.12.17 = 13e7e8d、v2026.12.16.4 = 9aa607a、v2026.12.16.3 = aa34da4、v2026.12.16.2 = c2b4d57、v2026.12.16.1 = 789931e、v2026.12.16 = b86bb8f、v2026.12.15.5 = a18cf6d；更早 tag 以远端 tag 列表为准。
+
+## 2026-12-30
+
+- 每日巡检并入（覆盖 12-28→12-30 上游变化，12-29 上游核查未完成）：Google_Domain v2.5.24/794 → v2.5.25/809、YouTube_Domain v1.0.3/178 → v1.0.4/192 并入 YouTube 国家域与产品域 14 条（youtube.co.it、youtube.co.me、youtube.co.ni、youtube.co.nl、youtube.co.rs、youtube.com.cy、youtube.com.kh、youtube.ec、youtube.hn、youtube.id、youtube.li、youtubebrandcast.com、youtubemusic.com、youtubetv.com，NS 委托 Google、跳转 youtube.com 族，v2fly/MetaCubeX/DustinWin 三源），youtubemusic.com 同入 YTMusic_Domain v1.0.2/4 → v1.0.3/5；Google_Domain 另入 google.ai（Search AI Mode 官方入口，NS zdns.google、跳转 google.com）。Domestic-Direct_Domain v2.6.37/2910 → v2.6.38/2932 并入 22 条：starrails.com（米哈游持有，与 hoyoverse.com/mihoyo.com 同 NS 委托）、tencentcloudmaas.com 与 tencentmaas.com（腾讯云 MaaS 官方 API 父域）、aipage.cn（百度持有）、baiduyijian.com（百度一见）、cysuo.com（百度词元所）、dashscope.aliyuncs.com（阿里云 DashScope 精确 API 主机，DOMAIN 精确）、minimax.cn、qianwenaiapi.com、siliconflow.cn（硅基流动，国内主流）、modelscope.cn（阿里魔搭，国内主流）、roborock 家族 11 条（石头科技官方域族，品类全球头部）。Twitter_Domain v2.5.5/27 → v2.5.6/28 并入 o30969.ingest.us.sentry.io（X 的 Sentry 精确租户主机，DOMAIN 精确）。同步根 README 与 Google/Domestic-Direct/Twitter/LAN/Meta/AI 集 README 条数与版本，补登 tag 对应行 v2026.12.27 = 9de4ee9。被闸：doubao.link、bcehost.com、cn-beijing.maas.aliyuncs.com 为共享租户托管后缀整段不收（MAINTENANCE 登记防回潮）；zjxingyun.xin 为已裁定不收、上游新收不带回；Aethersailor 投稿 9 域按常设口径登记不收。全仓 54 份 / 7,565 条，唯一条目 7,242 条。本条目所在提交拟发布为 v2026.12.30，其提交号于下次推送时补登 tag 对应行。
 
 ## 2026-12-27
 

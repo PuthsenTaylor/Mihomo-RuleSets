@@ -1,4 +1,4 @@
-# 版本 v1.0.3 · 日期 2026-12-16 · 时间 11:20 · 共 178 条
+# 版本 v1.0.4 · 日期 2026-12-30 · 时间 08:49 · 共 192 条
 # 内容：YouTube 本体、YouTube Music、YouTube Kids 及官方 API 等 YouTube 服务（自 Google 主本提取的独立集；含厂商官方防御注册域名，防御注册不等于现行服务入口）
 payload:
   - DOMAIN,yt3.googleusercontent.com
@@ -10,10 +10,12 @@ payload:
   - DOMAIN-SUFFIX,youtube.googleapis.com
   - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubeeducation.com
   - DOMAIN-SUFFIX,youtubefanfest.com
   - DOMAIN-SUFFIX,youtubegaming.com
   - DOMAIN-SUFFIX,youtubego.com.br
+  - DOMAIN-SUFFIX,youtubemusic.com
   - DOMAIN-SUFFIX,googlevideo.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtubego.co.id
@@ -28,6 +30,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -41,6 +44,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -76,11 +80,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -89,6 +98,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.za
   - DOMAIN-SUFFIX,youtube.co.zw
   - DOMAIN-SUFFIX,youtubego.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,youtubego.id
   - DOMAIN-SUFFIX,youtubego.in
   - DOMAIN-SUFFIX,youtube.cat
@@ -113,6 +123,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
@@ -121,8 +132,10 @@ payload:
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -133,6 +146,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu

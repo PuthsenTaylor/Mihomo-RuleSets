@@ -1,7 +1,8 @@
-# 版本 v2.6.37 · 日期 2026-12-26 · 时间 01:20 · 共 2910 条
+# 版本 v2.6.38 · 日期 2026-12-30 · 时间 08:49 · 共 2932 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商及点名服务域名（国内厂商海外面随伞直连；独立海外品牌除外，字节海外与共用根域除外；币安、OKX、Gate、Bybit 为用户点名直连例外）
 payload:
   - DOMAIN,bybit-exchange.github.io
+  - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,upos-hz-mirrorakam.akamaized.net
   - DOMAIN-SUFFIX,feishu-3rd-party-services.com
   - DOMAIN-SUFFIX,lenovo.com.cdn.cloudflare.net
@@ -73,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,pglstatp-toutiao.com
   - DOMAIN-SUFFIX,sf-international.com
   - DOMAIN-SUFFIX,tencentcloudclub.com
+  - DOMAIN-SUFFIX,tencentcloudmaas.com
   - DOMAIN-SUFFIX,volcmedialivecnn.com
   - DOMAIN-SUFFIX,airchinalimited.com
   - DOMAIN-SUFFIX,alibabachengdun.com
@@ -407,6 +409,7 @@ payload:
   - DOMAIN-SUFFIX,oppodataintel.cn
   - DOMAIN-SUFFIX,phoenixmiles.com
   - DOMAIN-SUFFIX,qcloudcos.com.cn
+  - DOMAIN-SUFFIX,qianwenaiapi.com
   - DOMAIN-SUFFIX,realmemobile.com
   - DOMAIN-SUFFIX,shengqugames.com
   - DOMAIN-SUFFIX,sinopecgroup.com
@@ -493,6 +496,7 @@ payload:
   - DOMAIN-SUFFIX,babytreeimg.com
   - DOMAIN-SUFFIX,baichuan-ai.com
   - DOMAIN-SUFFIX,baidustatic.com
+  - DOMAIN-SUFFIX,baiduyijian.com
   - DOMAIN-SUFFIX,baiduyuncdn.com
   - DOMAIN-SUFFIX,baiduyuncdn.net
   - DOMAIN-SUFFIX,bankcomm.com.tw
@@ -629,6 +633,9 @@ payload:
   - DOMAIN-SUFFIX,phoenixmiles.cn
   - DOMAIN-SUFFIX,proximabeta.com
   - DOMAIN-SUFFIX,qcloudclass.com
+  - DOMAIN-SUFFIX,roborock.com.ru
+  - DOMAIN-SUFFIX,roborock.com.tw
+  - DOMAIN-SUFFIX,roborock.com.ua
   - DOMAIN-SUFFIX,seasungames.com
   - DOMAIN-SUFFIX,senseavatar.com
   - DOMAIN-SUFFIX,sensefoundry.cn
@@ -661,6 +668,7 @@ payload:
   - DOMAIN-SUFFIX,tencenteiam.com
   - DOMAIN-SUFFIX,tencentgames.co
   - DOMAIN-SUFFIX,tencentgames.us
+  - DOMAIN-SUFFIX,tencentmaas.com
   - DOMAIN-SUFFIX,tencentmind.com
   - DOMAIN-SUFFIX,theduapp.com.cn
   - DOMAIN-SUFFIX,tlivesource.com
@@ -887,6 +895,7 @@ payload:
   - DOMAIN-SUFFIX,seasungames.cn
   - DOMAIN-SUFFIX,sf-express.com
   - DOMAIN-SUFFIX,sf-tech.com.cn
+  - DOMAIN-SUFFIX,siliconflow.cn
   - DOMAIN-SUFFIX,smartmidea.net
   - DOMAIN-SUFFIX,sogoucdndl.com
   - DOMAIN-SUFFIX,springtour.com
@@ -1140,6 +1149,7 @@ payload:
   - DOMAIN-SUFFIX,migucloud.com
   - DOMAIN-SUFFIX,miguvideo.com
   - DOMAIN-SUFFIX,miot-spec.org
+  - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,my-qcloud.com
   - DOMAIN-SUFFIX,myhwclouds.cn
   - DOMAIN-SUFFIX,mynocode.host
@@ -1182,6 +1192,7 @@ payload:
   - DOMAIN-SUFFIX,sogou-inc.com
   - DOMAIN-SUFFIX,soufunimg.com
   - DOMAIN-SUFFIX,soundcore.com
+  - DOMAIN-SUFFIX,starrails.com
   - DOMAIN-SUFFIX,static163.net
   - DOMAIN-SUFFIX,tantanapp.com
   - DOMAIN-SUFFIX,taobao.global
@@ -1515,6 +1526,9 @@ payload:
   - DOMAIN-SUFFIX,qqmail.email
   - DOMAIN-SUFFIX,qunarcdn.com
   - DOMAIN-SUFFIX,redmagic.com
+  - DOMAIN-SUFFIX,roborock.com
+  - DOMAIN-SUFFIX,rockrobo.com
+  - DOMAIN-SUFFIX,rockrobo.net
   - DOMAIN-SUFFIX,sensecore.cn
   - DOMAIN-SUFFIX,sensenova.cn
   - DOMAIN-SUFFIX,shihuocdn.cn
@@ -1889,6 +1903,11 @@ payload:
   - DOMAIN-SUFFIX,qstheory.cn
   - DOMAIN-SUFFIX,qunarzz.com
   - DOMAIN-SUFFIX,rednote.com
+  - DOMAIN-SUFFIX,roborock.cn
+  - DOMAIN-SUFFIX,roborock.jp
+  - DOMAIN-SUFFIX,roborock.sg
+  - DOMAIN-SUFFIX,roborock.tw
+  - DOMAIN-SUFFIX,rockrobo.cn
   - DOMAIN-SUFFIX,ruanmei.com
   - DOMAIN-SUFFIX,rumt-sg.com
   - DOMAIN-SUFFIX,rumt-us.com
@@ -2214,6 +2233,7 @@ payload:
   - DOMAIN-SUFFIX,mihayo.com
   - DOMAIN-SUFFIX,mihoyo.com
   - DOMAIN-SUFFIX,mijia.tech
+  - DOMAIN-SUFFIX,minimax.cn
   - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,mitvos.com
   - DOMAIN-SUFFIX,mitvos.net
@@ -2374,6 +2394,7 @@ payload:
   - DOMAIN-SUFFIX,95588.com
   - DOMAIN-SUFFIX,acfun.com
   - DOMAIN-SUFFIX,acfun.net
+  - DOMAIN-SUFFIX,aipage.cn
   - DOMAIN-SUFFIX,alipay.cn
   - DOMAIN-SUFFIX,alipay.hk
   - DOMAIN-SUFFIX,anker.com
@@ -2418,6 +2439,7 @@ payload:
   - DOMAIN-SUFFIX,ctxcdn.cn
   - DOMAIN-SUFFIX,ctydoh.cn
   - DOMAIN-SUFFIX,cuniq.com
+  - DOMAIN-SUFFIX,cysuo.com
   - DOMAIN-SUFFIX,damai.com
   - DOMAIN-SUFFIX,dewuhd.cn
   - DOMAIN-SUFFIX,dfcfw.com

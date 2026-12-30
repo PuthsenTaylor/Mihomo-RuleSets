@@ -1,6 +1,7 @@
-# 版本 v2.5.5 · 日期 2026-12-16 · 时间 11:20 · 共 27 条
+# 版本 v2.5.6 · 日期 2026-12-30 · 时间 08:49 · 共 28 条
 # 内容：X / Twitter、t.co、xAI / Grok、Grok Build（原 Cursor）等服务域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
   - DOMAIN-SUFFIX,twitterflightschool.com
   - DOMAIN-SUFFIX,twitter.map.fastly.net
