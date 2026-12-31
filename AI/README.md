@@ -2,7 +2,7 @@
 
 这一集像一所专收无家可归者的客栈。三份文件，230 条，住进来的都有一个共同处境：没有总公司集可归。
 
-凡是有总公司集可归的，都不在这里，Gemini 归 Google 集，Grok 归 Twitter 集，GitHub Copilot 归 Github 集，Muse 与 Meta AI 归 Meta 集，各有各的家门；Adobe Firefly 等有母公司而无总公司集者，仍住本集。
+凡是有总公司集可归的，都不在这里，Gemini 归 Google 集，Grok 归 Twitter 集，GitHub Copilot 归 Github 集，Muse 与 Meta AI 归 Meta 集，各有各的家门；Adobe Firefly、微软 Copilot 等有母公司而无总公司集者，仍住本集。
 
 留在这里的，是 ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno 等海外 AI 服务、AI 开发工具、协议与目录域名，域名 207 条；ai.com 为独立 AI 服务，非 OpenAI 域名；含官方防御注册域名，防御注册不等于现行服务入口。
 
@@ -65,16 +65,12 @@ rules:
 
 </details>
 
-本集三份文件带不带 no-resolve，根 README「手动接入」中有一段总交代，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
-- 凡是有总公司集可归的 AI 产品，都不进这本：Gemini 在 Google 集、Grok 在 Twitter 集、GitHub Copilot 在 Github 集、Meta AI 在 Meta 集。
-- 微软 Copilot、Adobe Firefly 有母公司而无总公司集，在册不违此规。
-- 本集按服务本体判定：AI 开发平台（Replit）、AI 转写（Otter）等以 AI 为本体的服务在册；非 AI 且非 AI 开发工具、协议、目录的服务不寄放。
-- 这本的进程名单要生效，先去根 README 看「进程规则怎么生效」那一节，find-process-mode 不能关成 off。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
+- 本集按服务本体判定：AI 开发平台（Replit）、AI 转写（Otter）等以 AI 为本体的服务在册。
 
 这一集看完，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看全仓的全貌。
 
-最后一本是 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓最大的一集，3,283 条，域名一份就装了 3,126 条，而且条条指向 DIRECT，字节共用根域双侧在册、靠 TikTok 集排在前面先命中。那是一把罩住国内主流的大伞。
+最后一本是 [Domestic-Direct](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Domestic-Direct)，与这所客栈全然不同：那是全仓最大的一集，条条指向 DIRECT，字节共用根域双侧在册、靠 TikTok 集排在前面先命中。那是一把罩住国内主流的大伞。

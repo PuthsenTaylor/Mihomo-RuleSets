@@ -62,16 +62,13 @@ rules:
 
 </details>
 
-本集 IP 文件配不配 no-resolve，根 README「手动接入」的口径段里写得明白，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
-- IP 名单里躺着整个 17.0.0.0/8。那是苹果登记在自己名下的整段地址，一张地契圈起来的地，所以整段收录，不逐段拆分，拆了反而失了真。
-- 进程名单一份管三端：Android 包名、macOS 与 Windows 进程名并排收着。
 - macOS 的 Music、TV 进程名过通用、会误捞同名程序，故不收；该两服务的 macOS 流量靠域名层接住，Windows 端则有 AppleMusic.exe、AppleTV.exe 两条专名。
-- 共享 CDN 面不收、靠域名层。生效的前提写在根 README「进程规则怎么生效」，find-process-mode 不能停在 off 那一档。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
+- 共享 CDN 面不收、靠域名层。
 
 从这块有墙的地里出来，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 看看全貌。
 
-下一本是 [Netflix](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Netflix)，又是一种活法：域名只有 33 条，IP 23 条，还收着 Fast.com 的测速。
+下一本是 [Netflix](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Netflix)，又是一种活法，还收着 Fast.com 的测速。

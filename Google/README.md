@@ -28,8 +28,6 @@
 
 有人会问，IP 为什么不随三家一同分出去？因为海是分不了的。
 
-397 条地址是 goog.json 减 cloud.json 客户段的净段 collapse，生成日期登记于头注；细段为官方清单原样切分，非 geoip 聚合产物。
-
 它们生来就是一整片，不属于谁，也就无法判给谁。硬要分割，分出来的只能是假的疆界。所以三家共用 Google_IP 这一本，IP 层只此一本，不随分家而拆。
 
 单独分流只及进程与域名两层；三个子集都没有 IP 层，纯 IP 流量仍由 Google_IP 落 Google 组。
@@ -133,17 +131,16 @@ rules:
 
 </details>
 
-这九份文件的 no-resolve 取舍，根 README「手动接入」中有一段总交代，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
 - 只想单独分流某个子服务的，引它那一集即可，不必九份全上。YouTube Music 域名集含本体及封面、媒体、头像链路域名。
-- 提取集与主本重合的条目，是分家时立下的安排，如两家共用一条路，不是重复收录。含 Google News（原 Play 报刊）。
+- 提取集与主本重合的条目，是分家时立下的安排，如两家共用一条路，不是重复收录。
+- 含 Google News（原 Play 报刊）。
+- Google_IP 细段为官方清单原样切分，非 geoip 聚合产物；生成日期登记于头注，净段 collapse 的口径见根 README「架构与口径」。
 - 进程名单含 Play 商店、电话、通讯录、日历等系统应用，整应用流量（含同步与遥测）一并进 Google 组，为知悉宽捕获。Chrome 为通用浏览器进程名、不收，其流量靠域名与 IP 层。
-- 九份里四份是进程集。
-- 进程集要生效，find-process-mode 不能停在 off 那一档；三档的分别，根 README「进程规则怎么生效」中写得明白。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
 这一集是代理侧最厚的一本，全仓只逊于国内直连集。读完它，不妨回到 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，看看这片海的全貌。
 
-下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：只有三份文件，IP 仅 10 条，而其中一条，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。
+下一本是 [Apple](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Apple)，与这片海全然不同：其中一条 IP，就是一整个 17.0.0.0/8。那不是水域，那是一整块圈起来的陆地。

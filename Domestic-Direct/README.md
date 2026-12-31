@@ -62,24 +62,26 @@ rules:
 
 </details>
 
-本集 IP 文件带不带 no-resolve，同样受根 README「手动接入」那段口径约束，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
-- 进这本的门槛只有两条：被点过名，或者是应用商店分类榜单的头部。榜外的长尾一律不收，它们自有 GEOSITE,cn 与 GEOIP,CN 在后面兜底直连，伞下不收的，另有屋檐接着。
-- 存量例外登记：交易所四家（币安、OKX、Gate、Bybit，含 Binance.exe、OKX.exe 进程）与国内主要银行为点名专套，gov.cn 整段为实证保留，均不按分类榜头部口径新增同类。
-- 本名单为国内头部精选（点名服务与各分类榜单头部），非全覆盖；未收的国内应用流量由 GEOSITE,cn、GEOIP,CN 兜底直连。
+- 榜外的长尾与未收的国内应用流量，由 GEOSITE,cn 与 GEOIP,CN 兜底直连，伞下不收的，另有屋檐接着。
+- 存量例外登记：国内主要银行为点名专套，gov.cn 整段为实证保留，均不按分类榜头部口径新增同类。
 - 币安、OKX、Gate 交易所客户端整进程直连是有意设计，不代表其为国内服务；不认同此走向者引用前自行剔除这 7 条。
 - Bybit 只有域名专套，进程层未在册。
 - 交易所 IP 若在云上，不以云段、云 ASN 接。
 - IPv6 国内面靠 GEOIP,CN，厂商海外 IPv6 纯 IP 为已知漏面，不以云 IPv6 段补。
-- dd-prune-2026-12-06/ 为 2026-12-06 瘦身审计档案（历史快照，含维护者本地路径记录），数字不得当现行数读。
-- 进程名单按整应用直连设计，154 条以包名级精确名为主，另含 Binance.exe、OKX.exe 两条 Windows 进程名。
-- 启用前先读根 README「进程规则怎么生效」，find-process-mode 不能是 off。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
+
+<details>
+<summary>审计档案说明</summary>
+
+dd-prune-2026-12-06/ 为 2026-12-06 瘦身审计档案（历史快照，含维护者本地路径记录），数字不得当现行数读。
+
+</details>
 
 十四集到此翻完。合上这最后一本，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还能看见其余十三本。
 
-想从头再看，第一本是 [LAN](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/LAN)：只有两份文件，171 条，域名 146 条、地址段 25 条，全指向 DIRECT。
+想从头再看，第一本是 [LAN](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/LAN)，全指向 DIRECT。
 
 它守的是家门口，不问来者是谁，只问要去哪里。

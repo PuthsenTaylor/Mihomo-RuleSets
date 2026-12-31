@@ -18,11 +18,9 @@ Grok 与 X 同属一家、共用 Twitter ASN 宣告（AS63179 现名 XAI、持�
 
 ## 无此层
 
-Grok 缺的正是 IP 层。Grok 与 X 同属一家、共用 Twitter ASN 宣告（AS63179 现名 XAI、持有人 Twitter Inc.）；不单独建 IP 集是设计选择，非无段可分。
+Grok 缺的正是 IP 层。
 
 Grok 独立集只有域名与进程，纯 IP 随 Twitter 块。
-
-Twitter_IP 20 条与现行宣告基本吻合，非逐条等同：104.244.41.0/24 现行无宣告，多条为宽于现行宣告细段的聚合（如 104.244.44.0/22、185.45.4.0/22）；IRR 聚合含已转手、未宣告段与 Cloudflare、Fastly 段，不整段补入，纯 IP 由四条 ASN 直达行兜底。
 
 ## 引用示例
 
@@ -90,15 +88,13 @@ rules:
 
 </details>
 
-这五份文件的 no-resolve 细节，根 README「手动接入」口径段有统一说法，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
-- Grok 是按点名单独立成集的，想把它送去 AI 组，改进程与域名两行规则的落点便是。
 - 进程含 Grok Build（原 Cursor）桌面进程名 Cursor、Cursor.exe。
-- 进程名单只有寥寥几条，生效办法在根 README「进程规则怎么生效」，find-process-mode 不要拨到 off 那一档。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
+- Twitter_IP 20 条与现行宣告基本吻合，非逐条等同：104.244.41.0/24 现行无宣告，多条为宽于现行宣告细段的聚合（如 104.244.44.0/22、185.45.4.0/22）；IRR 聚合含已转手、未宣告段与 Cloudflare、Fastly 段，不整段补入，纯 IP 由四条 ASN 直达行兜底。
 
 X 这一本合上，去 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 找下一本。
 
-下一本是 [Github](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Github)：域名主本 64 条，装着代码托管与 API、容器镜像、企业云、状态页等全量服务，不含 *.github.io 租户站点，Copilot 还单有一份 15 条的独立集，同样可以改指 AI 组。
+下一本是 [Github](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Github)：装着代码托管与 API、容器镜像、企业云、状态页等全量服务，不含 *.github.io 租户站点，Copilot 还单有一份独立集，同样可以改指 AI 组。

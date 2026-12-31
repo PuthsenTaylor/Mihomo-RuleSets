@@ -65,23 +65,28 @@ rules:
 
 </details>
 
-这三份文件的 no-resolve 安排，根 README「手动接入」的口径段里统一说了，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」，进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 
-- 进程名单的 12 条里大半是第三方客户端的包名与进程名，为明示保留，整应用流量进 Telegram 组。
-- 用非官方客户端的人，流量一样被这一集接住。
+- 第三方客户端为明示保留，整应用流量进 Telegram 组。
+- 不设 AS1273、AS31500 直达行。
+
+<details>
+<summary>IP 名单逐条登记</summary>
+
+- 194.221.250.50/32 为 FakeTLS 回退端点、Global Network Management 登记；
+- 109.239.140.0/24 为 TELEGRAM-NETWORK 登记、AS31500 宣告；
+- 5.28.208.0/21 为 TELEGRAM-MESSENGER-INFRA-NET 登记、AS1273 宣告；
+- 95.161.64.0/20 现由 AS62041 宣告。
+
+</details>
+
+范围说明：
+
 - 桌面端收官方三名：Telegram.exe（Windows）、Telegram（macOS 原生版与 Desktop 版同名）、telegram-desktop（Linux）。
 - Unigram 的进程名未经实证坐实，暂不收，其流量靠域名与 IP 层接住。
-- IP 名单逐条登记：
-  - 194.221.250.50/32 为 FakeTLS 回退端点、Global Network Management 登记；
-  - 109.239.140.0/24 为 TELEGRAM-NETWORK 登记、AS31500 宣告；
-  - 5.28.208.0/21 为 TELEGRAM-MESSENGER-INFRA-NET 登记、AS1273 宣告；
-  - 95.161.64.0/20 现由 AS62041 宣告。
-- 不设 AS1273、AS31500 直达行。
-- 想让进程名单生效，先满足根 README「进程规则怎么生效」的前置，并确认 find-process-mode 不在 off 那一档。
-- iOS 上进程层整层静默失效，只引域名与 IP 两层（见根 README「iOS 怎么引」）。
 
 电报房这一本合上，回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main) 继续。
 
-下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：九份文件，797 条，是一家的全账，Instagram、WhatsApp 与 Muse 和 Meta AI 三家还从主本里各提了一份独立集。
+下一本是 [Meta](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main/Meta)：是一家的全账，Instagram、WhatsApp 与 Muse 和 Meta AI 三家还从主本里各提了一份独立集。
