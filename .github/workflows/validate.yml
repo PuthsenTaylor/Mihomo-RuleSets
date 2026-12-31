@@ -4,23 +4,31 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13.18"
       - name: 安装 PyYAML（YAML 结构真解析）
         run: pip install --require-hashes -r scripts/requirements-ci.txt
       - name: 全量校验（头注条数 / 结构 / CIDR / 跨集冲突）
         run: python3 scripts/validate.py
-      - name: 负例自测（坏 YAML / 坏 CIDR / 未登记遮蔽须判 FAIL）
+      - name: 负例自测（九类坏数据须判 FAIL）
         run: python3 tests/selftest.py
       - name: 内核实载（Mihomo v1.19.34，运行时计数对账）
         run: |
-          curl -sL -o /tmp/mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz
+          curl -fsSL --retry 3 --retry-delay 5 -o /tmp/mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz
           echo "223fab877e5795ce780ba39902e5f0b1113c1256ae244a7160f1165e017e9ccc  /tmp/mihomo.gz" | sha256sum -c -
           gunzip -f /tmp/mihomo.gz && chmod +x /tmp/mihomo
           python3 - <<'PYEOF'
