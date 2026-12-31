@@ -212,7 +212,7 @@ ASN 与兜底直达行不在规则集文件内，手动引用时须连同下面�
 
 ### 引用示例
 
-以 Google 一集为例，写法如下：
+以 Google 一集为例，写法如下（只示父集三份，YouTube / Gemini / YTMusic 子集省略；全量 9 份见 Google 集 README）：
 
 <details>
 <summary>展开引用示例</summary>
@@ -223,7 +223,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml"
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml
     path: ./ruleset/Google_Process.yaml
     interval: 86400
     size-limit: 4000
@@ -231,7 +231,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml"
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
     path: ./ruleset/Google_Domain.yaml
     interval: 86400
     size-limit: 56000
@@ -239,7 +239,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml"
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
     path: ./ruleset/Google_IP.yaml
     interval: 86400
     size-limit: 24000
@@ -263,13 +263,581 @@ rules:
 
 各集引用示例同此口径。
 
+### 全量骨架代码
+
+54 份 provider 与全部规则按上文骨架块序拼装如下（落点组名与各集示例一致，组须已在配置中定义）；只引部分集的，按块剪取。
+
+<details>
+<summary>展开全量骨架代码（54 份 provider + 规则顺序）</summary>
+
+```yaml
+rule-providers:
+  # LAN 块
+  LAN_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_Domain.yaml
+    path: ./ruleset/LAN_Domain.yaml
+    interval: 86400
+    size-limit: 12000
+  LAN_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/LAN/LAN_IP.yaml
+    path: ./ruleset/LAN_IP.yaml
+    interval: 86400
+    size-limit: 2000
+  # Spotify 块
+  Spotify_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Process.yaml
+    path: ./ruleset/Spotify_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Spotify_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_Domain.yaml
+    path: ./ruleset/Spotify_Domain.yaml
+    interval: 86400
+    size-limit: 3000
+  Spotify_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Spotify/Spotify_IP.yaml
+    path: ./ruleset/Spotify_IP.yaml
+    interval: 86400
+    size-limit: 1000
+  # Google 块
+  YTMusic_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Process.yaml
+    path: ./ruleset/YTMusic_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  YTMusic_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YTMusic_Domain.yaml
+    path: ./ruleset/YTMusic_Domain.yaml
+    interval: 86400
+    size-limit: 1000
+  YouTube_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YouTube_Process.yaml
+    path: ./ruleset/YouTube_Process.yaml
+    interval: 86400
+    size-limit: 2000
+  YouTube_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/YouTube_Domain.yaml
+    path: ./ruleset/YouTube_Domain.yaml
+    interval: 86400
+    size-limit: 12000
+  Gemini_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Process.yaml
+    path: ./ruleset/Gemini_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Gemini_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Gemini_Domain.yaml
+    path: ./ruleset/Gemini_Domain.yaml
+    interval: 86400
+    size-limit: 5000
+  Google_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Process.yaml
+    path: ./ruleset/Google_Process.yaml
+    interval: 86400
+    size-limit: 4000
+  Google_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_Domain.yaml
+    path: ./ruleset/Google_Domain.yaml
+    interval: 86400
+    size-limit: 56000
+  Google_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Google/Google_IP.yaml
+    path: ./ruleset/Google_IP.yaml
+    interval: 86400
+    size-limit: 24000
+  # Apple 块
+  Apple_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_Process.yaml
+    path: ./ruleset/Apple_Process.yaml
+    interval: 86400
+    size-limit: 2000
+  Apple_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_Domain.yaml
+    path: ./ruleset/Apple_Domain.yaml
+    interval: 86400
+    size-limit: 60000
+  Apple_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Apple/Apple_IP.yaml
+    path: ./ruleset/Apple_IP.yaml
+    interval: 86400
+    size-limit: 1000
+  # Netflix 块
+  Netflix_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Process.yaml
+    path: ./ruleset/Netflix_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Netflix_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_Domain.yaml
+    path: ./ruleset/Netflix_Domain.yaml
+    interval: 86400
+    size-limit: 3000
+  Netflix_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Netflix/Netflix_IP.yaml
+    path: ./ruleset/Netflix_IP.yaml
+    interval: 86400
+    size-limit: 2000
+  # Disney 块
+  Disney_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Disney/Disney_Process.yaml
+    path: ./ruleset/Disney_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Disney_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Disney/Disney_Domain.yaml
+    path: ./ruleset/Disney_Domain.yaml
+    interval: 86400
+    size-limit: 16000
+  Disney_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Disney/Disney_IP.yaml
+    path: ./ruleset/Disney_IP.yaml
+    interval: 86400
+    size-limit: 4000
+  # Emby 块
+  Emby_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Process.yaml
+    path: ./ruleset/Emby_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Emby_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Domain.yaml
+    path: ./ruleset/Emby_Domain.yaml
+    interval: 86400
+    size-limit: 1000
+  # TikTok 块
+  TikTok_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Process.yaml
+    path: ./ruleset/TikTok_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  TikTok_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Domain.yaml
+    path: ./ruleset/TikTok_Domain.yaml
+    interval: 86400
+    size-limit: 19000
+  # Telegram 块
+  Telegram_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Process.yaml
+    path: ./ruleset/Telegram_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Telegram_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_Domain.yaml
+    path: ./ruleset/Telegram_Domain.yaml
+    interval: 86400
+    size-limit: 2000
+  Telegram_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Telegram/Telegram_IP.yaml
+    path: ./ruleset/Telegram_IP.yaml
+    interval: 86400
+    size-limit: 1000
+  # Meta 块
+  Muse_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Muse_Process.yaml
+    path: ./ruleset/Muse_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Muse_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Muse_Domain.yaml
+    path: ./ruleset/Muse_Domain.yaml
+    interval: 86400
+    size-limit: 1000
+  Instagram_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Instagram_Process.yaml
+    path: ./ruleset/Instagram_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Instagram_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Instagram_Domain.yaml
+    path: ./ruleset/Instagram_Domain.yaml
+    interval: 86400
+    size-limit: 6000
+  WhatsApp_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/WhatsApp_Process.yaml
+    path: ./ruleset/WhatsApp_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  WhatsApp_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/WhatsApp_Domain.yaml
+    path: ./ruleset/WhatsApp_Domain.yaml
+    interval: 86400
+    size-limit: 1000
+  Meta_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Process.yaml
+    path: ./ruleset/Meta_Process.yaml
+    interval: 86400
+    size-limit: 2000
+  Meta_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_Domain.yaml
+    path: ./ruleset/Meta_Domain.yaml
+    interval: 86400
+    size-limit: 38000
+  Meta_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Meta/Meta_IP.yaml
+    path: ./ruleset/Meta_IP.yaml
+    interval: 86400
+    size-limit: 8000
+  # Twitter 块
+  Grok_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Grok_Process.yaml
+    path: ./ruleset/Grok_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Grok_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Grok_Domain.yaml
+    path: ./ruleset/Grok_Domain.yaml
+    interval: 86400
+    size-limit: 1000
+  Twitter_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_Process.yaml
+    path: ./ruleset/Twitter_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Twitter_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_Domain.yaml
+    path: ./ruleset/Twitter_Domain.yaml
+    interval: 86400
+    size-limit: 3000
+  Twitter_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Twitter/Twitter_IP.yaml
+    path: ./ruleset/Twitter_IP.yaml
+    interval: 86400
+    size-limit: 2000
+  # AI 块
+  AI_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_Process.yaml
+    path: ./ruleset/AI_Process.yaml
+    interval: 86400
+    size-limit: 2000
+  AI_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_Domain.yaml
+    path: ./ruleset/AI_Domain.yaml
+    interval: 86400
+    size-limit: 14000
+  AI_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/AI/AI_IP.yaml
+    path: ./ruleset/AI_IP.yaml
+    interval: 86400
+    size-limit: 1000
+  # Domestic-Direct 块
+  Domestic-Direct_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Process.yaml
+    path: ./ruleset/Domestic-Direct_Process.yaml
+    interval: 86400
+    size-limit: 12000
+  Domestic-Direct_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_Domain.yaml
+    path: ./ruleset/Domestic-Direct_Domain.yaml
+    interval: 86400
+    size-limit: 191000
+  Domestic-Direct_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Domestic-Direct/Domestic-Direct_IP.yaml
+    path: ./ruleset/Domestic-Direct_IP.yaml
+    interval: 86400
+    size-limit: 1000
+  # Github 块
+  Github_Process:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Github_Process.yaml
+    path: ./ruleset/Github_Process.yaml
+    interval: 86400
+    size-limit: 1000
+  Copilot_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Copilot_Domain.yaml
+    path: ./ruleset/Copilot_Domain.yaml
+    interval: 86400
+    size-limit: 2000
+  Github_Domain:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Github_Domain.yaml
+    path: ./ruleset/Github_Domain.yaml
+    interval: 86400
+    size-limit: 7000
+  Github_IP:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Github/Github_IP.yaml
+    path: ./ruleset/Github_IP.yaml
+    interval: 86400
+    size-limit: 1000
+
+rules:
+  # LAN 块
+  - RULE-SET,LAN_Domain,DIRECT
+  - RULE-SET,LAN_IP,DIRECT
+  # Spotify 块
+  - RULE-SET,Spotify_Process,Spotify
+  - RULE-SET,Spotify_Domain,Spotify
+  - RULE-SET,Spotify_IP,Spotify
+  # Google 块
+  - RULE-SET,YTMusic_Process,Google
+  - RULE-SET,YTMusic_Domain,Google
+  - RULE-SET,YouTube_Process,Google
+  - RULE-SET,YouTube_Domain,Google
+  - RULE-SET,Gemini_Process,Google
+  - RULE-SET,Gemini_Domain,Google
+  - RULE-SET,Google_Process,Google
+  - RULE-SET,Google_Domain,Google
+  - RULE-SET,Google_IP,Google
+  - IP-ASN,15169,Google,no-resolve
+  # Apple 块
+  - RULE-SET,Apple_Process,Apple
+  - RULE-SET,Apple_Domain,Apple
+  - RULE-SET,Apple_IP,Apple
+  - IP-ASN,714,Apple,no-resolve
+  - IP-ASN,6185,Apple,no-resolve
+  # Netflix 块
+  - RULE-SET,Netflix_Process,Netflix
+  - RULE-SET,Netflix_Domain,Netflix
+  - RULE-SET,Netflix_IP,Netflix
+  - IP-ASN,2906,Netflix,no-resolve
+  - IP-ASN,40027,Netflix,no-resolve
+  - IP-ASN,55095,Netflix,no-resolve
+  # Disney 块
+  - RULE-SET,Disney_Process,Disney
+  - RULE-SET,Disney_Domain,Disney
+  - RULE-SET,Disney_IP,Disney
+  - IP-ASN,11251,Disney,no-resolve
+  - IP-ASN,22604,Disney,no-resolve
+  - IP-ASN,23344,Disney,no-resolve
+  - IP-ASN,23286,Disney,no-resolve
+  - IP-ASN,398849,Disney,no-resolve
+  - IP-ASN,400805,Disney,no-resolve
+  # Emby 块
+  - RULE-SET,Emby_Process,Emby
+  - RULE-SET,Emby_Domain,Emby
+  # TikTok 块
+  - RULE-SET,TikTok_Process,TikTok
+  - RULE-SET,TikTok_Domain,TikTok
+  - GEOSITE,tiktok,TikTok
+  - IP-ASN,396986,TikTok,no-resolve
+  - IP-ASN,138699,TikTok,no-resolve
+  - IP-ASN,150436,TikTok,no-resolve
+  - IP-ASN,11983,TikTok,no-resolve
+  # Telegram 块
+  - RULE-SET,Telegram_Process,Telegram
+  - RULE-SET,Telegram_Domain,Telegram
+  - RULE-SET,Telegram_IP,Telegram
+  - IP-ASN,62041,Telegram,no-resolve
+  - IP-ASN,59930,Telegram,no-resolve
+  - IP-ASN,44907,Telegram,no-resolve
+  - IP-ASN,62014,Telegram,no-resolve
+  - IP-ASN,211157,Telegram,no-resolve
+  # Meta 块
+  - RULE-SET,Muse_Process,Meta
+  - RULE-SET,Muse_Domain,Meta
+  - RULE-SET,Instagram_Process,Meta
+  - RULE-SET,Instagram_Domain,Meta
+  - RULE-SET,WhatsApp_Process,Meta
+  - RULE-SET,WhatsApp_Domain,Meta
+  - RULE-SET,Meta_Process,Meta
+  - RULE-SET,Meta_Domain,Meta
+  - RULE-SET,Meta_IP,Meta
+  - IP-ASN,32934,Meta,no-resolve
+  - IP-ASN,63293,Meta,no-resolve
+  - IP-ASN,54115,Meta,no-resolve
+  - IP-ASN,11917,Meta,no-resolve
+  # Twitter 块
+  - RULE-SET,Grok_Process,Twitter
+  - RULE-SET,Grok_Domain,Twitter
+  - RULE-SET,Twitter_Process,Twitter
+  - RULE-SET,Twitter_Domain,Twitter
+  - RULE-SET,Twitter_IP,Twitter
+  - IP-ASN,13414,Twitter,no-resolve
+  - IP-ASN,35995,Twitter,no-resolve
+  - IP-ASN,54888,Twitter,no-resolve
+  - IP-ASN,63179,Twitter,no-resolve
+  # AI 块
+  - RULE-SET,AI_Process,AI
+  - RULE-SET,AI_Domain,AI
+  - RULE-SET,AI_IP,AI
+  - IP-ASN,401518,AI,no-resolve
+  - IP-ASN,399358,AI,no-resolve
+# 注意：GEOSITE,category-ai-!cn,AI 不在本块内生效，须剪切到全部块之后、MATCH 之前（见根 README「手动接入」骨架第 6 条），原地取消注释位置错误
+  # Domestic-Direct 块
+  - RULE-SET,Domestic-Direct_Process,DIRECT
+  - RULE-SET,Domestic-Direct_Domain,DIRECT
+  - RULE-SET,Domestic-Direct_IP,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT,no-resolve
+  # Github 块
+  - RULE-SET,Github_Process,Github
+  - RULE-SET,Copilot_Domain,Github
+  - RULE-SET,Github_Domain,Github
+  - RULE-SET,Github_IP,Github
+  - IP-ASN,36459,Github,no-resolve
+  # AI 尾置（MATCH 之前）
+  - GEOSITE,category-ai-!cn,AI
+  # MATCH 收尾须落代理组，组名按自有配置填写（示例不含策略组与 MATCH 定义）
+```
+
+</details>
+
 ### no-resolve 口径
 
 同一口径，两种引用法，按取舍选：
 
 - 域名集（`_Domain`）与 GEOSITE 的规则行不带 `no-resolve`，靠域名本身比对，不涉及解析。
 - IP 集（`_IP`）的规则行默认同样不带，这是**有意为之**（覆盖优先，即上面的写法）：内核会先把域名解析成 IP 再比对地址段，IP 集才能命中域名流量；代价是多一次解析，解析走向由 nameserver-policy 决定。
-  - 延迟优先：给 _IP 的规则行加 no-resolve，省去为 IP 集触发的解析；代价是 IP 集只接得住目标本来就是 IP 的连接，域名流量纵然解析到集内地址段，也不会被它接住，覆盖明显变窄。此法下 _Domain、GEOSITE、GEOIP、IP-ASN 各行写法不变。
+  - 延迟优先：给 _IP 的规则行加 no-resolve，省去为 IP 集触发的解析；代价是 IP 集只接得住目标本来就是 IP 的连接，域名流量纵然解析到集内地址段，也不会被它接住，覆盖明显变窄。此法下 _Domain、GEOSITE、GEOIP、IP-ASN 各行写法不变。仓库文档与各集示例口径不变（_IP 行不带），加 no-resolve 是使用者自选的取舍。
 - GEOIP 与 IP-ASN 的规则行带 `no-resolve`，复用已解析出的 IP 比对。
 
 目标本来就是 IP 时，IP 集、GEOIP、IP-ASN 行照常命中；域名行不命中。
@@ -297,9 +865,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 - iOS 上进程层整层静默失效：系统不提供发起应用信息，_Process 引了也不命中。iOS 只需引 _Domain 与 _IP 两层（34 份 / 7,439 条，按现行实数）。
 - 本仓库是 Mihomo classical YAML。iOS 上可直引的是支持 Clash rule-provider 的客户端：ClashMi（Mihomo 内核）、Stash（自研 Clash 兼容引擎，非 Mihomo 内核）。
-  - Surge、Loon、Shadowrocket、Quantumult X 不能直引，须先转换格式。
-  - IP 集 IPv6 段写作 IP-CIDR。转换到 Surge、Loon 改名为 IP-CIDR6，Quantumult X 改名为 ip6-cidr（官方示例小写，亦见 IP6-CIDR 写法）。
-  - 不改名的后果各客户端不一（报错、忽略单条或整批丢弃），转换后须实测。
+  - Surge、Loon、Shadowrocket、Quantumult X 不能直引本仓库格式。
 - classical 集顺序逐条匹配，Stash 官方提示增多会增加匹配时间与内存，iOS Network Extension 内存上限 50 MB（iOS 15+）。
   - 全引域名与 IP 两层前先评估设备余量，可只引域名层加直达行。
 - 无 GEOSITE 的客户端没有 GEOSITE 兜底，国内长尾与 AI 尾置补漏不存在；GEOIP 与 IP-ASN 同样依赖客户端数据库。
@@ -442,15 +1008,19 @@ _IP 集一般由厂商 ASN 现行宣告前缀（RIPEstat announced-prefixes，�
 
 收录口径一并登记：
 
+- **代理软件禁收**：代理、VPN、翻墙、内网穿透软件的本体、面板、官网、下载与 API 一律不收；getoutline.org 为 Alphabet/Jigsaw 自家产品，随 Google 集例外保留。字面相似的厂商内部基础设施命名不按代理软件误伤。
+- **IP 检测站不收**：本体为 IP 检测 / 查询的站点不入集，也不为此另设显式规则；无显式规则接住时落 MATCH，配置层兜底另论。
+
 - **多租户托管、函数、数据库、对象存储与博客平台的整段后缀不收**，如 github.io、Blogspot 各国后缀、appspot.com、firebaseapp.com、aliyuncs.com、myqcloud.com。
   - 只收厂商自有服务域名与经证据闭环的精确租户主机。
   - 租户站点流量不因托管平台归属被吸入厂商集。
   - 厂商自有 CDN 与资产命名空间不是租户独立站点，按自有服务收录。
+  - 平台自有服务命名空间整段按生态归属收录并登记在案：国外 AI 平台的 hf.space、v0.app 等在 AI 集，腾讯 EdgeOne 的 edgeone.cool 等在国内直连集，名单见 MAINTENANCE 内容检查第 6 项。
 - **零自建为原则**：规则须有公开作者的出处，拿不准归属的，不入集。
   - 极少数无出处却经实证确认的，是破例，不是通例，按点名登记在案，才保留。
   - 已登记的破例形态：LAN 的 home 等本地后缀、Domestic-Direct 的 gov.cn 整段，均非公开作者清单条目形态，按实证确认保留，登记于 MAINTENANCE 内容检查第 2 项。
 
-基础设施域名按服务实际接入点收录精确主机，如 AI 集的 chatgpt.livekit.cloud 与 chatgpt.turn.livekit.cloud、Github 集的 Azure 与 S3 精确主机名，不整段收共享云后缀。
+基础设施域名按服务实际接入点收录精确主机或精确后缀，如 AI 集的 DOMAIN-SUFFIX,chatgpt.livekit.cloud 与 DOMAIN-SUFFIX,chatgpt.turn.livekit.cloud、Github 集的 Azure 与 S3 精确主机名，不整段收共享云后缀。
 
 GEOSITE 分类若混装第三方清单（如 category-emby 的公共服清单，以 v2fly geosite 数据为准），不作兜底推荐。
 
@@ -474,7 +1044,7 @@ AI 集只收没有总公司集的海外 AI 服务。
 
 ## 数据来源与致谢
 
-本仓库不生产原始规则。现行同步条目整理自以下公开作者项目，交叉比对后合并，在此致谢：
+规则条目绝大多数整理自公开作者项目；极少数点名破例（LAN 的 home 等本地后缀、Domestic-Direct 的 gov.cn 整段）与按厂商官方清单、ASN 宣告生成的 IP 段为例外，登记在案。现行同步条目整理自以下公开作者项目，交叉比对后合并，在此致谢：
 
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
 - [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
@@ -483,14 +1053,14 @@ AI 集只收没有总公司集的海外 AI 服务。
 - [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata)
 - [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)
 - [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
-- [MagicRule](https://magicrule.pages.dev/)（原 GitHub 仓已迁至新站；规则索引与代理加速站：自动抓取收录第三方清单，不托管原始内容；经其转手的条目，原始出处为被索引的第三方项目）
+- [MagicRule](https://magicrule.pages.dev/)（原 GitHub 仓已迁至新站；规则索引与代理加速站：自动抓取收录第三方清单，不托管原始内容；经其转手的条目，原始出处为被索引的第三方项目；巡检看其索引更新发现第三方清单变化，条目出处与许可仍归被索引的第三方）
 
 另有少量 blackmatrix7/ios_rule_script 存量条目：该项目已停更，条目保留在册、不再作为同步来源。
 
 ## 更新与维护机制
 
 - **同步节奏**：每天 08:00（中国标准时间，UTC+8）巡检「数据来源与致谢」所列八家现行同步来源的公开更新（blackmatrix7 存量不再同步），逐份比对；无更新的来源不重复处理。
-- **并入方式**：新增条目过归属核对与误杀、无用双闸且在既定原则覆盖内的，自动并入并升补丁版；其余只登记、不并入。
+- **并入方式**：新增条目过归属核对与双闸过滤且在既定原则覆盖内的，自动并入并升补丁版；其余只登记、不并入。
 - **人工裁定**：作者删除的、归属存疑的、与既定裁定冲突的，不自动处理，由维护者逐项裁定；已剔除的登记在案，不被自动带回。
 - **伞形制范围**：国内直连集按国内厂商伞形同步（见「架构与口径」），伞形范围外的新增一律只登记待裁。
 - **点名破例与观察名单**：破例条目与待观察条目由人工维护，同步时不自动增删。

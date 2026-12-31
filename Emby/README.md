@@ -47,7 +47,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/Emby/Emby_Domain.yaml
     path: ./ruleset/Emby_Domain.yaml
     interval: 86400
-    size-limit: 2000
+    size-limit: 1000
 
 rules:
   - RULE-SET,Emby_Process,Emby

@@ -37,7 +37,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/PuthsenTaylor/Mihomo-RuleSets/main/TikTok/TikTok_Process.yaml
     path: ./ruleset/TikTok_Process.yaml
     interval: 86400
-    size-limit: 2000
+    size-limit: 1000
   TikTok_Domain:
     type: http
     behavior: classical
@@ -59,7 +59,7 @@ rules:
 
 </details>
 
-进程生效见根 README「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
+no-resolve 口径见根 README「手动接入」（示例含带 no-resolve 的 ASN 直达行），进程生效见「进程规则怎么生效」，iOS 引法见「iOS 怎么引」，如律例在册，照那段办。
 
 ## 注意
 

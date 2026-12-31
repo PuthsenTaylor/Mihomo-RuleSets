@@ -1,4 +1,4 @@
-> **历史快照（2026-12-06）**：本报告与同目录三份 CSV（classification-domain.csv、classification-process.csv、classification-ip.csv）同为 2026-12-06 DD 瘦身当日的审计档案，记的是当时账目：DD_Domain 3,022 条、DD 分类 3,246 条、全仓 15,174 条。现行条数已变，现行数以各文件头注与根 README 文件清单为准，本报告的数字不得当作现行数读。
+> **历史快照（2026-12-06）**：本报告与同目录三份 CSV（classification-domain.csv、classification-process.csv、classification-ip.csv）同为 2026-12-06 DD 瘦身当日的审计档案，记的是当时账目：DD_Domain 3,022 条、DD 分类 3,246 条、全仓 15,174 条。现行条数已变，现行数以各文件头注与根 README 文件清单为准，本报告的数字不得当作现行数读。口径亦为当日快照，已被后续裁定取代者以现行 README/MAINTENANCE 为准。
 
 # DD 瘦身执行报告（2026-12-06）
 
@@ -33,7 +33,7 @@
 - **交易所**：点名三家 Binance / OKX / Gate 全留（含 DOMAIN-KEYWORD,binance）；Bybit 曾由巡检并入、按「已裁定存量」留。**Huobi/HTX、Bitget 从未点名、非主流，已删。**
 - **点名-已裁定存量（10 根）全留**：平安 4008000000.com、小红书点点（askdiandian.com、diandianlife.top）、统信畅写（changxie.com 系 3 根）、bjpaa.org、统信 UOS（chinauos.com、uniontech.cn/.com）。
 - **Manus 相关**：butterfly* 属 AI 集 Manus，已从 DD 清出（DD 不留 Manus，与「Manus 除外」裁定一致）；mchost.guru（TikTok 圈）删。
-- **红线维持**：poizon*（Poizon 海外）全删、byteplus* 与 lark*（字节海外品牌）全删；得物本体 dewu.com / duapp.com / shizhuang.com 留。
+- **红线维持**：poizon*（Poizon 海外）全删、byteplus* 与 lark*（字节海外品牌）全删；得物本体 dewu.com / duapp.com / shizhuang-inc.com / shizhuang-inc.net 留（当日归类表与现行 DD 集均为 shizhuang-inc 系，无 shizhuang.com 条目）。
 - **与既往裁定的关系（按新标准执行、单独报备）**：2026-12-03 家族并入裁定中的乐鑫 Espressif、IPIP、deepin 在新标准下非主流，已随长尾清出；各地地铁/交通卡域名全清出；游戏加速器仅网易 UU 随网易伞留存（薄荷、玲珑等删）；远程控制类（向日葵、ToDesk）删；萌娘百科 moegirl、瑞幸咖啡属长尾，删。
 - **DD_Process / DD_IP 零删除**：进程 125 条逐条核，均为分类头部或点名进程（含抖音 aweme/lite 改裁登记项）；IP 99 条均为文件头注名单内厂商（腾讯、阿里、联通、网易等）自有段。两份仅同步升版头注（版本/日期/时间），条目内容未动。
 
@@ -52,5 +52,5 @@
 ## 档案
 
 - 删前全量备份（三份 DD 原文件）：`~/workspace/dd-prune-2026-12-06/backup/`
-- 逐条归类表（保留/删除 + 判定类别）：`~/workspace/dd-prune-2026-12-06/classification-domain.csv`（7,174 行）、`classification-process.csv`（125 行）、`classification-ip.csv`（99 行）；副本存 `~/workspace/rulesets-audit/dd-prune-2026-12-06/`，MAINTENANCE 清出登记已指向该档案。
+- 逐条归类表（保留/删除 + 判定类别）：`~/workspace/dd-prune-2026-12-06/classification-domain.csv`（7,174 行）、`classification-process.csv`（125 行）、`classification-ip.csv`（99 行；三份行数均不含表头）；副本存 `~/workspace/rulesets-audit/dd-prune-2026-12-06/`，MAINTENANCE 清出登记已指向该档案。
 - DD README 与根 README 已对账（DD 分类 3,246、全仓 15,174；DD README 主要覆盖清单同步去除地铁交通卡、游戏加速器等已清出表述）。

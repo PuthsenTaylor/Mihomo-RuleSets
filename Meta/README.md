@@ -6,9 +6,9 @@ Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI、M
 
 含官方防御注册域名，防御注册不等于现行服务入口；含 Meta Business Suite（原 Facebook Pages）；workplace.com 为官方持有域名保留，不代表 Workplace 现行服务入口。
 
-后来有三家从主本里分了出去，各自立集：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 5 条；Muse 与 Meta AI，域名 8 条、进程 2 条（IP 层仍在主本，纯 IP 流量仍落主本组）。
+后来有三家从主本里另提一份、各自立集，主本条目一条不减：Instagram，域名 72 条、进程 4 条；WhatsApp，域名 9 条、进程 5 条；Muse 与 Meta AI，域名 8 条、进程 2 条（IP 层仍在主本，纯 IP 流量仍落主本组）。
 
-分了家，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，797 条，都落到 Meta 组。
+另立了集，却没有分灶：IP 不另立，132 条全家共用一份，如共用的一口井，谁家用水，都到井边来打。九份文件，797 条，都落到 Meta 组。
 
 ## 文件
 

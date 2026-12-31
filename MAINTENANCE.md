@@ -1,6 +1,6 @@
 # 维护方法与检查清单
 
-没有一条规则是被整包搬进来的。每一条进来之前，都要先与多方来源比对，再逐项过一遍检查，两关都过了，才许并入。这份清单就是那两道关的章程，现行共 94 项：总原则与声称 3 项、比对来源 21 个单位（上游作者 8 家现行同步、权威资料 11 类、本仓库规矩 2 条；另 blackmatrix7 存量 1 家不计数）、内容检查 25 项、形式检查 22 项、流程检查 9 项、专项与审计方法 14 项。计数规则：94 = 总原则 3 + 比对来源 21 个单位 + 内容 25 + 形式 22 + 流程 9 + 专项审计 14。比对单位按来源面计数（8 家现行同步上游 + 11 类权威资料 + 2 条本仓库规矩），blackmatrix7 存量不参与比对、不计数。子条款（海外字节、只收官方、iOS 独立成立、脚本回归细则等）不单独计数。同一判据在不同对象上分别执行者分别计数（内容 12 管条目回潮、形式 13 管致谢去留、流程 6 管来源监控），文中已互注。geosite 两类分工：交叉对照看上游分类收录，运行时准据看客户端内置数据源，不互相替代。2026-12-16 清单自 77 项扩为 94 项：原 77 项全保留，新增总原则 3 项与专项审计 14 项（盲审两轮与终极版经验入法，用户 2026-12-16 裁定）。
+没有一条规则是被整包搬进来的。每一条进来之前，都要先与多方来源比对，再逐项过一遍检查，两步都过了，才许并入。这份清单就是这两步的章程，现行共 94 项：总原则与声称 3 项、比对来源 21 个单位（上游作者 8 家现行同步、权威资料 11 类、本仓库规矩 2 条；另 blackmatrix7 存量 1 家不计数）、内容检查 25 项、形式检查 22 项、流程检查 9 项、专项与审计方法 14 项。计数规则：94 = 总原则 3 + 比对来源 21 个单位 + 内容 25 + 形式 22 + 流程 9 + 专项审计 14。比对单位按来源面计数（8 家现行同步上游 + 11 类权威资料 + 2 条本仓库规矩），blackmatrix7 存量不参与比对、不计数。子条款（海外字节、只收官方、iOS 独立成立、脚本回归细则等）不单独计数。同一判据在不同对象上分别执行者分别计数（内容 12 管条目回潮、形式 13 管致谢去留、流程 6 管来源监控），文中已互注。geosite 两类分工：交叉对照看上游分类收录，运行时准据看客户端内置数据源，不互相替代。2026-12-16 清单自 77 项扩为 94 项：原 77 项全保留，新增总原则 3 项与专项审计 14 项（盲审两轮与终极版经验入法，用户 2026-12-16 裁定）。
 
 登记附录与历史登记中的条数、版本号为登记时点快照，不作现行数读；现行数以各文件头注与根 README 总表为准。
 
@@ -66,10 +66,11 @@
   - github.io、Blogspot 各国后缀、appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com、aliyuncs.com、myqcloud.com、myqcloud.net、web.app、run.app 整段不收，上游带回不得自动并入。
   - gateway.ai.cloudflare.com、host.livekit.cloud、turn.livekit.cloud、ai.azure.com、bam.nr-data.net 等共享接入整段不收；精确租户主机经证据闭环可收。
   - ts.net、plex.direct、ui.direct 等全体用户共享命名空间不收；自有精确主机由使用者本地添加。
+  - **平台服务命名空间整段保留登记（2027-01-01 用户授权按生态归属裁定）**：hf.space、lovableproject.com、claudepages.dev、chatgpt.site、v0.app、v0.dev 为国外 AI 平台自有服务命名空间，整段在 AI 集走代理；edgeone.cool、edgeone.site、edgeone.app、edgeone.run、edgeone.ai 为腾讯 EdgeOne 自有服务命名空间，整段在 Domestic-Direct 直连。依据为国内全直连、国外全代理的生态归属原则，与 githubusercontent.com、oaiusercontent.com 等厂商资产命名空间整段先例一致；doubao.link 为分享短链、内容不可知且涉字节双侧，维持排除，不援引本登记。
 7. **关键词捕获面**：DOMAIN-KEYWORD 条目不会抢先捕获不相干的站点，尤其是国内站。普通品牌 DOMAIN-KEYWORD 不得回潮；Netflix 五条基础设施窄串与 TikTok 的 tiktok、capcut 为明示例外，不得扩展为品牌关键词。单标签后缀匹配对应品牌 TLD 下全部域名；gov.cn 匹配全部中国政府域名并直连。
 8. **冗余**：不重复收录，不被更宽的条目盖住；遮蔽按实际命中顺序算。同文件遮蔽删除以不改变命中语义为准：被删关键词遮蔽的显式条目转为必要条目、保留；只有被保留覆盖者继续遮蔽的条目可删。**双侧全包含例外（用户 2026-12-30 裁定，只限字节一家）**：字节共用根域在 TikTok 集与 Domestic-Direct 双侧在册，国内侧被排在前面的 TikTok 集遮蔽不算冗余删除对象；其他国内厂商不适用，海外面随伞直连、不另建海外集双侧在册；validate 遮蔽登记须放行已登记的双侧重合，未登记者仍判失败。
 9. **跨集**：与其他集不重复、不互相遮蔽、分流方向不冲突。**双侧全包含例外（用户 2026-12-30 裁定，只限字节一家）**：字节共用根域在 TikTok 与 Domestic-Direct 双侧重合属设计内，方向由顺序定（TikTok 块在前先匹配）；其余集仍不重复不遮蔽。其他国内厂商不适用此例外：国内面与海外面同一生态、全部随伞直连，不另建海外品牌代理集（2026-12-30 曾误建 Overseas-Brands 集、同日按生态直连哲学删除，巡检不得重建、不得把国内厂商海外面拆去代理侧）。
-10. **方向**：国内厂商全直连、国外厂商全代理，两个生态不串道；TikTok 及字节海外服务绝不漏到直连。**字节双侧全包含子条款（用户 2026-12-30 裁定，取代 2026-12-15 共用根域不得回迁 Domestic-Direct 的旧口径，不单独计数）**：国内字节与海外字节必须全部包含，只不过先走海外、后走国内。TikTok 集收海外专属加全球共用，Domestic-Direct 收国内专属加同一批全球共用，共用根域双侧在册、重合属设计内；配置 Rules 中 TikTok 块必须写在国内直连块之前先匹配，共用流量先命中海外走代理、不落直连，国内专属没被海外接住的才直连。顺序是命门：国内直连块排到 TikTok 块前面即防漏失效，巡检每轮须守。保证范围止于已登记根域、GEOSITE,tiktok 与 4 条 ASN 直达行，未登记域名、纯 IP 与配置层 GEOSITE,cn、GEOIP,CN 兜底不在保证内，不得宣称一切海外字节流量绝对不直连；存疑代理。musemuse.cn 归属未闭环（证据偏海外、疑 Musical.ly 旗下域）、DNS 异常，因海外字节防漏优先暂留 TikTok 集；取得国内归属或注销证据后迁出或双侧在册。字节共用基础设施根域共 31 个（pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi.com、volcengine-api.com、volcengineapi-test.com、volcengine-api-test.com、volcfcdnbyte.com、volclivebyte.com、amemv.com、amemv.net、zijieapi/cdn/img/url/wap 的 .com/.net 共 10 个、activitybyte.com、byteactivity.com、byteactivity11–16.com 共 6 个、bdactivity.com；合计 1+1+1+1+4+1+1+2+10+1+7+1=31）为双侧在册清单的一部分，共用条目合计 189 条双侧在册（31 个登记根域含在其中）（登记于 scripts/validate.py 设计内重合登记 D），其中存疑 9 条（bytedanceoss.net、bytedancevod.com、bytesmanager.com、byte-ticket.com、bytesfield.com、bytesyscdn.com、tobsnssdk.com、byteperf.com、byteapk.com）倾向共用、巡检复核；Lark/Coze 共用子集（lark-passport-qa-sg.net、larksuitecdn.com、larksuiteimg.com、larksuiteimg-boe.com、larksuiteimg-pre.com、larksuite.com.ttdns1.com、larksuite.com.ttdns2.com、larkmeetings.com、larkrooms.com、coze.site）证据弱于其余强证据条目，巡检逐条证伪，证实海外专属者只删 Domestic-Direct 副本、TikTok 集保留。trae.guru 与 mchost.guru、byteintl.net 的定性与上游标记不一致，方向偏安全维持代理，巡检合并复核。双侧核：海外集不得含纯国内面，Domestic-Direct 不得含 TikTok 集接不住的海外专属面；纯国内产品面（抖音/头条/飞书/火山/西瓜及 .cn 根域）留 Domestic-Direct，海外专属 62 条加存疑暂留的 musemuse.cn 1 条、共 63 条不入 Domestic-Direct（TikTok_Domain 252 = 双侧共用 189 + 海外专属 62 + 存疑 1，账面闭合）。上游带回共用根域至任一侧，按双侧在册口径核对补齐另一侧，不再闸掉。**国内厂商海外面随伞直连子条款（用户 2026-12-30 重申，不单独计数）**：国内厂商国内面与海外面同一生态、同一账号画像，全部直连——厂商看到的始终是同一国内直连 IP，才是正常用户；海外面改走海外代理 IP，同一生态内 IP 一会儿国内一会儿国外，反而不正常。腾讯 WeTV、快手 Kwai 已在册域（kwai.net 等）、携程 Trip.com、Bilibili 海外、爱奇艺国际版等海外面随伞在 Domestic-Direct 直连，巡检不得拆去代理侧、不得重建海外品牌代理集（Overseas-Brands 集 2026-12-30 建后同日删除，防回潮）。字节为唯一例外（TikTok 与抖音生态分开，见上字节子条款）。Temu、AliExpress、Lazada、Poizon 海外版、Shein、Keeta、Joybuy 及 Kwai 主域 kwai.com、snackvideo.com 本仓无条目、落 MATCH，上游带回其域名不得自动并入任一集，等用户裁定。共用 CDN 根域（alicdn.com、kwaicdn.com、yximgs.com、dewucdn.com、xhscdn.com、tripcdn.com、pddcdn.com、hdslb.com、bilivideo 系）存量已整段在 Domestic-Direct 在册随伞直连、保留不删；巡检不得再整包扩收新的共用 CDN 根域，随伞直连的品牌域与具名主机经证据闭环可入 Domestic-Direct，无条目品牌（Temu 等）不因此自动并入。具名挂起（口径或证据未闭环，巡检不得自动扩收、等用户裁定或证据闭环；下列品牌存量条目已在 Domestic-Direct 在册随伞直连、保留不删，挂起只管新增扩收与定性）：RedNote（rednote.com 等，同应用同内容池与海外独立运营之争）、滴滴海外（didiglobal.com 等，同品牌海外运营定性）、携程国家站（ctrip.co.id 等，海外面随伞直连口径下归属待核；ctrip.co.th 在防回潮删除名单不得自动恢复）、安克系（anker.com、eufy.com、soundcore.com 等，硬件伞与独立子品牌统一口径）、各品牌基础设施与国家域缺口（Lazada 国家域、Keeta/Joybuy/Shein/Temu/SnackVideo 基础设施域，无条目品牌上游带回不得自动并入）、全球根域现行直连设计（alibaba.com、wechat.com 等，改动牵动数百条、另行立项）。
+10. **方向**：国内厂商全直连、国外厂商全代理，两个生态不串道；TikTok 及字节海外服务绝不漏到直连。**字节双侧全包含子条款（用户 2026-12-30 裁定，取代 2026-12-15 共用根域不得回迁 Domestic-Direct 的旧口径，不单独计数）**：国内字节与海外字节必须全部包含，只不过先走海外、后走国内。TikTok 集收海外专属加全球共用，Domestic-Direct 收国内专属加同一批全球共用，共用根域双侧在册、重合属设计内；配置 Rules 中 TikTok 块必须写在国内直连块之前先匹配，共用流量先命中海外走代理、不落直连，国内专属没被海外接住的才直连。顺序是命门：国内直连块排到 TikTok 块前面即防漏失效，巡检每轮须守。保证范围止于已登记根域、GEOSITE,tiktok 与 4 条 ASN 直达行，未登记域名、纯 IP 与配置层 GEOSITE,cn、GEOIP,CN 兜底不在保证内，不得宣称一切海外字节流量绝对不直连；存疑代理。musemuse.cn 归属未闭环（证据偏海外、疑 Musical.ly 旗下域）、DNS 异常，因海外字节防漏优先暂留 TikTok 集；取得国内归属或注销证据后迁出或双侧在册。字节共用基础设施根域共 31 个（pstatp.com、volces.com、volces-test.com、emr-volces.com、volcengineapi.com、volcengine-api.com、volcengineapi-test.com、volcengine-api-test.com、volcfcdnbyte.com、volclivebyte.com、amemv.com、amemv.net、zijieapi/cdn/img/url/wap 的 .com/.net 共 10 个、activitybyte.com、byteactivity.com、byteactivity11–16.com 共 6 个、bdactivity.com；合计 1+1+1+1+4+1+1+2+10+1+7+1=31）为双侧在册清单的一部分，共用条目合计 189 条双侧在册（31 个登记根域含在其中）（登记于 scripts/validate.py 设计内重合登记 D），其中存疑 9 条（bytedanceoss.net、bytedancevod.com、bytesmanager.com、byte-ticket.com、bytesfield.com、bytesyscdn.com、tobsnssdk.com、byteperf.com、byteapk.com）倾向共用、巡检复核；Lark/Coze 共用子集（lark-passport-qa-sg.net、larksuitecdn.com、larksuiteimg.com、larksuiteimg-boe.com、larksuiteimg-pre.com、larksuite.com.ttdns1.com、larksuite.com.ttdns2.com、larkmeetings.com、larkrooms.com、coze.site）证据弱于其余强证据条目，巡检逐条证伪，证实海外专属者只删 Domestic-Direct 副本、TikTok 集保留。trae.guru 与 mchost.guru、byteintl.net 的定性与上游标记不一致，方向偏安全维持代理，巡检合并复核。双侧核：海外集不得含纯国内面，Domestic-Direct 不得含 TikTok 集接不住的海外专属面；纯国内产品面（抖音/头条/飞书/火山/西瓜及 .cn 根域）留 Domestic-Direct，海外专属 62 条加存疑暂留的 musemuse.cn 1 条、共 63 条不入 Domestic-Direct（TikTok_Domain 252 = 双侧共用 189 + 海外专属 62 + 存疑 1，账面闭合）。上游带回共用根域至任一侧，按双侧在册口径核对补齐另一侧，不再拦下。**国内厂商海外面随伞直连子条款（用户 2026-12-30 重申，不单独计数）**：国内厂商国内面与海外面同一生态、同一账号画像，全部直连——厂商看到的始终是同一国内直连 IP，才是正常用户；海外面改走海外代理 IP，同一生态内 IP 一会儿国内一会儿国外，反而不正常。腾讯 WeTV、快手 Kwai 已在册域（kwai.net 等）、携程 Trip.com、Bilibili 海外、爱奇艺国际版等海外面随伞在 Domestic-Direct 直连，巡检不得拆去代理侧、不得重建海外品牌代理集（Overseas-Brands 集 2026-12-30 建后同日删除，防回潮）。字节为唯一例外（TikTok 与抖音生态分开，见上字节子条款）。Temu、AliExpress、Lazada、Poizon 海外版、Shein、Keeta、Joybuy 及 Kwai 主域 kwai.com、snackvideo.com 本仓无条目、落 MATCH，上游带回其域名不得自动并入任一集，等用户裁定。共用 CDN 根域（alicdn.com、kwaicdn.com、yximgs.com、dewucdn.com、xhscdn.com、tripcdn.com、pddcdn.com、hdslb.com、bilivideo 系）存量已整段在 Domestic-Direct 在册随伞直连、保留不删；巡检不得再整包扩收新的共用 CDN 根域，随伞直连的品牌域与具名主机经证据闭环可入 Domestic-Direct，无条目品牌（Temu 等）不因此自动并入。具名挂起（口径或证据未闭环，巡检不得自动扩收、等用户裁定或证据闭环；下列品牌存量条目已在 Domestic-Direct 在册随伞直连、保留不删，挂起只管新增扩收与定性）：RedNote（rednote.com 等，同应用同内容池与海外独立运营之争）、滴滴海外（didiglobal.com 等，同品牌海外运营定性）、携程国家站（ctrip.co.id 等，海外面随伞直连口径下归属待核；ctrip.co.th 在防回潮删除名单不得自动恢复）、安克系（anker.com、eufy.com、soundcore.com 等，硬件伞与独立子品牌统一口径）、各品牌基础设施与国家域缺口（Lazada 国家域、Keeta/Joybuy/Shein/Temu/SnackVideo 基础设施域，无条目品牌上游带回不得自动并入）、全球根域现行直连设计（alibaba.com、wechat.com 等，改动牵动数百条、另行立项）。
 11. **纯度**：每个集只收本分服务，不以厂商从属为由寄放不相干的服务。**只收官方子条款（2026-12-15 用户裁定，不单独计数）**：所有服务只收官方域名、IP 与应用，第三方服务与第三方服务器不收，Flow UHD 为点名唯一服务器例外；客户端工具的官方域名保留，通用第三方播放器进程不收、专用客户端进程明示保留；收购资产与防御注册按官方持有保留，防御注册不等于现行服务入口。AI 地域归类以现行控制方、主要运营地与服务可达市场为准，不以创始团队来源为准；Manus 按海外 AI，Kimi、Qwen、MiniMax、Dify 等中国运营服务按国内口径。GEOSITE 分类混装第三方清单的（如 category-emby 公共服清单）不作兜底推荐。已删登记防回潮：Emby uhdnow.online、uhdgo.com（无证据属 Flow UHD 例外）；Telegram telega.one、mbrx.app、usercontent.dev；AI oystermercury.top；DD binancezh 系 13 域与 DOMAIN-KEYWORD,binance 宽关键词；Disney marvelsuperwar.com、disneyplus.bn5x.net。上游带回不得自动并入。
 12. **回潮**：已删除的条目不被上游重新带回，已裁定的条目不被反向操作。**抖音进程改裁登记（2026-12-06）**：
   - 抖音本体与极速版进程（com.ss.android.ugc.aweme、com.ss.android.ugc.aweme.lite）原裁定不收录，用户 2026-12-06 改裁收录于 Domestic-Direct_Process。
@@ -88,7 +89,7 @@
   - 百度：极速版、百度翻译。
   - 其余：豆瓣、掌阅、BOSS 直聘、网易严选、有道词典、芒果 TV、央视频、咪咕视频、喜马拉雅、起点读书、陌陌、Soul、墨迹天气、学习强国、交管 12123、个人所得税、铁路 12306、贝壳找房、汽车之家、58 同城、同程旅行、去哪儿、当当、唯品会、什么值得买、薄荷健康、Keep、下厨房、安居客、斗鱼。
 - Domestic-Direct_Domain 新增 2 条：12306.cn（中国铁路官方售票站）、zhangyue.com（掌阅科技官网）。
-- IP 层本轮无新增：无新段同时过厂商自有宣告实证与同代理集零冲突两闸，字节系段照旧不碰。
+- IP 层本轮无新增：无新段同时过厂商自有宣告实证与同代理集零冲突两项条件，字节系段照旧不碰。
 - 挂起登记已于 2026-12-06 逐项核实销项，见下条登记。
 
 **挂起池核实销项登记（2026-12-06）**：
@@ -152,7 +153,7 @@
 - 删除并登记防回潮（上游带回不得自动并入）：aplleipods.com、app0le.com、apple-appstore.cn、apple-ibooks.cn、apple-maps.cn、apple.com.mwcloudcdn.com、appleafrica.com、appleantilles.com、appleappstore.cn、appleclassicipod.com、applecom.com、appledns.com.cn、applepaycash.cn、applepaycash.com.cn、applepaysupplies.cn、applesiri.cn、appletv4.cn、appstoreapple.cn、atom.io、binance.cc、bytevcloudvod.com、copilot-stg.com、crowdtangle.com、ctrip.co.th、facebook.br、faceshift.cn、fbcdn-a.akamaihd.net、gcloudcstest.com、git.io、homepod.cn、icloud.net.cn、icloudapple.cn、igtv.com、itunesapple.cn、jcloudimg.net、lenovocust.cn、onefifteen.net、oppo.mobi、p.to、periscope.tv、pscp.tv、qcloud-edumall.com、qcloudcdntest.cn、qcloudmarket.com、qdwebim.com、qqgameapp.com、qqgamedesign.com、spotify-com.akamaized.net、tdnsdl2.cn、tdnsdl3.cn、tdnsdl5.cn、tellapart.com、tencent-gcloud.com、tencentbyod.com、tencentcloud-aiot.com、tencentcloudmarket.com、tencentdms.com、twitpic.com、vine.co、weibocdn.cn、xn--gtvz22d.wang、zhihu.dev、hulu.jp。Gate 交易所域名为用户点名保留，不在此列；火币与 HTX 已按 2026-12-06 口径清出，不得自动带回。
 - 形态红线：github.io、Blogspot 各国后缀、appspot.com、cloudfunctions.net、firebaseapp.com、firebaseio.com、aliyuncs.com、myqcloud.com、myqcloud.net、gateway.ai.cloudflare.com、host.livekit.cloud、turn.livekit.cloud、ai.azure.com、bam.nr-data.net、plex.direct、ui.direct、ts.net 整段不得回潮；普通品牌 DOMAIN-KEYWORD 不得回潮，Netflix 窄串与 TikTok capcut、tiktok 为明示例外。云租户 IP 整段与云 ASN 直达行不得回潮。
 - 进程删除登记：Music、TV、WeatherWidget、com.apple.Maps、com.attempt.afusekt、com.oumi.utility.media.hub、com.riri.finflow、nekox.messenger、com.sankuai.youxuan 不得自动带回。Apple Sony TV 包名、DD 存量六包名、TikTok 变体包名保守保留，登记巡检复核（2027-03-09 整批复核到期时未证实者再议）。
-- 2026-12-26 终极版清理登记：删死进程 com.microsoft.copilot、com.x.android.lite、ApplePhotoStreams.exe；sanyjp.com、meiawards.com 裁定不收落 GEOSITE,cn；删死域名 phind.com、boce.com（IP 检测同类）、hupun.com、hupun.com.cn、local-ip.online、douyinvod.click（仿冒）、ximalaya.men 及 DD 已关停品牌 52 条（悟空问答/考拉/虾米/拍拍/糯米/搜搜/一号店/ZUK/土豆/蘑菇街等，清单见 CHANGELOG）；LAN 删 hiwifi.com、phicomm.me。以上不得自动带回。字节共用 CDN/GSLB 9 条（bfcdnbf/bfcdnrd/bfcdnsc/bvfcdn/bvfcdn2/bvfcdn3/bhgslb/bplslb/bvgslb 的 .com）自 DD 移入 TikTok 集，amemv.cn 为国内抖音域留 DD。
+- 2026-12-26 终极版清理登记：删死进程 com.microsoft.copilot、com.x.android.lite、ApplePhotoStreams.exe；sanyjp.com、meiawards.com 裁定不收落 GEOSITE,cn；删死域名 phind.com、boce.com（IP 检测同类）、hupun.com、hupun.com.cn、local-ip.online、douyinvod.click（仿冒）、ximalaya.men 及 DD 已关停品牌 52 条（悟空问答/考拉/虾米/拍拍/糯米/搜搜/一号店/ZUK/土豆/蘑菇街等，清单见 CHANGELOG）；LAN 删 hiwifi.com、phicomm.me。以上不得自动带回。字节共用 CDN/GSLB 9 条（bfcdnbf/bfcdnrd/bfcdnsc/bvfcdn/bvfcdn2/bvfcdn3/bhgslb/bplslb/bvgslb 的 .com）自 DD 移入 TikTok 集，amemv.cn 为国内抖音域留 DD。（现状补注：2026-12-30 双侧全包含口径后，此 9 条在 TikTok 与 Domestic-Direct 双侧在册；上句记当日移入动作。）
 - 2026-12-30 巡检共享租户登记：doubao.link（字节豆包用户生成应用通配托管后缀）、bcehost.com（百度云虚拟主机租户临时地址后缀）、cn-beijing.maas.aliyuncs.com（阿里云百炼工作空间租户父域）整段不收，上游带回不得自动并入；厂商自有精确主机经证据闭环可收（如 dashscope.aliyuncs.com 已按 DOMAIN 精确收录）。
 - 2026-12-27 挂起清零登记：duoduoke.net、zjxingyun.xin、yihetang.com、meta-huanxuan.com、eprintsw.com 经用户裁定全部不收（理由见 CHANGELOG 同日条目），不写显式规则。以上不得自动带回；yihetang.com 不得援引头部连锁为由自动并入 DD，meta-huanxuan.com 无官方关联证据不得并入。
 - IP 生成登记（2026-12-16）：Google_IP 为 goog.json 减 cloud.json 净段再剔 Google Fiber；Netflix_IP、Disney_IP、Meta_IP 为 RIPEstat 现行宣告 collapse；Domestic-Direct_IP 中段逐段审计后仅爱奇艺 AS133865 三段保留，其余为阿里云、腾讯云 ASN、无宣告或运营商采样段，已删。Spotify_IP 现行 1 条登记单点 35.186.224.39/32（dealer.spotify.com 现行解析得证）；35.186.224.47/32、104.154.127.126/32、104.154.127.247/32 于 2026-12-16 多源复核未得证（无现行 Spotify 域名解析指向、反向解析 bc.googleusercontent.com、443 无 Spotify 证书、AS396982 GCP 租户空间），已删除并登记防回潮，上游带回不得自动并入。
@@ -174,7 +175,7 @@
 11. **独立集合格**：独立集须与双源类别全量对齐；共用基础设施不进独立集；靠宽条目覆盖的子域名具名补入须有证据；与主本的条目重合属设计内，不计跨集重复。
 12. **对外口径一致**：仓库 About、频道文案的口径与仓库现状一致；文案定版不写分类数、条数等易变数字。
 13. **致谢去留核实**：移出致谢名单前，须经官网、发布节奏、公告等多渠道实时核实确已停更；仅凭仓库久未提交不得判定不活跃，判定不活跃也不影响其条目保留。（标注：本项「取不到不等于不活跃」与流程检查第 6 项共用同一判据，两项对象不同——本项管致谢名单去留、第 6 项管来源监控，不重复立规。）
-14. **同模检查**：公共说明指向同一出处；指向句须含相同要素（出处章节与概念名），各集独有句式保留，不要求逐字相同。
+14. **同模检查**：公共说明指向同一出处；指向句须含相同要素（出处章节与概念名），各集独有句式保留，不要求逐字相同。无对应层的文件省略该要素（如 Emby 无 IP 层不写 no-resolve、LAN 无进程层不写进程生效），与现行 14 份分类 README 实际一致。
 15. **文案只留结论**：分类 README 与根 README 只写结论与使用必需信息；MAINTENANCE 的登记论证与根 README 的机理说明属维护档案，不在此限。
 16. **技术表述核实**：文档中对内核与客户端行为的表述（如 find-process-mode 的三档语义），须以官方文档或源码为准，不得凭界面印象写。
 17. **落点不写死**：文档与清单只写规则层面的事实，不把某个具体配置中的最终落点写死（如某站删除后在该配置里实际落哪一组）。
@@ -189,7 +190,7 @@
 每次同步，都要按这套固定的流程走完，走完才算完成，少一步都不算：
 
 1. **水位比对**：逐家核对上游自上次检查以来的新数据，无更新的来源不重复处理。
-2. **过闸才推送**：候选条目过完内容与形式两轮检查、且落在既定原则覆盖范围内的，自动并入推送；原则覆盖不了的只登记、等人工裁定。
+2. **两轮检查才推送**：候选条目过完内容与形式两轮检查、且落在既定原则覆盖范围内的，自动并入推送；原则覆盖不了的只登记、等人工裁定。
 3. **推送后逐字节回读**：回读远端与备好版本逐字节比对，一致才算落库。
 4. **状态与记录留档**：每轮水位、并入与裁定结果留档，下一轮接着查。
 5. **配置联动回归**：独立集是否被三件套引用以维护者裁定为准（现行已接入主本级域名集与进程集及既有 IP 集，不引用独立集，Github_IP、Disney_IP 亦未接入，维持叶子组结构）；引用变化时覆写脚本须实跑回归（含链式代理），引用序为独立集在前、主本在后。此序同样管仓库文档与各集示例的引用顺序：子集与父集出口不同时，子集必须排在父集之前，同出口时顺序不影响结果；巡检须核对文档与示例的引用顺序与此一致。（2026-12-09 增补注：本句后半系外部评价整改经验并入，与本项原句同规、不另立新项。）**脚本回归用例细则（2026-12-07 增补，不单独计数）**：覆写脚本改动须实跑以下用例——
@@ -202,15 +203,15 @@
   - 用例基线：MihomoOverride.js v1.3.44 修复时的 6 组实跑用例。
 6. **受阻来源处置**：来源暂时取不到数据的，只登记监控、不强行突破；取不到不等于作者不活跃、也不等于没有更新。（标注：「取不到不等于不活跃」与形式检查第 13 项共用同一判据，对象不同，不重复立规。）
 7. **CHANGELOG 时效**：每次提交落地后，须在同一轮内为 CHANGELOG 补落地记录；条目只写已落地的事实，禁止留「待生效」「待提交」类表述；被后续提交超越的旧表述以补记条目订正，不回改历史原文。（2026-12-09 增补）
-8. **CI 钉版全套**：CI 的运行镜像固定大版本标签（ubuntu-24.04，非 digest）、Python 版本、Action 完整 SHA、依赖版本与哈希清单（scripts/requirements-ci.txt）成套固定；改动其中任何一处，须全套复查其余各项仍处固定状态。（2026-12-09 增补）
-9. **校验脚本负例自测**：scripts/validate.py 的四类负例自测（tests/selftest.py：坏 YAML、坏 CIDR、未登记遮蔽、未登记字节双侧遮蔽）须随脚本同步维护；脚本或放行登记改动后自测必跑，四类负例全被拦且正例通过才算完成。（2026-12-09 增补）
+8. **CI 钉版全套**：CI 的运行镜像固定大版本标签（ubuntu-24.04，非 digest）、Python 版本、Action 完整 SHA、依赖版本与哈希清单（scripts/requirements-ci.txt）成套固定；改动其中任何一处，须全套复查其余各项仍处固定状态。现行钉版 checkout v7.0.1、setup-python v7.1.0（完整 SHA 见 workflow）；workflow 的 contents: read 权限、timeout、concurrency 取消同属固定项。（2026-12-09 增补，2027-01-01 审计更新）
+9. **校验脚本负例自测**：scripts/validate.py 的九类负例自测（tests/selftest.py：坏 YAML、坏 CIDR、未登记遮蔽、未登记字节双侧遮蔽、缺文件、头注条数错、集内重复、条目值格式坏、同文件遮蔽）须随脚本同步维护；脚本或放行登记改动后自测必跑，九类负例全被拦且正例通过才算完成。（2026-12-09 增补，2027-01-01 审计扩至九类）
 
 ## 六、专项与审计方法（14 项）
 
 日常巡检过前五节；本节管专项审查与审计方法，触发条件写明，不靠临场想起：（2026-12-16 增补）
 
 1. **外人盲审**：重大版本与终极版发布前必做。暂时借用新的人格、视角与身份，不带维护记忆、不看既往结论与报告，只看仓库与外部来源，对抗式挑错，只审不改；盲审结果未按维护口径过滤，须逐条分拣（真错修、设计补文档、不采纳写理由）后才算闭环。
-2. **独立复核不自证**：生产者结论不得自证，94 项过闸与推送前复核须由独立复核者执行；FAIL 项修复后二轮复核。
+2. **独立复核不自证**：生产者结论不得自证，94 项检查与推送前复核须由独立复核者执行；FAIL 项修复后二轮复核。
 3. **全仓衔接一致性终检**：重大改动落地前，从第一个字到最后一个字核文字、注释、备注、README、CHANGELOG、计数、版本、链接与结尾链同文件实况衔接，无对不上、无过期残留、无含糊过度声称。
 4. **ASN 直达行清单完整性**：根 README 清单号码与厂商逐条对应、漏多核清、与各集对齐、照抄可运行，rules 键与顺序陷阱明示。
 5. **死域与遮蔽全量定期扫描**：NXDOMAIN、SERVFAIL 全量统计处置，同文件与跨集遮蔽全量扫描；官方防御注册保留明示，非官方无证据死域删除登记。每日巡检核新增候选，重大版前全量扫。
@@ -220,6 +221,6 @@
 9. **三件套同步纪律**：获授权时按 Custom 主本 → Override 一比一复刻 → 3X-UI 顺序同步；覆写 DIRECT/REJECT 尾与 3X-UI 单组 PROXY 为必需设计，链式代理 dialer-proxy 逻辑不得破坏，节点变更只落 Custom。
 10. **Aethersailor 常设口径**：单源、非主流、非点名、无官方闭环四项齐备直接登记不收、一行日报；任一不齐挂起等裁，用户可撤。
 11. **DD 收录口径**：只收分类榜头部主流（伞内整包）与用户点名两类，非主流不收、靠 GEOSITE,cn 与 GEOIP,CN 兜底，清出长尾不自动带回（登记细则见内容检查登记附录）。
-12. **文档篇幅与文案来源**：README、简介与备注短句正式、不长篇；文案只从该集文件事实得出；分类 README 示例全量保留、独有句式不 flatten、世界名著式笔法意象只承载文件事实。
+12. **文档篇幅与文案来源**：README、简介与备注短句正式、不长篇；文案只从该集文件事实得出；分类 README 示例全量保留、独有句式不抹平为千篇一律、世界名著式笔法意象只承载文件事实。
 13. **no-resolve 口径**：_Domain 与 GEOSITE 不带、_IP 集故意不带、GEOIP 与 IP-ASN 带且排同块 _IP 之后，不得按通用惯例改。
 14. **结构模型**：提取集与全量主本并存、非搬家分家；每集应用、域名、IP 三分类成套，无此层须审计登记、不硬凑；Android 进程与 iOS 域名/IP 双平台量身，进程层不得掩盖域名与 IP 漏项。

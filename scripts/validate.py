@@ -6,16 +6,23 @@
     python3 scripts/validate.py --checksums  # 逐规则文件输出 SHA-256 校验和
 
 校验内容：
+  0. 期望文件清单：规则文件集合须与 EXPECTED_FILES（54 份）逐一
+     相等——缺文件、多出不符合命名/层级的 yaml、错层级均判失败
+     （.github/ 与 tests/fixtures/ 下的 yaml 为工程/夹具文件，不在此列）。
   1. 头注条数：每份文件头注写明的「共 N 条」与 payload 实数逐一相等。
-  2. 集内查重：同一文件内不得有完全重复的条目。
+  2. 集内查重：同一文件内不得有重复条目（大小写不敏感等价亦算重复）。
   3. YAML 结构：文件须能被 YAML 解析，顶层为含 payload 列表的映射，
      每条为字符串且规则类型在白名单内。无 PyYAML 时降级为严格行格式
      校验并明确提示（不静默跳过）；CI 会安装 PyYAML 做真解析。
   4. 条目合法性：IP-CIDR 须为规范网络地址（ipaddress 严格解析，
-     含 IPv6），其余类型值不得为空或含空白（PROCESS-NAME 的桌面
-     进程名可含空格，如 GitHub Desktop）。
-  5. 跨集冲突：跨文件精确重复、IP 段跨文件包含、域名后缀/关键词
-     跨目录遮蔽默认判失败，仅下述「设计内重合登记」放行。
+     含 IPv6）；域名类值不得含逗号、协议头、前导/尾随点、下划线
+     或空白，标签须合法（单标签后缀与 punycode 为合法形态）；
+     PROCESS-NAME 不得含逗号或首尾空白（桌面进程名可含内部空格，
+     如 GitHub Desktop）。
+  5. 遮蔽与包含：同文件后缀/关键词遮蔽、关键词遮关键词、IP 段
+     包含（同文件与跨文件）默认判失败；跨文件精确重复、域名后缀/
+     关键词跨目录遮蔽同样判失败，仅下述「设计内重合登记」放行，
+     且登记须仍有现行实例（登记陈旧判失败）。
 
 设计内重合登记（放行依据，新增登记须有设计依据并注明）：
   A. 同一厂商目录内的精确重复：提取集模型下，厂商父集与其自家提取
@@ -36,7 +43,9 @@
   C. 域名遮蔽登记（后缀/关键词跨目录覆盖，同目录内属提取集模型
      设计内、直接放行）：
      - DD 的 qq.com 后缀覆盖 LAN 的 localhost.*.qq.com 条目：LAN
-       与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。
+       与 DD 在配置中同为 DIRECT 出口，遮蔽不改变分流结果。放行
+       范围仅限被覆盖值呈 localhost.<段>.qq.com 形态者，其余
+       qq.com 子域遮蔽不放行。
      - 字节双侧全包含（用户 2026-12-30 裁定）：共用根域在 TikTok
        与 Domestic-Direct 双侧在册，见登记 D；顺序先海外后国内，
        DD 侧副本被遮蔽属设计内。
@@ -68,6 +77,66 @@ ENTRY_LINE = re.compile(r"^\s+-\s+(\S.*)$")
 # 白名单内：出现即判失败。
 RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR",
               "PROCESS-NAME"}  # AND 复合规则本仓不设，不在白名单
+
+# 期望规则文件清单（54 份）：新增/删除分类或独立集时，只改此处一处，
+# 并同步根 README 文件清单与各集 README。清单外 yaml（.github/ 与
+# tests/fixtures/ 除外）一律判失败，防错层级/错命名文件静默漏检。
+EXPECTED_FILES = {
+    "AI/AI_Domain.yaml",
+    "AI/AI_IP.yaml",
+    "AI/AI_Process.yaml",
+    "Apple/Apple_Domain.yaml",
+    "Apple/Apple_IP.yaml",
+    "Apple/Apple_Process.yaml",
+    "Disney/Disney_Domain.yaml",
+    "Disney/Disney_IP.yaml",
+    "Disney/Disney_Process.yaml",
+    "Domestic-Direct/Domestic-Direct_Domain.yaml",
+    "Domestic-Direct/Domestic-Direct_IP.yaml",
+    "Domestic-Direct/Domestic-Direct_Process.yaml",
+    "Emby/Emby_Domain.yaml",
+    "Emby/Emby_Process.yaml",
+    "Github/Copilot_Domain.yaml",
+    "Github/Github_Domain.yaml",
+    "Github/Github_IP.yaml",
+    "Github/Github_Process.yaml",
+    "Google/Gemini_Domain.yaml",
+    "Google/Gemini_Process.yaml",
+    "Google/Google_Domain.yaml",
+    "Google/Google_IP.yaml",
+    "Google/Google_Process.yaml",
+    "Google/YTMusic_Domain.yaml",
+    "Google/YTMusic_Process.yaml",
+    "Google/YouTube_Domain.yaml",
+    "Google/YouTube_Process.yaml",
+    "LAN/LAN_Domain.yaml",
+    "LAN/LAN_IP.yaml",
+    "Meta/Instagram_Domain.yaml",
+    "Meta/Instagram_Process.yaml",
+    "Meta/Meta_Domain.yaml",
+    "Meta/Meta_IP.yaml",
+    "Meta/Meta_Process.yaml",
+    "Meta/Muse_Domain.yaml",
+    "Meta/Muse_Process.yaml",
+    "Meta/WhatsApp_Domain.yaml",
+    "Meta/WhatsApp_Process.yaml",
+    "Netflix/Netflix_Domain.yaml",
+    "Netflix/Netflix_IP.yaml",
+    "Netflix/Netflix_Process.yaml",
+    "Spotify/Spotify_Domain.yaml",
+    "Spotify/Spotify_IP.yaml",
+    "Spotify/Spotify_Process.yaml",
+    "Telegram/Telegram_Domain.yaml",
+    "Telegram/Telegram_IP.yaml",
+    "Telegram/Telegram_Process.yaml",
+    "TikTok/TikTok_Domain.yaml",
+    "TikTok/TikTok_Process.yaml",
+    "Twitter/Grok_Domain.yaml",
+    "Twitter/Grok_Process.yaml",
+    "Twitter/Twitter_Domain.yaml",
+    "Twitter/Twitter_IP.yaml",
+    "Twitter/Twitter_Process.yaml",
+}
 
 # 登记 B：(被包含文件, 包含文件)
 CONTAINMENT_ALLOWANCES = set()  # 登记 B：现行空集
@@ -288,6 +357,10 @@ def line_entries(text: str):
             if (m := ENTRY_LINE.match(line))]
 
 
+LABEL = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?$")
+KEYWORD_VALUE = re.compile(r"^[A-Za-z0-9.-]+$")
+
+
 def check_entry(entry: str):
     """返回错误字符串或 None。"""
     if "," not in entry:
@@ -297,14 +370,43 @@ def check_entry(entry: str):
         return f"规则类型不在白名单：{rtype}"
     if not value:
         return "条目值为空"
-    # PROCESS-NAME 的桌面进程名可含空格（如 GitHub Desktop），其余类型不许
-    if rtype != "PROCESS-NAME" and any(c.isspace() for c in value):
+    if "," in value:
+        return "条目值含逗号"
+    if rtype == "PROCESS-NAME":
+        # 桌面进程名可含内部空格（如 GitHub Desktop），首尾空白与
+        # 控制字符不许
+        if value != value.strip() or any(ord(c) < 32 for c in value):
+            return "进程名含首尾空白或控制字符"
+        return None
+    if any(c.isspace() for c in value):
         return "条目值含空白"
     if rtype == "IP-CIDR":
         try:
             ipaddress.ip_network(value)  # 严格：主机位须为零
         except ValueError as e:
             return f"IP-CIDR 非法或非规范网络地址：{e}"
+        return None
+    # 域名类（DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD）
+    if "://" in value:
+        return "域名值含协议头"
+    if "_" in value:
+        return "域名值含下划线"
+    if value.startswith(".") or value.endswith("."):
+        return "域名值含前导/尾随点"
+    if ".." in value:
+        return "域名值含空标签"
+    if rtype == "DOMAIN-KEYWORD":
+        # 关键词为子串匹配，允许点与首尾连字符（如 dualstack.apiproxy-）
+        if not KEYWORD_VALUE.match(value):
+            return "关键词值含非法字符"
+        return None
+    # DOMAIN / DOMAIN-SUFFIX：逐标签校验；单标签（品牌 TLD、LAN
+    # 保留名）与 punycode（xn--…）均为合法形态
+    for label in value.split("."):
+        if not LABEL.match(label) or len(label) > 63:
+            return f"域名标签非法：{label}"
+    if len(value) > 253:
+        return "域名值过长"
     return None
 
 
@@ -318,7 +420,26 @@ def main() -> int:
     if not files:
         print("未找到规则文件，请在仓库检出目录运行。", file=sys.stderr)
         return 1
+    # 0. 期望文件清单：缺文件、多出、错层级/错命名 yaml 均失败
+    actual = {str(p.relative_to(root)) for p in files}
+    file_set_errors = [f"期望文件缺失：{f}"
+                       for f in sorted(EXPECTED_FILES - actual)]
+    stray = set()
+    for pattern in ("*.yaml", "*.yml"):
+        for p in root.rglob(pattern):
+            rel = str(p.relative_to(root))
+            parts = Path(rel).parts
+            if parts[0] == ".github" or parts[:2] == ("tests", "fixtures"):
+                continue  # 工程/夹具文件，不在规则清单内
+            if rel not in EXPECTED_FILES:
+                stray.add(rel)
+    file_set_errors += [f"清单外 yaml（错层级/错命名或未登记新文件）：{f}"
+                        for f in sorted(stray)]
     if args.checksums:
+        if file_set_errors:
+            for err in file_set_errors:
+                print(f"FAIL 期望文件清单: {err}", file=sys.stderr)
+            return 1
         for p in files:
             digest = hashlib.sha256(p.read_bytes()).hexdigest()
             print(f"{digest}  {p.relative_to(root)}")
@@ -329,6 +450,10 @@ def main() -> int:
               "其余校验照常执行。", file=sys.stderr)
 
     failures = 0
+    if file_set_errors:
+        failures += 1
+        for err in file_set_errors:
+            print(f"FAIL 期望文件清单: {err}")
     total = 0
     all_entries = {}   # rel -> [entry, ...]
     nets = []          # (rel, ip_network, raw)
@@ -361,10 +486,14 @@ def main() -> int:
         # 1. 头注条数
         if header_n != len(entries):
             errors.append(f"头注 {header_n} != 实数 {len(entries)}")
-        # 2. 集内查重
-        dup = len(entries) - len(set(entries))
-        if dup:
-            errors.append(f"集内重复 {dup} 条")
+        # 2. 集内查重（大小写不敏感：域名/进程名等价即重复）
+        seen = {}
+        for e in entries:
+            key = e.lower()
+            if key in seen:
+                errors.append(f"集内重复：{e}（与 {seen[key]} 等价）")
+            else:
+                seen[key] = e
         # 4. 条目合法性
         for e in entries:
             err = check_entry(e)
@@ -385,15 +514,59 @@ def main() -> int:
         else:
             print(f"OK  {rel}: 头注 {header_n} / 实数 {len(entries)} / 重复 0")
 
-    # 5. 跨集冲突
+    # 5. 遮蔽与包含（同文件 + 跨集）
     cross_errors = []
+    # 5a. 同文件遮蔽/包含：后缀遮域名/后缀、关键词遮域名/后缀/关键词、
+    # IP 段包含，均判失败（现行全仓实测为 0）
+    for rel, entries in all_entries.items():
+        dom_entries = [(e.split(",", 1)[0], e.split(",", 1)[1], e)
+                       for e in entries if "," in e
+                       and e.split(",", 1)[0].startswith("DOMAIN")]
+        suffix_values = {v.lower() for t, v, _ in dom_entries
+                         if t == "DOMAIN-SUFFIX"}
+        for t, v, raw in dom_entries:
+            if t == "DOMAIN-KEYWORD":
+                continue
+            parts = v.lower().split(".")
+            for i in range(1, len(parts)):
+                anc = ".".join(parts[i:])
+                if anc in suffix_values:
+                    cross_errors.append(
+                        f"同文件后缀遮蔽：DOMAIN-SUFFIX,{anc} 覆盖 {raw}（{rel}）")
+            if t == "DOMAIN" and v.lower() in suffix_values:
+                cross_errors.append(
+                    f"同文件后缀遮蔽：DOMAIN-SUFFIX,{v.lower()} 覆盖 {raw}（{rel}）")
+        keywords = [(v.lower(), raw) for t, v, raw in dom_entries
+                    if t == "DOMAIN-KEYWORD"]
+        for kw, kw_raw in keywords:
+            for t, v, raw in dom_entries:
+                if raw == kw_raw:
+                    continue
+                if kw in v.lower():
+                    cross_errors.append(
+                        f"同文件关键词遮蔽：{kw_raw} 覆盖 {raw}（{rel}）")
+    nets_by_file = defaultdict(list)
+    for rel, net, raw in nets:
+        nets_by_file[rel].append((net, raw))
+    for rel, file_nets in nets_by_file.items():
+        ordered = sorted(file_nets, key=lambda x: (x[0].version,
+                                                   int(x[0].network_address),
+                                                   -x[0].prefixlen))
+        for i, (n1, r1) in enumerate(ordered):
+            for n2, r2 in ordered[i + 1:]:
+                if n2.version != n1.version or \
+                        int(n2.network_address) > int(n1.broadcast_address):
+                    break
+                if n2.subnet_of(n1) and r1 != r2:
+                    cross_errors.append(
+                        f"同文件 IP 包含：{r2} 落在 {r1} 内（{rel}）")
     occ = defaultdict(set)
     for rel, entries in all_entries.items():
         for e in set(entries):
-            occ[e].add(rel)
+            occ[e.lower()].add(rel)
     for e, fs in sorted(occ.items()):
         if len(fs) > 1 and len({f.split("/")[0] for f in fs}) > 1:
-            if fs == BYTE_PAIR and e.startswith("DOMAIN-SUFFIX,") \
+            if fs == BYTE_PAIR and e.startswith("domain-suffix,") \
                     and e.split(",", 1)[1] in BYTE_SHARED_SUFFIXES:
                 continue  # 登记 D：字节双侧在册
             cross_errors.append(f"跨厂商目录精确重复：{e} 出现在 {sorted(fs)}")
@@ -428,12 +601,12 @@ def main() -> int:
     suffix_map = defaultdict(list)
     for rel, t, v, raw in dom:
         if t == "DOMAIN-SUFFIX":
-            suffix_map[v].append((rel, raw))
+            suffix_map[v.lower()].append((rel, raw))
     shadow_seen = set()
     for rel_b, t_b, v_b, raw_b in dom:
         if t_b == "DOMAIN-KEYWORD":
             continue
-        parts = v_b.split(".")
+        parts = v_b.lower().split(".")
         for i in range(len(parts)):
             s = ".".join(parts[i:])
             for rel_a, raw_a in suffix_map.get(s, []):
@@ -447,18 +620,23 @@ def main() -> int:
                     continue  # 同目录：提取集模型设计内
                 allow = (rel_a, f"DOMAIN-SUFFIX,{s}",
                          rel_b.split("/")[0])
-                if allow not in SHADOW_ALLOWANCES:
+                # 登记 C 收窄：qq.com 放行仅限 localhost.<段>.qq.com 形态
+                qq_ok = s == "qq.com" and re.fullmatch(
+                    r"localhost\..+\.qq\.com", v_b.lower())
+                if allow not in SHADOW_ALLOWANCES or (s == "qq.com" and not qq_ok):
                     cross_errors.append(
                         f"未登记的跨集域名后缀遮蔽：DOMAIN-SUFFIX,{s}"
                         f"（{rel_a}）覆盖 {raw_b}（{rel_b}）")
-    # 关键词遮蔽：DOMAIN-KEYWORD 是被覆盖域名值的子串，单独一类
+    # 关键词遮蔽：DOMAIN-KEYWORD 是被覆盖值（域名/后缀/关键词）的子串
     for rel_a, t_a, v_a, raw_a in dom:
         if t_a != "DOMAIN-KEYWORD":
             continue
         for rel_b, t_b, v_b, raw_b in dom:
-            if rel_a == rel_b or t_b == "DOMAIN-KEYWORD":
-                continue
-            if v_a not in v_b:
+            if rel_a == rel_b:
+                continue  # 同文件归 5a 查
+            if v_a.lower() == v_b.lower():
+                continue  # 完全相同归精确重复查
+            if v_a.lower() not in v_b.lower():
                 continue
             if rel_a.split("/")[0] == rel_b.split("/")[0]:
                 continue  # 同目录：提取集模型设计内
@@ -471,6 +649,37 @@ def main() -> int:
                 cross_errors.append(
                     f"未登记的跨集关键词遮蔽：DOMAIN-KEYWORD,{v_a}"
                     f"（{rel_a}）覆盖 {raw_b}（{rel_b}）")
+    # 5b. 登记还在校验：放行登记须仍有现行实例，登记陈旧判失败
+    entry_sets = {rel: {e.lower() for e in entries}
+                  for rel, entries in all_entries.items()}
+    for suffix in sorted(BYTE_SHARED_SUFFIXES):
+        entry = f"domain-suffix,{suffix}"
+        missing = [f for f in sorted(BYTE_PAIR)
+                   if entry not in entry_sets.get(f, set())]
+        if missing:
+            cross_errors.append(
+                f"登记 D 陈旧：{suffix} 未双侧在册（缺 {missing}），"
+                "请更新条目或登记")
+    qq_entry = "domain-suffix,qq.com"
+    lan_localhost_qq = [e for e in all_entries.get("LAN/LAN_Domain.yaml", [])
+                        if "," in e and re.fullmatch(
+                            r"localhost\..+\.qq\.com",
+                            e.split(",", 1)[1].lower())]
+    if qq_entry not in entry_sets.get(
+            "Domestic-Direct/Domestic-Direct_Domain.yaml", set()) \
+            or not lan_localhost_qq:
+        cross_errors.append(
+            "登记 C 陈旧：qq.com 放行无现行实例"
+            "（DD 须有 DOMAIN-SUFFIX,qq.com 且 LAN 须有 "
+            "localhost.<段>.qq.com 条目），请更新条目或登记")
+    if "domain-keyword,capcut" not in entry_sets.get(
+            "TikTok/TikTok_Domain.yaml", set()) \
+            or "domain-suffix,capcut.cn" not in entry_sets.get(
+                "Domestic-Direct/Domestic-Direct_Domain.yaml", set()):
+        cross_errors.append(
+            "登记 D 陈旧：capcut 放行无现行实例"
+            "（TikTok 须有 DOMAIN-KEYWORD,capcut 且 DD 须有 "
+            "DOMAIN-SUFFIX,capcut.cn），请更新条目或登记")
     for err in cross_errors:
         print(f"FAIL 跨集冲突: {err}")
     if cross_errors:
