@@ -141,7 +141,7 @@ ASN 与兜底直达行不在规则集文件内，手动引用时须连同下面�
 
 下面代码块是 rules 列表片段、无 rules: 键，须插入既有 rules: 列表之下按块序就位，不得整块贴到配置顶层。
 
-下面代码块为全部直达行（32 条 IP-ASN、1 条 GEOSITE,tiktok 与 3 条兜底），位置按骨架块序。清单完整性以仓库文档可确认范围为限，不声称与配套三件套逐行等价。
+下面代码块为全部直达行（33 条 IP-ASN、1 条 GEOSITE,tiktok 与 3 条兜底），位置按骨架块序。清单完整性以仓库文档可确认范围为限，不声称与配套三件套逐行等价。
 
 - GEOSITE、GEOIP、IP-ASN 行依赖客户端的 geosite、geoip、ASN 数据库；数据库无对应类别时该行不命中，须先确认数据库来源含 cn、tiktok、category-ai-!cn 类别与 ASN 数据。
 - 云租户 ASN（AS396982、AS16509、AS14618、阿里与腾讯云、AS54113 Fastly、AS13335 Cloudflare）一律不设行。
@@ -157,6 +157,7 @@ ASN 与兜底直达行不在规则集文件内，手动引用时须连同下面�
 # Apple 块（AS714 Apple Inc.；AS6185 Apple CDN，17.0.0.0/8 双宣告）
   - IP-ASN,714,Apple,no-resolve
   - IP-ASN,6185,Apple,no-resolve
+  - IP-ASN,31128,Apple,no-resolve
 # Netflix 块（AS2906、AS40027 Netflix Streaming Services；AS55095 Netflix Inc.；AS394406、AS136292 已无宣告，不设）
   - IP-ASN,2906,Netflix,no-resolve
   - IP-ASN,40027,Netflix,no-resolve
@@ -744,6 +745,7 @@ rules:
   - RULE-SET,Apple_IP,Apple
   - IP-ASN,714,Apple,no-resolve
   - IP-ASN,6185,Apple,no-resolve
+  - IP-ASN,31128,Apple,no-resolve
   # Netflix 块
   - RULE-SET,Netflix_Process,Netflix
   - RULE-SET,Netflix_Domain,Netflix

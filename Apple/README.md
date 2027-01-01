@@ -58,6 +58,7 @@ rules:
   - RULE-SET,Apple_IP,Apple
   - IP-ASN,714,Apple,no-resolve
   - IP-ASN,6185,Apple,no-resolve
+  - IP-ASN,31128,Apple,no-resolve
 ```
 
 </details>
