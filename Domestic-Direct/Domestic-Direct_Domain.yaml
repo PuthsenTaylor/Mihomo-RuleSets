@@ -1,4 +1,4 @@
-# 版本 v2.6.41 · 日期 2027-01-01 · 时间 10:17 · 共 3114 条
+# 版本 v2.6.42 · 日期 2027-01-01 · 时间 10:33 · 共 3132 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内及全球共用根域、美团、网易、快手、小米等国内主流厂商及点名服务域名（国内厂商海外面随伞直连；字节海外专属除外、共用根域双侧在册靠顺序先海外后国内；币安、OKX、Gate、Bybit 为用户点名直连例外）
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -158,6 +158,7 @@ payload:
   - DOMAIN-SUFFIX,chuanbaoguancha.cn
   - DOMAIN-SUFFIX,didiaustralia.blog
   - DOMAIN-SUFFIX,didimobility.co.jp
+  - DOMAIN-SUFFIX,didipayment.com.cn
   - DOMAIN-SUFFIX,feishu-customer.cn
   - DOMAIN-SUFFIX,feishumeetings.com
   - DOMAIN-SUFFIX,hainanairlines.com
@@ -311,6 +312,7 @@ payload:
   - DOMAIN-SUFFIX,tencentclb.com.cn
   - DOMAIN-SUFFIX,tencentclb.online
   - DOMAIN-SUFFIX,tencentcos.com.cn
+  - DOMAIN-SUFFIX,tencentmeeting.cn
   - DOMAIN-SUFFIX,tencentmiying.com
   - DOMAIN-SUFFIX,tencentwepark.com
   - DOMAIN-SUFFIX,toutiaoliving.com
@@ -354,6 +356,7 @@ payload:
   - DOMAIN-SUFFIX,bocichina.com.cn
   - DOMAIN-SUFFIX,bocifunds.com.cn
   - DOMAIN-SUFFIX,bybit-global.com
+  - DOMAIN-SUFFIX,bydoceanauto.com
   - DOMAIN-SUFFIX,byteactivity.com
   - DOMAIN-SUFFIX,byted-static.com
   - DOMAIN-SUFFIX,bytedanceapi.com
@@ -405,6 +408,7 @@ payload:
   - DOMAIN-SUFFIX,dxmlcfintech.com
   - DOMAIN-SUFFIX,ecombdstatic.com
   - DOMAIN-SUFFIX,ectencent.com.cn
+  - DOMAIN-SUFFIX,fangchengbao.com
   - DOMAIN-SUFFIX,fanqiesdkpic.com
   - DOMAIN-SUFFIX,fanqiesdkvod.com
   - DOMAIN-SUFFIX,feishuoffice.com
@@ -730,6 +734,7 @@ payload:
   - DOMAIN-SUFFIX,tencentgames.us
   - DOMAIN-SUFFIX,tencentmaas.com
   - DOMAIN-SUFFIX,tencentmind.com
+  - DOMAIN-SUFFIX,tengshiauto.com
   - DOMAIN-SUFFIX,theduapp.com.cn
   - DOMAIN-SUFFIX,tlivesource.com
   - DOMAIN-SUFFIX,toutiaocloud.cn
@@ -780,6 +785,7 @@ payload:
   - DOMAIN-SUFFIX,800bestapi.com
   - DOMAIN-SUFFIX,800bestapp.com
   - DOMAIN-SUFFIX,91changxie.com
+  - DOMAIN-SUFFIX,abchina.com.cn
   - DOMAIN-SUFFIX,acfunchina.com
   - DOMAIN-SUFFIX,acfunchina.net
   - DOMAIN-SUFFIX,airchina.co.id
@@ -816,6 +822,7 @@ payload:
   - DOMAIN-SUFFIX,binancecnt.com
   - DOMAIN-SUFFIX,bitautoimg.com
   - DOMAIN-SUFFIX,bosszhipin.com
+  - DOMAIN-SUFFIX,bydauto.com.cn
   - DOMAIN-SUFFIX,byted-dast.com
   - DOMAIN-SUFFIX,bytedgames.com
   - DOMAIN-SUFFIX,bytednsdoc.com
@@ -858,6 +865,7 @@ payload:
   - DOMAIN-SUFFIX,cdnhwcyxb02.cn
   - DOMAIN-SUFFIX,chatqidian.net
   - DOMAIN-SUFFIX,chinaunicom.cn
+  - DOMAIN-SUFFIX,citicaibank.cn
   - DOMAIN-SUFFIX,cmpassport.com
   - DOMAIN-SUFFIX,cozedeploy.com
   - DOMAIN-SUFFIX,csindex.com.cn
@@ -1098,6 +1106,7 @@ payload:
   - DOMAIN-SUFFIX,bocifunds.com
   - DOMAIN-SUFFIX,bocigroup.com
   - DOMAIN-SUFFIX,boxdouyin.com
+  - DOMAIN-SUFFIX,bydglobal.com
   - DOMAIN-SUFFIX,byte-edge.com
   - DOMAIN-SUFFIX,byte-gslb.com
   - DOMAIN-SUFFIX,byte-test.com
@@ -1708,6 +1717,7 @@ payload:
   - DOMAIN-SUFFIX,weibocdn.com
   - DOMAIN-SUFFIX,weibopay.com
   - DOMAIN-SUFFIX,wetvinfo.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,workbuddy.cn
   - DOMAIN-SUFFIX,xiaodutv.com
   - DOMAIN-SUFFIX,xiaomicp.com
@@ -2058,6 +2068,7 @@ payload:
   - DOMAIN-SUFFIX,opposhop.cn
   - DOMAIN-SUFFIX,opposhop.in
   - DOMAIN-SUFFIX,oschina.net
+  - DOMAIN-SUFFIX,qiandai.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qihucdn.com
   - DOMAIN-SUFFIX,qingting.fm
@@ -2201,6 +2212,7 @@ payload:
   - DOMAIN-SUFFIX,7fresh.com
   - DOMAIN-SUFFIX,800best.cn
   - DOMAIN-SUFFIX,adkwai.com
+  - DOMAIN-SUFFIX,aibank.com
   - DOMAIN-SUFFIX,aiqicha.cn
   - DOMAIN-SUFFIX,aliapp.com
   - DOMAIN-SUFFIX,aliapp.org
@@ -2340,6 +2352,7 @@ payload:
   - DOMAIN-SUFFIX,heytap.com
   - DOMAIN-SUFFIX,hihonor.cn
   - DOMAIN-SUFFIX,hongxiu.cc
+  - DOMAIN-SUFFIX,hstong.com
   - DOMAIN-SUFFIX,huawei.com
   - DOMAIN-SUFFIX,huolala.cn
   - DOMAIN-SUFFIX,huoshan.cc
@@ -2418,9 +2431,11 @@ payload:
   - DOMAIN-SUFFIX,myquark.cn
   - DOMAIN-SUFFIX,netease.im
   - DOMAIN-SUFFIX,ngabbs.com
+  - DOMAIN-SUFFIX,occpay.com
   - DOMAIN-SUFFIX,oklink.com
   - DOMAIN-SUFFIX,oneplus.cn
   - DOMAIN-SUFFIX,open-uc.cn
+  - DOMAIN-SUFFIX,oschina.cn
   - DOMAIN-SUFFIX,paydxm.com
   - DOMAIN-SUFFIX,pddcdn.com
   - DOMAIN-SUFFIX,pddpic.com
@@ -2440,6 +2455,7 @@ payload:
   - DOMAIN-SUFFIX,qunaer.com
   - DOMAIN-SUFFIX,realme.com
   - DOMAIN-SUFFIX,realme.net
+  - DOMAIN-SUFFIX,rtxapp.com
   - DOMAIN-SUFFIX,sandai.net
   - DOMAIN-SUFFIX,sinaapp.cn
   - DOMAIN-SUFFIX,sinaimg.cn
@@ -2607,6 +2623,7 @@ payload:
   - DOMAIN-SUFFIX,cmbimg.cn
   - DOMAIN-SUFFIX,cmburl.cn
   - DOMAIN-SUFFIX,cmpay.com
+  - DOMAIN-SUFFIX,cnfin.com
   - DOMAIN-SUFFIX,cntvwb.cn
   - DOMAIN-SUFFIX,coze.site
   - DOMAIN-SUFFIX,cozefn.cn
@@ -2740,6 +2757,7 @@ payload:
   - DOMAIN-SUFFIX,qihoo.net
   - DOMAIN-SUFFIX,qimao.com
   - DOMAIN-SUFFIX,qishui.cn
+  - DOMAIN-SUFFIX,qmail.com
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,qq.cn.com
   - DOMAIN-SUFFIX,qq.com.cn

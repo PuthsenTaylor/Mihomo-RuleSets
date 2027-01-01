@@ -7,7 +7,7 @@
 
 本仓库做的事，是把各段河道的水引到一处，全量合并，再逐条审计：归属要对，来历要清，冗余与死条目要剔出去。
 
-54 份文件，7,752 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。
+54 份文件，7,773 条，最终都以 rule-provider（classical）的方式，交给 Mihomo 内核加载。
 
 ## 目录
 
@@ -72,7 +72,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 
 ## 文件清单
 
-全仓 54 份规则文件，共 7,752 条，按服务分为 14 个文件夹。下表顺序为阅读顺序，不是引用顺序；引用顺序见「手动接入」骨架。
+全仓 54 份规则文件，共 7,773 条，按服务分为 14 个文件夹。下表顺序为阅读顺序，不是引用顺序；引用顺序见「手动接入」骨架。
 
 每集按三类分文件：域名（`_Domain`）、应用进程（`_Process`）、IP（`_IP`）。
 
@@ -81,7 +81,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | 文件夹 | 文件 | 条数 | 内容 |
 | --- | --- | --- | --- |
 | [LAN](LAN/) | LAN_Domain v2.5.9、LAN_IP v2.5.3 | 171 | 局域网本地域名、路由器管理域名、本地服务发现与反向解析域名，及私有、保留、环回、链路本地等地址段；无进程层 |
-| [Google](Google/) | Google_Domain v2.5.26、YouTube_Domain v1.0.4、Gemini_Domain v1.0.5、YTMusic_Domain v1.0.3、Google_IP v2.5.6、Google_Process v1.0.3、YouTube_Process v1.0.1、Gemini_Process v1.0.1、YTMusic_Process v1.0.1 | 1,510 | 谷歌全量主本与自有 IP 净段<br>（goog.json 减 cloud.json，GCP 租户不收）；YouTube、Gemini、YouTube Music 另有独立集<br>（域名与进程） |
+| [Google](Google/) | Google_Domain v2.5.27、YouTube_Domain v1.0.4、Gemini_Domain v1.0.5、YTMusic_Domain v1.0.3、Google_IP v2.5.6、Google_Process v1.0.3、YouTube_Process v1.0.1、Gemini_Process v1.0.1、YTMusic_Process v1.0.1 | 1,513 | 谷歌全量主本与自有 IP 净段<br>（goog.json 减 cloud.json，GCP 租户不收）；YouTube、Gemini、YouTube Music 另有独立集<br>（域名与进程） |
 | [Apple](Apple/) | Apple_Domain v2.5.15、Apple_Process v1.0.3、Apple_IP v2.5.4 | 887 | iCloud、App Store、Apple Music、Apple TV、Beats 等苹果服务与苹果自有 IP 地址段<br>（含整个 17.0.0.0/8） |
 | [Netflix](Netflix/) | Netflix_Domain v2.5.4、Netflix_Process v1.0.1、Netflix_IP v2.5.7 | 59 | Netflix、Fast.com 等奈飞服务与安卓应用进程；IP 只收自有 ASN 宣告段 |
 | [Disney](Disney/) | Disney_Domain v2.5.11、Disney_Process v1.0.1、Disney_IP v1.0.0 | 297 | Disney+、Hulu、ESPN、ABC、Marvel、Star Wars、国家地理等迪士尼家族服务、安卓应用进程与自有流媒体 ASN 宣告段；共享 CDN 段不收 |
@@ -93,7 +93,7 @@ https://gist.github.com/PuthsenTaylor/6d3a119274d974d6dbadf6c05e669ccd/raw/Mihom
 | [Twitter](Twitter/) | Twitter_Domain v2.5.6、Grok_Domain v1.0.1、Twitter_Process v1.0.4、Grok_Process v1.0.2、Twitter_IP v2.5.5 | 65 | X / Twitter、t.co、xAI / Grok、Grok Build<br>（原 Cursor）等全量主本与 X 自有 IP 地址段；Grok 另有独立集<br>（IP 层仍在主本） |
 | [Github](Github/) | Github_Domain v1.0.3、Copilot_Domain v1.0.0、Github_Process v1.0.3、Github_IP v1.0.1 | 92 | GitHub 全量主本<br>（域名、进程与官方 meta 核心及 hooks IP 段）；Copilot 另提取独立集、主本仍全量保留；Copilot 无进程层与 IP 层 |
 | [AI](AI/) | AI_Domain v2.5.30、AI_Process v1.0.6、AI_IP v2.5.2 | 229 | ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno 等无总公司集可归的海外 AI 服务、AI 开发工具与安卓官方应用进程；IP 只收 OpenAI 与 Anthropic 自有段 |
-| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.41、Domestic-Direct_Process v1.0.9、Domestic-Direct_IP v2.5.12 | 3,271 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务<br>（国内厂商海外面随伞直连，字节为唯一例外、共用根域双侧在册；云租户段不收） |
+| [Domestic-Direct](Domestic-Direct/) | Domestic-Direct_Domain v2.6.42、Domestic-Direct_Process v1.0.9、Domestic-Direct_IP v2.5.12 | 3,289 | 腾讯、阿里巴巴、京东、百度、字节跳动国内、美团、网易、快手、小米等国内主流厂商与点名服务<br>（国内厂商海外面随伞直连，字节为唯一例外、共用根域双侧在册；云租户段不收） |
 
 ## 手动接入：rule-provider
 
@@ -863,7 +863,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 
 ## iOS 怎么引
 
-- iOS 上进程层整层静默失效：系统不提供发起应用信息，_Process 引了也不命中。iOS 只需引 _Domain 与 _IP 两层（34 份 / 7,432 条，按现行实数）。
+- iOS 上进程层整层静默失效：系统不提供发起应用信息，_Process 引了也不命中。iOS 只需引 _Domain 与 _IP 两层（34 份 / 7,453 条，按现行实数）。
 - 本仓库是 Mihomo classical YAML。iOS 上可直引的是支持 Clash rule-provider 的客户端：ClashMi（Mihomo 内核）、Stash（自研 Clash 兼容引擎，非 Mihomo 内核）。
   - Surge、Loon、Shadowrocket、Quantumult X 不能直引本仓库格式。
 - classical 集顺序逐条匹配，Stash 官方提示增多会增加匹配时间与内存，iOS Network Extension 内存上限 50 MB（iOS 15+）。
@@ -894,7 +894,7 @@ _Process 文件里是 PROCESS-NAME 进程规则。Mihomo 靠配置项 find-proce
 <details>
 <summary>展开重复条目账目</summary>
 
-条数上说清：全仓 7,752 条中，唯一条目 7,234 条，重复出现的 518 条全出于设计内重合：
+条数上说清：全仓 7,773 条中，唯一条目 7,255 条，重复出现的 518 条全出于设计内重合：
 
 - 提取集重合 323 条（涉及 318 个条目：313 个出现两次，5 个出现三次——DOMAIN-SUFFIX,ggpht.com、googlevideo.com、ytimg.com、youtubemusic.com 同见于 Google、YouTube、YouTube Music 三份域名文件，YouTube Music 的进程名同见于三份进程文件；313×1+5×2=323），
 - 加字节双侧全包含共用根域在 TikTok 与 Domestic-Direct 双侧在册的 195 条（323+195=518，账面相符）。
