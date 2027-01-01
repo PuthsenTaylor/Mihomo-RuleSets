@@ -29,7 +29,7 @@
      子集同目录并存、条目重合属设计内（如 Google 与 YouTube/Gemini/
      YTMusic、Meta 与 Instagram/WhatsApp/Muse、Twitter 与 Grok、
      Github 与 Copilot）。跨厂商目录的精确重复不放行。
-  D. 字节双侧全包含登记：登记于 BYTE_SHARED_SUFFIXES 的 189 条
+  D. 字节双侧全包含登记：登记于 BYTE_SHARED_SUFFIXES 的 195 条
      全球共用根域，在 TikTok_Domain 与 Domestic-Direct_Domain
      双侧同形在册，仅同形精确重复放行；TikTok 的 capcut
      关键词遮蔽 DD 的 capcut.cn 同属此登记。双侧子域遮蔽（如
@@ -142,8 +142,15 @@ EXPECTED_FILES = {
 CONTAINMENT_ALLOWANCES = set()  # 登记 B：现行空集
 
 # 登记 D：字节全球共用根域双侧在册清单（2026-12-30 双侧全包含
-# 审计定版，189 条；含存疑 9 条，见 MAINTENANCE 内容 10）。
+# 审计定版，195 条；含存疑 9 条与 2027-01-01 补入的 gcloud 系
+# 6 条字节全球共用基础设施，见 MAINTENANCE 内容 10）。
 BYTE_SHARED_SUFFIXES = {
+    "gcloudcstestonly.com",
+    "gclouddolphin.com",
+    "gcloudcache.com",
+    "gcloudsvcs.com",
+    "gcloudsdk.com",
+    "gcloudcs.com",
     "larksuite.com.ttdns1.com",
     "larksuite.com.ttdns2.com",
     "lark-passport-qa-sg.net",

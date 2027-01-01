@@ -1,15 +1,15 @@
-# 版本 v2.5.13 · 日期 2026-12-30 · 时间 13:45 · 共 252 条
+# 版本 v2.5.14 · 日期 2027-01-01 · 时间 10:17 · 共 258 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域与 Domestic-Direct 双侧在册、本集排在前面先匹配，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
 payload:
   - DOMAIN,i18n-pglstatp.com
+  - DOMAIN,roovza-launches.appsflyersdk.com
+  - DOMAIN,roovza.inapps.appsflyersdk.com
+  - DOMAIN,roovza.launches.appsflyersdk.com
+  - DOMAIN,roovza.skadsdk.appsflyersdk.com
   - DOMAIN,sf16-static.i18n-pglstatp.com
   - DOMAIN,trae-api-sg.mchost.guru
   - DOMAIN-SUFFIX,lf16-effectcdn.byteeffecttos-g.com
-  - DOMAIN-SUFFIX,roovza-launches.appsflyersdk.com
-  - DOMAIN-SUFFIX,roovza.launches.appsflyersdk.com
   - DOMAIN-SUFFIX,lf16-pkgcdn.pitaya-clientai.com
-  - DOMAIN-SUFFIX,roovza.skadsdk.appsflyersdk.com
-  - DOMAIN-SUFFIX,roovza.inapps.appsflyersdk.com
   - DOMAIN-SUFFIX,bytedance.map.fastly.net
   - DOMAIN-SUFFIX,larksuite.com.ttdns1.com
   - DOMAIN-SUFFIX,larksuite.com.ttdns2.com
@@ -21,6 +21,7 @@ payload:
   - DOMAIN-SUFFIX,larkofficeapp-pre.com
   - DOMAIN-SUFFIX,byteplusapi-test.com
   - DOMAIN-SUFFIX,bytepluspcs-test.com
+  - DOMAIN-SUFFIX,gcloudcstestonly.com
   - DOMAIN-SUFFIX,ibytepluses-test.com
   - DOMAIN-SUFFIX,larksuiteimg-boe.com
   - DOMAIN-SUFFIX,larksuiteimg-pre.com
@@ -40,6 +41,7 @@ payload:
   - DOMAIN-SUFFIX,byteeffecttos.com
   - DOMAIN-SUFFIX,bytehiservice.com
   - DOMAIN-SUFFIX,bytevcloudapi.com
+  - DOMAIN-SUFFIX,gclouddolphin.com
   - DOMAIN-SUFFIX,larkofficeapp.com
   - DOMAIN-SUFFIX,larkofficeboe.com
   - DOMAIN-SUFFIX,larkofficecdn.com
@@ -81,6 +83,7 @@ payload:
   - DOMAIN-SUFFIX,bytetstatic.com
   - DOMAIN-SUFFIX,bytetstatic.net
   - DOMAIN-SUFFIX,coze-dns-01.com
+  - DOMAIN-SUFFIX,gcloudcache.com
   - DOMAIN-SUFFIX,ttoverseaus.net
   - DOMAIN-SUFFIX,vcloud-byte.com
   - DOMAIN-SUFFIX,volces-test.com
@@ -98,6 +101,7 @@ payload:
   - DOMAIN-SUFFIX,ctobsnssdk.com
   - DOMAIN-SUFFIX,edge-byted.com
   - DOMAIN-SUFFIX,emr-volces.com
+  - DOMAIN-SUFFIX,gcloudsvcs.com
   - DOMAIN-SUFFIX,larkoffice.com
   - DOMAIN-SUFFIX,lemon8-app.com
   - DOMAIN-SUFFIX,pangle-ads.com
@@ -122,6 +126,7 @@ payload:
   - DOMAIN-SUFFIX,ciciaicdn.com
   - DOMAIN-SUFFIX,cozebuild.com
   - DOMAIN-SUFFIX,gauthmath.com
+  - DOMAIN-SUFFIX,gcloudsdk.com
   - DOMAIN-SUFFIX,ibytedapm.com
   - DOMAIN-SUFFIX,ibytedtos.com
   - DOMAIN-SUFFIX,larkcloud.com
@@ -158,6 +163,7 @@ payload:
   - DOMAIN-SUFFIX,byteplus.com
   - DOMAIN-SUFFIX,bytesslb.net
   - DOMAIN-SUFFIX,bytevalk.com
+  - DOMAIN-SUFFIX,gcloudcs.com
   - DOMAIN-SUFFIX,ibyteimg.com
   - DOMAIN-SUFFIX,marscode.com
   - DOMAIN-SUFFIX,sgpstatp.com

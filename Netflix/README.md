@@ -69,7 +69,7 @@ no-resolve 口径见根 README「手动接入」，进程生效见「进程规�
 
 - 桌面端靠域名与 IP 层。
 - Netflix 五条 DOMAIN-KEYWORD 为基础设施窄串例外，捕获面为任意含该子串的主机名；不得扩展为品牌关键词。
-- flxvpn.net 字面含 vpn，疑为 Netflix 内部 flx 系基础设施命名，归属待外部核实，暂保留、不下定性结论。
+- flxvpn.net 为 Netflix 自有内部基础设施域名（证书组织名 Netflix、子域 CNAME 直指 netflix.com，2027-01-01 外部核实定性）；字面含 vpn 系内部命名，不触代理软件禁收。
 
 这一本虽薄，翻完回 [仓库总目录](https://github.com/PuthsenTaylor/Mihomo-RuleSets/tree/main)，还有更多集可选。
 

@@ -1,11 +1,8 @@
-# 版本 v2.5.29 · 日期 2026-12-30 · 时间 13:45 · 共 207 条
+# 版本 v2.5.30 · 日期 2027-01-01 · 时间 10:17 · 共 206 条
 # 内容：ChatGPT、Claude、Perplexity、Midjourney、Runway、Suno、微软 Copilot 等海外 AI 服务、AI 开发工具、协议与目录域名；ai.com 为独立 AI 服务，非 OpenAI 域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN,grazie.aws.intellij.net
-  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,o1158394.ingest.us.sentry.io
-  - DOMAIN,o207216.ingest.sentry.io
-  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN,openai-api.arkoselabs.com
@@ -51,7 +48,6 @@ payload:
   - DOMAIN-SUFFIX,augmentcode.com
   - DOMAIN-SUFFIX,claudepages.dev
   - DOMAIN-SUFFIX,codeiumdata.com
-  - DOMAIN-SUFFIX,sourcegraph.com
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,ampworkers.com
@@ -103,6 +99,7 @@ payload:
   - DOMAIN-SUFFIX,synthesia.io
   - DOMAIN-SUFFIX,together.xyz
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,ampcode.com
   - DOMAIN-SUFFIX,cerebras.ai
   - DOMAIN-SUFFIX,chatgpt.com
@@ -127,6 +124,7 @@ payload:
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,claude.app
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claude.dev
@@ -154,6 +152,7 @@ payload:
   - DOMAIN-SUFFIX,tavily.com
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,writer.com
+  - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,chutes.ai
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,cline.bot

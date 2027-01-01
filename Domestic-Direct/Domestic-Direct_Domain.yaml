@@ -1,4 +1,4 @@
-# 版本 v2.6.40 · 日期 2026-12-30 · 时间 13:45 · 共 3126 条
+# 版本 v2.6.41 · 日期 2027-01-01 · 时间 10:17 · 共 3114 条
 # 内容：腾讯、阿里巴巴、京东、百度、字节跳动国内及全球共用根域、美团、网易、快手、小米等国内主流厂商及点名服务域名（国内厂商海外面随伞直连；字节海外专属除外、共用根域双侧在册靠顺序先海外后国内；币安、OKX、Gate、Bybit 为用户点名直连例外）
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -1044,7 +1044,6 @@ payload:
   - DOMAIN-SUFFIX,whalecloud.com
   - DOMAIN-SUFFIX,wocloud.com.cn
   - DOMAIN-SUFFIX,wodehaodewu.cn
-  - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,wxcloudrun.com
   - DOMAIN-SUFFIX,xiachufang.com
   - DOMAIN-SUFFIX,xiaojukeji.com
@@ -1250,7 +1249,6 @@ payload:
   - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,my-qcloud.com
   - DOMAIN-SUFFIX,myhwclouds.cn
-  - DOMAIN-SUFFIX,mynocode.host
   - DOMAIN-SUFFIX,nearme.com.cn
   - DOMAIN-SUFFIX,nikkigames.cn
   - DOMAIN-SUFFIX,npmmirror.com
@@ -1727,7 +1725,6 @@ payload:
   - DOMAIN-SUFFIX,xishanju.com
   - DOMAIN-SUFFIX,xuetangx.com
   - DOMAIN-SUFFIX,ydstatic.com
-  - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,yto56.com.cn
   - DOMAIN-SUFFIX,ytocargo.com
   - DOMAIN-SUFFIX,ytojg.com.cn
@@ -2052,7 +2049,6 @@ payload:
   - DOMAIN-SUFFIX,myhwcdn.com
   - DOMAIN-SUFFIX,netease.com
   - DOMAIN-SUFFIX,niohome.com
-  - DOMAIN-SUFFIX,nocode.host
   - DOMAIN-SUFFIX,novelfm.com
   - DOMAIN-SUFFIX,okx-dns.com
   - DOMAIN-SUFFIX,oneplus.com
@@ -2167,10 +2163,8 @@ payload:
   - DOMAIN-SUFFIX,ximalaya.fm
   - DOMAIN-SUFFIX,ximalaya.tv
   - DOMAIN-SUFFIX,xueersi.com
-  - DOMAIN-SUFFIX,xyzfm.space
   - DOMAIN-SUFFIX,ygduoyi.com
   - DOMAIN-SUFFIX,yiyaojd.com
-  - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,yqbmall.com
   - DOMAIN-SUFFIX,yto-jsd.com
   - DOMAIN-SUFFIX,yto-lgs.com
@@ -2493,8 +2487,6 @@ payload:
   - DOMAIN-SUFFIX,tdnsv8.net
   - DOMAIN-SUFFIX,tdnsv9.com
   - DOMAIN-SUFFIX,tdnsv9.net
-  - DOMAIN-SUFFIX,techo.chat
-  - DOMAIN-SUFFIX,techo.show
   - DOMAIN-SUFFIX,tencent.cn
   - DOMAIN-SUFFIX,tendis.net
   - DOMAIN-SUFFIX,tenpay.com
@@ -2537,10 +2529,8 @@ payload:
   - DOMAIN-SUFFIX,xueqiu.com
   - DOMAIN-SUFFIX,xunlei.com
   - DOMAIN-SUFFIX,xunlei.net
-  - DOMAIN-SUFFIX,xyzfm.link
   - DOMAIN-SUFFIX,yksdks.com
   - DOMAIN-SUFFIX,youdao.com
-  - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,yqbimg.net
   - DOMAIN-SUFFIX,yuewen.com
   - DOMAIN-SUFFIX,yundaex.cn
@@ -2773,7 +2763,6 @@ payload:
   - DOMAIN-SUFFIX,taptap.cn
   - DOMAIN-SUFFIX,taptap.io
   - DOMAIN-SUFFIX,tbcdn.com
-  - DOMAIN-SUFFIX,techo.pub
   - DOMAIN-SUFFIX,tieba.com
   - DOMAIN-SUFFIX,tmall.com
   - DOMAIN-SUFFIX,ttbyte.cn
@@ -2951,7 +2940,6 @@ payload:
   - DOMAIN-SUFFIX,weibo.cn
   - DOMAIN-SUFFIX,weibo.tv
   - DOMAIN-SUFFIX,wetv.vip
-  - DOMAIN-SUFFIX,whee.com
   - DOMAIN-SUFFIX,xfyun.cn
   - DOMAIN-SUFFIX,xitu.com
   - DOMAIN-SUFFIX,xoyo.com
