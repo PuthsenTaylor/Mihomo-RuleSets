@@ -1,5 +1,5 @@
-# 版本 v2.5.27 · 日期 2027-01-01 · 时间 10:33 · 共 812 条
-# 内容：YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等谷歌全线服务（全量主本；YouTube、Gemini、YouTube Music 另有独立集）；含中国区端点，随厂商生态归本集，不按地域拆分；含厂商官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收
+# 版本 v2.5.28 · 日期 2027-01-01 · 时间 14:00 · 共 817 条
+# 内容：YouTube、Gmail、Gemini、Google Play、Search、Maps、Drive、Photos 等谷歌全线服务及 Alphabet 子公司 Calico、Isomorphic Labs、Google Fiber、Webpass、Wing 主域（全量主本；YouTube、Gemini、YouTube Music 另有独立集）；含中国区端点，随厂商生态归本集，不按地域拆分；含厂商官方防御注册域名，防御注册不等于现行服务入口；多租户托管平台整段后缀不收
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN,www.destinationurl.com
@@ -93,6 +93,7 @@ payload:
   - DOMAIN-SUFFIX,googlecommerce.com
   - DOMAIN-SUFFIX,googleoptimize.com
   - DOMAIN-SUFFIX,googleventures.com
+  - DOMAIN-SUFFIX,isomorphiclabs.com
   - DOMAIN-SUFFIX,polymerproject.org
   - DOMAIN-SUFFIX,privacysandbox.com
   - DOMAIN-SUFFIX,thecleversense.com
@@ -185,6 +186,7 @@ payload:
   - DOMAIN-SUFFIX,ampproject.net
   - DOMAIN-SUFFIX,ampproject.org
   - DOMAIN-SUFFIX,androidify.com
+  - DOMAIN-SUFFIX,calicolabs.com
   - DOMAIN-SUFFIX,chromebook.com
   - DOMAIN-SUFFIX,chromecast.com
   - DOMAIN-SUFFIX,cloudproxy.app
@@ -476,6 +478,7 @@ payload:
   - DOMAIN-SUFFIX,quiksee.com
   - DOMAIN-SUFFIX,schemer.com
   - DOMAIN-SUFFIX,txcloud.net
+  - DOMAIN-SUFFIX,webpass.net
   - DOMAIN-SUFFIX,xn--flw351e
   - DOMAIN-SUFFIX,youtube.cat
   - DOMAIN-SUFFIX,youtube.com
@@ -491,6 +494,7 @@ payload:
   - DOMAIN-SUFFIX,fflick.com
   - DOMAIN-SUFFIX,fitbit.com
   - DOMAIN-SUFFIX,foofle.com
+  - DOMAIN-SUFFIX,gfiber.com
   - DOMAIN-SUFFIX,gogole.com
   - DOMAIN-SUFFIX,golang.com
   - DOMAIN-SUFFIX,golang.net
@@ -765,6 +769,7 @@ payload:
   - DOMAIN-SUFFIX,meet.new
   - DOMAIN-SUFFIX,nest.com
   - DOMAIN-SUFFIX,waze.com
+  - DOMAIN-SUFFIX,wing.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,265.com
   - DOMAIN-SUFFIX,abc.xyz

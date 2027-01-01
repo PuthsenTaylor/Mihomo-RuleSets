@@ -1,4 +1,4 @@
-# 版本 v2.5.14 · 日期 2027-01-01 · 时间 10:17 · 共 258 条
+# 版本 v2.5.15 · 日期 2027-01-01 · 时间 14:00 · 共 260 条
 # 内容：TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务及全球共用基础设施（非仅 TikTok 本体；共用根域与 Domestic-Direct 双侧在册、本集排在前面先匹配，tiktok、capcut 两条 DOMAIN-KEYWORD 为防漏例外）
 payload:
   - DOMAIN,i18n-pglstatp.com
@@ -102,10 +102,12 @@ payload:
   - DOMAIN-SUFFIX,edge-byted.com
   - DOMAIN-SUFFIX,emr-volces.com
   - DOMAIN-SUFFIX,gcloudsvcs.com
+  - DOMAIN-SUFFIX,isealsuite.com
   - DOMAIN-SUFFIX,larkoffice.com
   - DOMAIN-SUFFIX,lemon8-app.com
   - DOMAIN-SUFFIX,pangle-ads.com
   - DOMAIN-SUFFIX,tik-tokapi.com
+  - DOMAIN-SUFFIX,applogcdn.com
   - DOMAIN-SUFFIX,byte-edge.com
   - DOMAIN-SUFFIX,byte-gslb.com
   - DOMAIN-SUFFIX,byte-test.com

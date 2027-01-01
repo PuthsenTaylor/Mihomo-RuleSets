@@ -1,4 +1,4 @@
-# 版本 v2.5.10 · 日期 2026-12-16 · 时间 11:20 · 共 549 条
+# 版本 v2.5.11 · 日期 2027-01-01 · 时间 14:00 · 共 552 条
 # 内容：Facebook、Instagram、WhatsApp、Messenger、Threads、Meta Quest、Meta AI 等服务域名；含厂商官方防御注册域名，防御注册不等于现行服务入口
 payload:
   - DOMAIN-SUFFIX,facebookcanadianelectionintegrityinitiative.com
@@ -132,6 +132,7 @@ payload:
   - DOMAIN-SUFFIX,powersunitedvr.com
   - DOMAIN-SUFFIX,sportsfacebook.com
   - DOMAIN-SUFFIX,toplayerserver.com
+  - DOMAIN-SUFFIX,whatsapp-plus.info
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,atlasonepoint.com
   - DOMAIN-SUFFIX,facebook-corp.com
@@ -154,6 +155,7 @@ payload:
   - DOMAIN-SUFFIX,login-account.net
   - DOMAIN-SUFFIX,oculusconnect.com
   - DOMAIN-SUFFIX,web-instagram.net
+  - DOMAIN-SUFFIX,whatsapp-plus.net
   - DOMAIN-SUFFIX,whatsappbrand.com
   - DOMAIN-SUFFIX,cdninstagram.com
   - DOMAIN-SUFFIX,chickstagram.com
@@ -188,6 +190,7 @@ payload:
   - DOMAIN-SUFFIX,oculusdiving.com
   - DOMAIN-SUFFIX,online-deals.net
   - DOMAIN-SUFFIX,shopfacebook.com
+  - DOMAIN-SUFFIX,whatsapp-plus.me
   - DOMAIN-SUFFIX,www-facebook.com
   - DOMAIN-SUFFIX,wwwinstagram.com
   - DOMAIN-SUFFIX,wwwmfacebook.com

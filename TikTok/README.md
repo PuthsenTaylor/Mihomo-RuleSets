@@ -1,16 +1,16 @@
 # TikTok
 
-这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务，及全球共用基础设施，258 条域名写在一份文件里，非仅 TikTok 本体；只分流 TikTok 本体者不能仅靠本集实现。
+这一集守的是一条界线，全仓没有哪一本比它守得更严。TikTok、CapCut、Coze、Lark 海外版、BytePlus、Pico、Gauth、Dola、Trae 等字节跳动海外服务，及全球共用基础设施，260 条域名写在一份文件里，非仅 TikTok 本体；只分流 TikTok 本体者不能仅靠本集实现。
 
 进程 10 条，收 TikTok 各区域版与 Lite、Pro 版、Studio、Shop Seller、CapCut 海外版、Lemon8 等。
 
-两份文件，262 条，最后都归到 TikTok 组。
+两份文件，270 条，最后都归到 TikTok 组。
 
 ## 文件
 
 | 文件 | 条数 | 说明 |
 | --- | --- | --- |
-| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 258 | 字节海外服务域名及全球共用基础设施 |
+| [TikTok_Domain.yaml](TikTok_Domain.yaml) | 260 | 字节海外服务域名及全球共用基础设施 |
 | [TikTok_Process.yaml](TikTok_Process.yaml) | 10 | TikTok 系海外应用进程 |
 
 ## 无此层
@@ -66,7 +66,7 @@ no-resolve 口径见根 README「手动接入」（示例含带 no-resolve 的 A
 - **字节双侧全部包含**：全球共用根域在本集与 Domestic-Direct 双侧在册（已登记的 31 个共用根域为其中一部分），本集排在国内直连块之前先匹配，任意子域先命中 TikTok 走代理、不直连。
 - 国内专属域名不在本集、落后面的国内直连。顺序是命门，国内直连块写到本集前面则防漏失效。
 - 保证范围止于已登记根域、GEOSITE,tiktok 与 4 条 ASN 直达行：未登记的新域名、共享 CDN 与云厂商 ASN 的纯 IP 不在保证内，落点由 MATCH 与其余规则决定；MATCH 须落代理组。
-- 经共享 CDN、云、合作方 ASN 投递且无域名可辨的纯 IP 落 MATCH 走代理；若其地址被 GEOIP,CN 判为国内，存在直连残余风险，此为已知边界，不以 GEOIP,tiktok（无此类别）或云整段补。
+- 经共享 CDN、云、合作方 ASN 投递且无域名可辨的纯 IP 落 MATCH 走代理；若其地址被 GEOIP,CN 判为国内，存在直连残余风险，此为已知边界，不以 GEOIP,tiktok 或云整段补（bett 数据源有 tiktok 类 42 段，为聚合宽段、含大量未宣告空洞，维持不收）。
 - 进程名单不设复合规则：TikTok 本体进程整应用进本集，pstatp.com 等共用根域靠域名整段接住，两路各自独立。
 - iOS 只引域名层，并连同 GEOSITE,tiktok 与 4 条 ASN 直达行一起抄。
 
